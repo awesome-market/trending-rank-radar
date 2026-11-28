@@ -97,7 +97,7 @@ var _hmt = _hmt || [];
 <span class="rp-crumb-cur">remotion-dev/template-prompt-to-motion-graphics-saas</span></nav>
 <div class="rp-top">
   <aside class="rp-side">
-    <a href="remotion-dev__template-prompt-to-motion-graphics-saas"><img class="rp-side-av" src="https://github.com/remotion-dev.png?size=300" width="300" height="300" alt=""></a>
+    <a href="remotion-dev__template-prompt-to-motion-graphics-saas"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/85344006?v=4&s=300" width="300" height="300" alt="remotion-dev avatar"></a>
     <div class="rp-side-body card">
       <div class="rp-side-name">template-prompt-to-motion-graphics-saas</div>
       <a class="rp-side-owner" href="https://github.com/remotion-dev">remotion-dev</a>
@@ -112,18 +112,85 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc"></p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>79</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>79</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>0</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">Created 2025-12-17</span><a class="rp-meta-bit rp-home" href="https://prompt-to-motion-graphics-saas.vercel.app/" rel="noopener">prompt-to-motion-graphics-saas.vercel.app/</a></div>
-    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">More from this author</div><div class="rp-same-row"><a class="rp-same-link" href="https://en1.zhuikan.com/repos/remotion-dev__remotion"><img class="rp-same-av" src="" alt="" loading="lazy">remotion</a></div></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">More from this author</div><div class="rp-same-row"><a class="rp-same-link" href="https://en1.zhuikan.com/repos/remotion-dev__remotion"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/85344006?v=4" alt="" loading="lazy">remotion</a></div></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">79</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">releases</div></div></div>
-</section>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">79</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Remotion Prompt to Motion Graphics
 
 
-<p class="rp-meta">Snapshot: 2026-11-28T10:06:57Z · Data license Apache-2.0 ·
+  
+    
+      
+      
+    
+  
+
+
+AI-powered motion graphics generator that transforms natural language prompts into Remotion code.
+
+ Architecture
+
+
+User Prompt → Validation → Skill Detection → Code Generation → Sanitization → Live Preview
+
+
+ How It Works
+
+ 1. Validation
+
+Before expensive model calls, a lightweight classifier determines if the prompt describes valid motion graphics content.
+
+Accepted: animated text, data visualizations, UI animations, social media content, abstract motion graphics
+
+Rejected: questions, conversational requests, non-visual tasks
+
+ 2. Skill Detection
+
+The system analyzes the prompt to identify which skills are relevant. Skills are modular knowledge units that provide domain-specific guidance to the code generation model.
+
+There are two types of skills:
+
+- Guidance Skills - Pattern libraries with best practices for specific domains (charts, typography, transitions, etc.)
+- Example Skills - Complete working code references that demonstrate specific animation patterns
+
+This approach keeps the base prompt lightweight while dynamically injecting only the relevant expertise for each request.
+
+ 3. Code Generation
+
+Uses a one-shot prompt with the base Remotion knowledge plus any detected skills. The generated code follows these principles:
+
+- Constants-first design - All text, colors, and timing values are declared as editable constants at the top
+- Aesthetic defaults - Guidance on visual polish, spacing, and animation feel
+- Crossfade patterns - Smooth state transitions without layout jumps
+- Spring physics - Natural, organic motion using Remotion&#x27;s spring() function
+
+ 4. Sanitization &amp; Compilation
+
+The response is cleaned (removing markdown wrappers and trailing commentary), then compiled in-browser using Babel. The compiled component renders directly in the Remotion Preview with all necessary APIs injected.
+
+ Skills System
+
+Skills enable contextual expertise without bloating every prompt. Located in src/skills/:
+
+ Guidance Skills
+
+| Skill              | Purpose                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------- |
+| charts         | Data visualization patterns - bar charts, pie charts, axis labels, staggered animations |
+| typography     | Kinetic text - typewriter effects, word carousels, text highlights                      |
+| messaging      | Chat UI - bubble layouts, WhatsApp/iMessage styling, staggered entrances                |
+| transitions    | Scene changes - TransitionSeries, fade/slide/wipe effects                               |
+| sequencing     | Timing control - Sequence, TransitionSeries, staggered delays                                     |
+| spring-physics | Organic motion - spring configs, bounce effects, chained animations                     |
+| social-media   | Platform-specific formats - aspect ratios, safe zones            </pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/remotion-dev__template-prompt-to-motion-graphics-saas.json">JSON</a></p></div>
 </main>
 

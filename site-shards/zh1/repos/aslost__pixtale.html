@@ -130,13 +130,11 @@ var _hmt = _hmt || [];
     
     
     
-    
-
 
 
  💡 前言
 
-Pixtale 是一个自托管的云端存储相册应用，支持 本地、对象存储 等方式作为存储空间，配合本项目的同步工具可自动将手机和PC设备照片同步至云端
+Pixtale 是一个自托管的云端存储相册应用，使用 本地、对象存储 等方式作为存储空间，配合本项目的同步工具可自动将电脑照片同步至云端，支持 Cloudflare Workers 和 Docker 部署
 
  💻 项目预览
 
@@ -151,22 +149,6 @@ Pixtale 是一个自托管的云端存储相册应用，支持 本地、对象�
   
 
 
- 🐋 Docker部署
-
-yaml
-docker run -d \
-  --name pixtale \
-  -p 8082:8082 \
-  -v /home/pixtale/data:/app/data \
-  -e ADMIN=admin \
-  -e PASSWORD=123456 \
-  -e JWT_SECRET=abc \
-  aslost/pixtale:latest
-
-将ADMIN PASSWORD JWT_SECRET 变量替换为自己的并执行， 浏览器访问ip:8082
-
-更多详细部署及使用教程见 部署文档
-
  ✨ 功能
 
 - 🖼️ 瀑布流列表：瀑布流无限滚动，采用游标分页+虚拟滚动优化性能
@@ -179,10 +161,9 @@ docker run -d \
 
 - 💻 响应式设计：响应式布局自动适配PC和大部分手机端浏览器
 
-- ☁️ 聚合存储：支持本地、 对象存储作为存储空间聚合存储
+- ☁️ 聚合存储：支持本地、 Telegram、 S3等方式聚合存储
 
 - 👥 多用户：支持添加不同用户，提供多用户使用支持与管理
-
 
  🛠️ 技术栈
 
@@ -204,7 +185,7 @@ LINUXDO
 Pixtale 是基于 AGPL-3.0 许可证的开源软件</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/aslost/pixtale/releases"><b>v2.3.0</b> <span class="rp-rel-tag">v2.3.0</span> <span class="rp-item-extra">2026-11-10</span></a><pre class="rp-pre">Full Changelog: https://github.com/pixtalelab/pixtale/compare/v2.2.0...v2.3.0</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-11-27T22:26:53Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/aslost__pixtale.json">JSON</a></p></div>
 </main>
 

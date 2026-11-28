@@ -142,9 +142,7 @@ elbencho was inspired by traditional storage benchmark tools like fio, mdtest an
   - Results &amp; Charts
   - Questions &amp; Comments
 - Optional Build Features
-  - Nvidia CUDA Support
-  - Nvidia GPUDirect Storage \(GDS\) Support
-  - AMD HIP &amp; hipFile Support
+  - GPU Support
   - S3 Object Storage Support
   - macOS Support
   - Windows Support
@@ -202,7 +200,9 @@ sudo yum -y install devtoolset-8
 scl enable devtoolset-8 bash  alternatively: source /opt/rh/devtoolset-8/enable
 
 
-The scl enable command enters a shell in which the environment variables are pointing to a newer gcc version. (The standard gcc version of the system remains unchanged.) Use this shell to run ma</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/breuner/elbencho/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">Question about --timelimit</span><span class="rp-item-extra">7 comments · 2021-06-24</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/120"><span class="rp-item-num">#120</span><span class="rp-item-title">Report per-phase S3 error counts broken down by HTTP status, timeout and connection failure (follow-up to #52)</span><span class="rp-item-extra">3 comments · 2026-09-17</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">Report metadata operation time?</span><span class="rp-item-extra">1 comments · 2023-08-03</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/55"><span class="rp-item-num">#55</span><span class="rp-item-title">Add more context to data verification errors</span><span class="rp-item-extra">0 comments · 2024-06-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/breuner/elbencho/releases"><b>v3.4.1</b> <span class="rp-rel-tag">v3.4-1</span> <span class="rp-item-extra">2026-11-20</span></a><pre class="rp-pre">What&#x27;s new
+The scl enable command enters a shell in which the environment variables are pointing to a newer gcc version. (The standard gcc version of the system remains unchanged.) Use this shell to run make later. The resulting executable can run outside of this shell.
+
+ Build &amp; Install</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/breuner/elbencho/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">Question about --timelimit</span><span class="rp-item-extra">7 comments · 2021-06-24</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/120"><span class="rp-item-num">#120</span><span class="rp-item-title">Report per-phase S3 error counts broken down by HTTP status, timeout and connection failure (follow-up to #52)</span><span class="rp-item-extra">3 comments · 2026-09-17</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">Report metadata operation time?</span><span class="rp-item-extra">1 comments · 2023-08-03</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/55"><span class="rp-item-num">#55</span><span class="rp-item-title">Add more context to data verification errors</span><span class="rp-item-extra">0 comments · 2024-06-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/breuner/elbencho/releases"><b>v3.4.1</b> <span class="rp-rel-tag">v3.4-1</span> <span class="rp-item-extra">2026-11-20</span></a><pre class="rp-pre">What&#x27;s new
 
 The changelog is available here.
 
@@ -224,7 +224,7 @@ These downloads are available in the assets section:
 Static executables have no e</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-11-27T22:26:53Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/breuner__elbencho.json">JSON</a></p></div>
 </main>
 
