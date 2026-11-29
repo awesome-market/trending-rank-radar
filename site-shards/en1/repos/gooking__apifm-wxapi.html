@@ -120,111 +120,176 @@ var _hmt = _hmt || [];
   </div>
 </div>
 <section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">1,003</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">169</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">27</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
-<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">功能介绍
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">apifm-wxapi
 
-微信小程序接口工具包，无需服务器，无需开发后台，开箱即用，轻松开发小程序
+ api工厂 · 微信小程序 SDK
 
-交流 QQ 群: 
-
-- 群1: 629639122 （已满）
-
-- 群2: 534721253
-
-欢迎大家进群交流，文档持续更新中...
-
- 其他镜像
-
-- Github
-- 码云
-
- 平台支持
-
- 微信小程序开发
- web/h5 网站开发
- Flutter 开发
-
- 使用方法
-
- 安装
+只写前端，后台、接口、服务器全都不用管。
+开放的 SaaS 开发平台：现成的管理后台 + 全部开放的前后台接口 + 多端 SDK。
 
 
-npm install apifm-wxapi
 
 
-如果你的项目还不支持 npm (检查根目录下有没有 package.json 文件)，请先初始化：
 
 
+🌐 官方网站 ·
+📖 SDK 文档 ·
+🚀 5 分钟教程 ·
+🧩 开源项目大全 ·
+💬 联系我们
+
+
+
+---
+
+ ✨ 官方网站
+
+  👉 https://www.it120.cc/
+
+ 注册登录后台，即可获得专属域名（subDomain）。免费会员可直接体验。
+ 官网提供 SDK 文档说明、在线调试、AI 一键开发 等全部能力。
+
+ 🎯 为什么选择 api工厂
+
+| 维度 | 传统 SaaS 产品 | api工厂 |
+| :-- | :-- | :-- |
+| 产品形态 | 完整封装的系统，只能在既定功能内操作 | 灵活的开发平台，可二次开发与深度定制 |
+| 自由度 | 受限于固定界面与功能模块 | 通过 SDK 快速集成功能，界面与交互完全自己定义 |
+| 目标用户 | 普通用户、企业管理者 | 开发者与技术团队 |
+| 接口开放度 | 通常仅开放有限接口 | 开放全部前台、后台接口，可自建后台，也可把管理功能集成进 ERP 等现有系统 |
+
+ 🧭 工作流程
+
+| ① 登录后台 | ② 安装 SDK | ③ 初始化并调用 | ④ 后台维护，实时生效 |
+| :-: | :-: | :-: | :-: |
+| 在 SaaS 后台维护商品、订单、用户、内容等数据 | npm install apifm-wxapi | init() + setMerchantId()，然后调用任意方法 | 后台改数据，小程序端立即同步，发布无需改代码 |
+
+ 🌍 全端 SDK
+
+一套数据，覆盖所有主流平台：
+
+| 平台 | SDK | 安装 |
+| :-- | :-- | :-- |
+| 微信小程序（本仓库） | apifm-wxapi | npm install apifm-wxapi |
+| Vue / H5 / Web | apifm-webapi | npm install apifm-webapi |
+| 抖音小程序 | apifm-ttapi | npm install apifm-ttapi |
+| uni-app | apifm-uniapp | npm install apifm-uniapp |
+| Flutter | apifm-flutter | apifm: ^0.0.5 |
+| 纯 HTML | apifm.min.js |  |
+
+支持：微信小程序 · 支付宝小程序 · 抖音小程序 · QQ 小程序 · H5 / Web · uni-app · Flutter · Android / iOS · 鸿蒙 HarmonyOS
+
+---
+
+ 🚀 快速开始（微信小程序）
+
+ 第 0 步：获取专属域名和商户 ID
+
+1. 登录 管理后台
+2. 左侧菜单进入 工厂设置 → 商户信息
+3. 复制 商户 ID 和 专属域名（subDomain）
+
+ 专属域名默认是 32 位，可以自行修改成短而好记的域名。修改后，代码里也要同步替换。
+
+ 第 1 步：增加 npm 支持
+
+小程序项目根目录需要存在 package.json，没有的话先执行：
+
+bash
 npm init
 
 
- 构建 npm 模块
+ 第 2 步：安装 SDK
 
-小程序安装的 npm 模块，还不能直接使用，你需要在开发工具： “工具” -- “构建 npm” ，提示构建成功后，才能使用！
+bash
+npm install apifm-wxapi
 
- 小程序调用
 
-1. js文件头部引入插件：
+ 第 3 步：构建 npm
 
-    
-    const WXAPI = require(&#x27;apifm-wxapi&#x27;)
-    WXAPI.init(&#x27;gooking&#x27;)
-    
+在微信开发者工具中点击 工具 → 构建 npm，提示构建成功后才能使用。
 
-2. js文件直接调用方法：
+ 第 4 步：初始化并调用
 
-    
-    WXAPI.banners().then(res = {
-      if (res.code == 0) {
-        this.setData({
-          banners: res.data
-        })
-      }
-    })
-    
+init() 与 setMerchantId() 在 app.js 中全局执行一次即可：
 
-上述例子完成了读取后台的 banner 轮播图片的数据，后台发布轮播图，小程序端直接这样简单调用即可~
+javascript
+// app.js
+const WXAPI = require(&#x27;apifm-wxapi&#x27;)
+WXAPI.init(&#x27;你的subDomain&#x27;)
+WXAPI.setMerchantId(你的商户ID)
+
+
+之后在任意页面调用任意 SDK 方法：
+
+javascript
+const WXAPI = require(&#x27;apifm-wxapi&#x27;)
+
+const res = await WXAPI.banners()
+if (res.code == 0) {
+  this.setData({ banners: res.data })
+}
+
+
+上面的例子读取了后台配置的 banner 轮播图。后台发布轮播图，小程序端这样简单调用即可。
 
  返回值说明
 
-WXAPI 方法返回数据主要包含 3 个内容： 
+所有方法返回 Promise，数据结构为 { code, msg, data }：
 
-1. code 错误码，0 代表操作重构，其他数字均表示错误，具体错误描述请查看 msg；
-2. msg 如果上面的code不为0，那么 msg 将会返回具体的错误说明描述
-3. data 字段保存了 code 为0 时候的数据，一起你需要的数据，都保存在 data 中返回给你
+| 字段 | 说明 |
+| :-- | :-- |
+| code | 0 表示成功，其他数字表示错误 |
+| msg | code 不为 0 时，返回具体的错误说明 |
+| data | code 为 0 时返回的业务数据 |
 
- 相关资源
+---
 
-「5分钟使用教程」
-「Demo程序下载」
-「功能说明文档」
-「api接口文档」
+ 🤖 AI 一键开发
 
- TA们在用
+在你的 AI 开发工具（Cursor、Claude、Trae、Qoder、Windsurf、Codex、Kiro、Copilot）里添加下面的 MCP 配置，AI 会自动检索 SDK 方法并生成调用代码。你只需要说出需求，比如「开发一个 3 级商品分类页面」。
 
-| 天使童装| 舔果果小铺 | 面馆风格小程序 | AI名片 |
-| :------:| :------: | :------: | :------: |
-|  |  |  |  | 
-| 开源地址 | 开源地址 | 开源地址 | 开源地址 |
-
-&amp;nbsp;
-
-| fire-shop-lite| 培训机构 | 面馆风格小程序 | AI名片 |
-| :------:| :------: | :------: | :------: |
-|  |  |  |  | 
-| 开源地址 | 开源地址 | 开源地址 | 开源地址 |
-
- 联系作者
-
-| ➕微信 | ➕支付宝 | ➕QQ |
-| :------: | :------: | :------: |
-|  |  |  |
-
- 授权协议
-
-MIT License</pre></section>
+json
+{
+  &quot;mcpServers&quot;: {
+    &quot;api工厂&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://common.apifm.com/你的subDomain/mcp/endpoint&quot;,
+      &quot;autoRecall&quot;: true
+    }
+  }
+}
 
 
-<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
+---
+
+ 🧩 开源项目大全
+
+以下项目的后端全部由 api工厂 驱动，无需自建服务器，克隆代码即可运行。完整清单见 开源项目大全。
+
+ 快速选型
+
+| 你的需求 | 推荐项目 |
+| :-- | :-- |
+| 照片浏览 / 交易（AI 人脸识别找照片） | 光影集市 |
+| 盲盒交友社交小程序 | 盲盒交友（uni-app） |
+| 生成 SEO 友好的纯静态官网 | 静筑 Apistatic（CLI 工具） |
+| 微信小程序商城 | wechat-app-mall、天使童装、fire-shop-lite |
+| 餐饮扫码点餐 | bee、面馆风格点餐 |
+| 跨端商城（一套代码多端发布） | 天使童装 uni-app 版、简约商城 |
+| Flutter 原生 App | apifm-flutter-demo、仿瑞幸咖啡、FireShop |
+| H5 商城 | vueMinishop、v-shop |
+| 企业官网 / 个人展示 | qiyeweizan、WX、moments |
+| 行业场景（健身 / 棋牌室 / 酒店 / 烘焙 / 回收 / 饭卡） | 见下文行业场景 |
+
+ 🔥 最新重点项目
+
+| 项目 | 简介 | 地址 |
+| :-- | :-- | :-- |
+| 光影集市 | 摄影师上传作品，用户通过浏览或 AI 人脸识别 找到自己的照片，加入购物车后用账户余额支付，购买后下载原图 | </pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-11-29T21:32:02Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/gooking__apifm-wxapi.json">JSON</a></p></div>
 </main>
 

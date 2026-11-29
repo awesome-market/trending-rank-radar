@@ -131,17 +131,9 @@ var _hmt = _hmt || [];
 
 
 
-DeepLX is a serverless translation service optimized for Cloudflare Workers. Through intelligent proxy endpoint rotation, advanced rate limiting algorithms, caching, and circuit breakers, it avoids HTTP 429 errors more effectively than traditional translation API setups while delivering lower latency. It supports both DeepL and Google Translate.
+DeepLX is a Cloudflare Worker for DeepL and Google translations. It caches translated text and respects the upstream services’ rate limits. You can protect a self-hosted Worker with an optional API key.
 
-
- [!NOTE]
- Unlike paid translation APIs, DeepLX is completely free to use. There are no API keys, subscription fees, or usage-based charges.
-
- Why DeepLX
-
-Unlike paid translation APIs, DeepLX is completely free to use - no API keys, no subscription fees, no usage limits. Simply deploy once and enjoy unlimited translation requests without any cost concerns.
-
- Features &amp; Performance Advantages
+ Features
 
  Multi-Provider Support
 
@@ -149,15 +141,47 @@ Unlike paid translation APIs, DeepLX is completely free to use - no API keys, no
 - Google Translate (/google) - Wide language support and fast processing  
 - Legacy Compatibility (/translate) - Backward compatible endpoint using DeepL
 
- Performance Advantages
+ Reliability
 
-DeepLX has significant improvements in performance and stability compared to the DeepL API. Here are key metric comparisons based on specific network environments:
+- Memory and Cloudflare KV cache successful translations.
+- DeepL requests retry transient network and server errors with exponential backoff.
+- An upstream DeepL rate limit is returned to clients as HTTP 429.
 
-| Metric | DeepL API | DeepLX (Pre-deployed Instance) |
-|--------|-----------|-------------------------------|
-| Rate Limit | 50 requests/sec | 80 requests/sec (8 req/sec × 10 proxy endpoints) |
-| Average Network RTT | ~450ms | ~180ms (edge network acceleration) |
-| HTTP 429 Error Rate | 10-30% | Memory + KV]
+ Security Features
+
+- Optional API Key Authentication: Off by default, enabled by setting API_KEYS
+- Input Validation: Comprehensive parameter validation and text sanitization
+- Rate Limiting: Multi-dimensional rate limiting based on client IP and proxy endpoints
+- CORS Support: Flexible cross-origin resource sharing configuration
+- Security Headers: Automatically adds security-related HTTP headers
+- Error Sanitization: Sensitive information is never exposed
+
+ Architecture Overview
+
+mermaid
+graph TB
+    %% Client Layer
+    subgraph &quot;Client Layer&quot;
+        APIClient[API Client]
+    end
+
+    %% Cloudflare Workers Layer
+    subgraph &quot;Cloudflare Workers&quot;
+        direction TB
+        Router[Hono Router]
+        
+        subgraph &quot;API Endpoints&quot;
+            DeepL[POST /deepl]
+            Google[POST /google]
+            Translate[POST /translate]
+            Debug[POST /debug]
+        end
+        
+        subgraph &quot;Core Middleware &amp; Components&quot;
+            CORS[CORS Handler]
+            Security[Security Middleware]
+            RateLimit[Rate Limiting System]
+            Cache[Dual-layer CacheMemory + KV]
         end
         
         subgraph &quot;Translation Services&quot;
@@ -166,8 +190,6 @@ DeepLX has significant improvements in performance and stability compared to the
         end
         
         subgraph &quot;Support Systems&quot;
-            ProxyManager[Proxy Manager&amp; Load Balancer]
-            CircuitBreaker[Circuit Breaker]
             RetryLogic[Retry Logic]
             ErrorHandler[Error Handler]
         end
@@ -182,7 +204,7 @@ DeepLX has significant improvements in performance and stability compared to the
 
     %% External Services
     subgraph &quot;External Translation APIs&quot;
-        DeepLAPI[DeepL JSONRPC APIwww2.deepl.com]
+        DeepLAPI[DeepL translation endpoint]
         GoogleAPI[Google Translate APItranslate.google.com]
         XDPL[XDPL Proxy ClusterMultiple Vercel Instances]
     end
@@ -198,21 +220,10 @@ DeepLX has significant improvements in performance and stability compared to the
     DeepL -- Security
     Google -- Security
     Translate -- Security
-    Debug -- Security
-    
-    Security -- RateLimit
-    RateLimit -- Cache
-    
-    Cache -- QueryEngine
-    Cache -- GoogleService
-    
-    QueryEngine -- ProxyManager
-    GoogleService -- GoogleAPI
-    
-    ProxyManager -</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/xixu-me/deeplx/issues/91"><span class="rp-item-num">#91</span><span class="rp-item-title">[BUG] DeepL endpoint returns “older version of DeepL” error; Google endpoint works</span><span class="rp-item-extra">2 comments · 2026-11-03</span></a></div></section>
+    Debug -- Secur</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-11-29T21:32:02Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/xixu-me__deeplx.json">JSON</a></p></div>
 </main>
 

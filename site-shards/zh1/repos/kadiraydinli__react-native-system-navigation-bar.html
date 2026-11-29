@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Android system bars and iOS home indicator for React Native.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>26</b></span><span class="rp-stat" title="watchers">👁 <b>4</b></span><span class="rp-stat" title="prs">⑃ <b>46</b></span><span class="rp-stat" title="issues">● <b>34</b></span><span class="rp-stat" title="releases">▤ <b>21</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>26</b></span><span class="rp-stat" title="watchers">👁 <b>4</b></span><span class="rp-stat" title="prs">⑃ <b>50</b></span><span class="rp-stat" title="issues">● <b>34</b></span><span class="rp-stat" title="releases">▤ <b>22</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/lean-back">lean-back</a><a class="rp-topic" href="https://github.com/topics/immersive">immersive</a><a class="rp-topic" href="https://github.com/topics/full-screen">full-screen</a><a class="rp-topic" href="https://github.com/topics/navigation-bar">navigation-bar</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/android">android</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/react-native">react-native</a><a class="rp-topic" href="https://github.com/topics/edge-to-edge">edge-to-edge</a><a class="rp-topic" href="https://github.com/topics/gesture-navigation">gesture-navigation</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2021-05-31</span><a class="rp-meta-bit rp-home" href="https://www.npmjs.com/package/react-native-system-navigation-bar" rel="noopener">www.npmjs.com/package/react-native-system-navigation-bar</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/kadiraydinli/react-native-system-navigation-bar">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Release 3.0.2</span><a class="rp-dl-a" href="https://github.com/kadiraydinli/react-native-system-navigation-bar/releases/tag/v3.0.2">Release-3.0.2 ↓</a><span class="rp-dl-ver">3.0.2</span><span class="rp-dl-date">2026-11-28</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">46</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">34</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">21</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Release 3.1.0</span><a class="rp-dl-a" href="https://github.com/kadiraydinli/react-native-system-navigation-bar/releases/tag/v3.1.0">Release-3.1.0 ↓</a><span class="rp-dl-ver">3.1.0</span><span class="rp-dl-date">2026-11-29</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">50</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">34</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">react-native-system-navigation-bar
 
 
@@ -130,7 +130,7 @@ Control the system bars from React Native: hide or show the navigation and statu
 
  Platform support
 
-Android is the primary platform: every API in this library is implemented there, and the Android methods are silent no-ops on iOS. iOS gets two dedicated methods of its own — setHomeIndicatorAutoHidden and setSystemGesturesDeferred — which are silent no-ops on Android. No method requires a platform check before calling.
+Android is the primary platform: every API in this library is implemented there, and the Android methods are silent no-ops on iOS. iOS gets two dedicated methods of its own — setHomeIndicatorAutoHidden and setSystemGesturesDeferred — which are silent no-ops on Android. The window insets APIs — getWindowInsets and addWindowInsetsListener — report real values on Android and zeros on iOS, where react-native-safe-area-context remains the right tool. No method requires a platform check before calling.
 
 Version 3 supports the New Architecture only and requires React Native 0.76 or newer. It is implemented as a TurboModule. If your app still runs the old architecture, stay on v2.8.0.
 
@@ -174,7 +174,7 @@ SystemNavigationBar.setSystemGesturesDeferred();
 
  API
 
-All methods return a Promise and are available on the default export.
+All methods are available on the default export and return a Promise, except addWindowInsetsListener, which returns a subscription.
 
  hide(bar?)
 
@@ -195,25 +195,19 @@ SystemNavigationBar.hide(&#x27;both&#x27;); // full screen
  show(bar?)
 
 ts
-show(bar?: &#x27;navigation&#x27; | &#x27;status&#x27; | &#x27;both&#x27;): Promise
+show(bar?: &#x27;navigation&#x27; | &#x27;status&#x27; | &#x27;both&#x27;): Promi</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/kadiraydinli/react-native-system-navigation-bar/releases"><b>Release 3.1.0</b> <span class="rp-rel-tag">v3.1.0</span> <span class="rp-item-extra">2026-11-29</span></a><pre class="rp-pre">Features
+
+ window insets: getWindowInsets() and addWindowInsetsListener() report each Android inset type separately — tappable area, system gesture zones, caption bar, display cutout rects and bar visibility — and notify on rotation, fold/unfold, navigation mode, taskbar and desktop window changes (86)
+ caption bar: setCaptionBarAppearance() makes the desktop-windowing header transparent and sets its icon style on Android 15+ (86)
+
+ Bug Fixes
+
+ android: compile with React Native 0.76 and Kotlin 1.9 (86)
+
+No existing API changed. On iOS the new methods are no-ops (the insets snapshot is all zer</pre></section>
 
 
-Shows the given system bar(s) again. Defaults to &#x27;navigation&#x27;. Like hide, it resets the reveal behavior to the platform default. Android only. See WindowInsetsControllerCompat.show).
-
-js
-SystemNavigationBar.show();
-SystemNavigationBar.sh</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/kadiraydinli/react-native-system-navigation-bar/releases"><b>Release 3.0.2</b> <span class="rp-rel-tag">v3.0.2</span> <span class="rp-item-extra">2026-11-28</span></a><pre class="rp-pre">Bug Fixes
-
- android: skip explicit Kotlin plugin when AGP registers the kotlin extension, fixing builds on Android Gradle Plugin 9 (83) — thanks @gabrieldonadel
-
- New Contributors
-
- @gabrieldonadel made their first contribution in 83
-
-Full Changelog: https://github.com/kadiraydinli/react-native-system-navigation-bar/compare/v3.0.1...v3.0.2</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-11-28T21:28:37Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-11-29T21:32:02Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/kadiraydinli__react-native-system-navigation-bar.json">JSON</a></p></div>
 </main>
 
