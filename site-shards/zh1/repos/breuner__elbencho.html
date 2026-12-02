@@ -158,7 +158,7 @@ elbencho was inspired by traditional storage benchmark tools like fio, mdtest an
  Unified latency, throughput, IOPS benchmark for file, object &amp; block storage
  Supports local and shared storage through distributed service mode
  For modern NVMe storage or classic spinning disk storage
- GPU storage access performance testing through Nvidia CUDA / GPUDirect Storage (GDS) or AMD HIP / hipFile
+ GPU storage access performance testing through NVIDIA CUDA &amp; AMD HIP
  Live statistics show how the system behaves under load
  Results by first and by last finished thread
  CSV file output to easily create graphs in spreadsheet apps or via elbencho-chart tool
@@ -180,13 +180,13 @@ Building elbencho requires a C++17 compatible compiler, such as gcc version 7.x 
  Dependencies for Debian/Ubuntu
 
 bash
-sudo apt -y install build-essential cmake debhelper devscripts fakeroot git libaio-dev libboost-filesystem-dev libboost-json-dev libboost-program-options-dev libboost-thread-dev libcurl4-openssl-dev libnuma-dev lintian libssl-dev uuid-dev zlib1g-dev
+sudo apt -y install build-essential cmake debhelper devscripts fakeroot git libaio-dev libboost-filesystem-dev libboost-json-dev libboost-program-options-dev libboost-thread-dev libcurl4-openssl-dev libnuma-dev lintian libssl-dev liburing-dev uuid-dev zlib1g-dev
 
 
  Dependencies for RHEL/CentOS/Rocky
 
 bash
-sudo yum -y install boost-devel cmake gcc-c++ git libaio-devel libarchive libcurl-devel libuuid-devel make numactl-devel openssl-devel rpm-build zlib zlib-devel
+sudo yum -y install boost-devel cmake gcc-c++ git libaio-devel libarchive libcurl-devel libuuid-devel liburing-devel make numactl-devel openssl-devel rpm-build zlib zlib-devel
 
 
  On RHEL / CentOS 7.x: Prepare Environment with newer gcc Version
@@ -202,7 +202,9 @@ scl enable devtoolset-8 bash  alternatively: source /opt/rh/devtoolset-8/enable
 
 The scl enable command enters a shell in which the environment variables are pointing to a newer gcc version. (The standard gcc version of the system remains unchanged.) Use this shell to run make later. The resulting executable can run outside of this shell.
 
- Build &amp; Install</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/breuner/elbencho/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">Question about --timelimit</span><span class="rp-item-extra">7 comments · 2021-06-24</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/120"><span class="rp-item-num">#120</span><span class="rp-item-title">Report per-phase S3 error counts broken down by HTTP status, timeout and connection failure (follow-up to #52)</span><span class="rp-item-extra">3 comments · 2026-09-17</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">Report metadata operation time?</span><span class="rp-item-extra">1 comments · 2023-08-03</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/55"><span class="rp-item-num">#55</span><span class="rp-item-title">Add more context to data verification errors</span><span class="rp-item-extra">0 comments · 2024-06-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/breuner/elbencho/releases"><b>v3.4.1</b> <span class="rp-rel-tag">v3.4-1</span> <span class="rp-item-extra">2026-11-20</span></a><pre class="rp-pre">What&#x27;s new
+ Build &amp; Install
+
+Start b</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/breuner/elbencho/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">Question about --timelimit</span><span class="rp-item-extra">7 comments · 2021-06-24</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/120"><span class="rp-item-num">#120</span><span class="rp-item-title">Report per-phase S3 error counts broken down by HTTP status, timeout and connection failure (follow-up to #52)</span><span class="rp-item-extra">3 comments · 2026-09-17</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">Report metadata operation time?</span><span class="rp-item-extra">1 comments · 2023-08-03</span></a><a class="rp-item" href="https://github.com/breuner/elbencho/issues/55"><span class="rp-item-num">#55</span><span class="rp-item-title">Add more context to data verification errors</span><span class="rp-item-extra">0 comments · 2024-06-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/breuner/elbencho/releases"><b>v3.4.1</b> <span class="rp-rel-tag">v3.4-1</span> <span class="rp-item-extra">2026-11-20</span></a><pre class="rp-pre">What&#x27;s new
 
 The changelog is available here.
 
@@ -224,7 +226,7 @@ These downloads are available in the assets section:
 Static executables have no e</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-01T04:22:17Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-02T12:06:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/breuner__elbencho.json">JSON</a></p></div>
 </main>
 

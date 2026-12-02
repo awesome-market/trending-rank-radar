@@ -132,13 +132,11 @@ Currently, Tor Android is built with the following versions of tor, libevent, op
 |:----------|----------------------------------------------------------------------------------:|
 | tor       |        0.4.9.17 |
 | libevent  | 2.1.13 |
-| OpenSSL   |            3.5.9 |
+| OpenSSL   |          3.5.10 |
 | zlib      |                           1.4 |
 | zstd      |                         1.6.0 |
 
 Tor Android binaries are available on the Guardian Project Maven Repository
-
-As of late 2026, a Changelog for new releases is available in CHANGELOG.md
 
 Tor protects your privacy on the internet by hiding the connection between your Internet address and the services you use. We believe Tor  is reasonably secure, but please ensure you read the instructions and  configure it properly. Learn more at https://torproject.org/
 
@@ -184,17 +182,19 @@ SOCKSPort 0.0.0.0:9050
 SocksPolicy accept :
 
 
-Additionally, on AAndroid 17 and up, declaring ACCESS_LOCAL_NETWORK on its own is not enough to access devices on your LAN. You _also_ have to request the user&#x27;s consent for the ACCESS_LOCAL_NETWORKS at runtime. More information on this new Android 17 requirement can be found here...
+Additionally, on Android 17 and up, declaring ACCESS_LOCAL_NETWORK on its own is not enough to access devices on your LAN. You _also_ have to request the user&#x27;s consent for the ACCESS_LOCAL_NETWORKS at runtime. More information on this new Android 17 requirement can be found here...
 
  Minimum Requirements for apps using tor-android
 
 - In order to use tor-android you need to target Android API 24 or higher.
 - It runs on all standard Android architectures: arm64-v8a, armeabi-v7a, x86_64(x86 support is possible but is off by default)
 
- Building </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/64"><span class="rp-item-num">#64</span><span class="rp-item-title">document how to use TorService with foreground priority via binding</span><span class="rp-item-extra">7 comments · 2021-12-16</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/185"><span class="rp-item-num">#185</span><span class="rp-item-title">tor_raw_abort native common crash</span><span class="rp-item-extra">4 comments · 2026-02-04</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/167"><span class="rp-item-num">#167</span><span class="rp-item-title">Tor Raw Abort Crash</span><span class="rp-item-extra">4 comments · 2025-06-16</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/169"><span class="rp-item-num">#169</span><span class="rp-item-title">Add Methods to JNI Code in Tor Fork</span><span class="rp-item-extra">3 comments · 2025-06-29</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/66"><span class="rp-item-num">#66</span><span class="rp-item-title">some timestamps are in javadoc and bundle.jar break reproducibility</span><span class="rp-item-extra">2 comments · 2021-12-19</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/80"><span class="rp-item-num">#80</span><span class="rp-item-title">crashes on slow devices when obtaining the control socket&#x27;s file descriptor</span><span class="rp-item-extra">2 comments · 2022-06-02</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/70"><span class="rp-item-num">#70</span><span class="rp-item-title">Ship proguard consumer config</span><span class="rp-item-extra">2 comments · 2022-02-07</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/56"><span class="rp-item-num">#56</span><span class="rp-item-title">NullPointerException when accessing TorControlConnection too early</span><span class="rp-item-extra">2 comments · 2021-11-25</span></a></div></section>
+ Building tor-android
+
+tor-android is generally built on Linux, but it can also be built</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/64"><span class="rp-item-num">#64</span><span class="rp-item-title">document how to use TorService with foreground priority via binding</span><span class="rp-item-extra">7 comments · 2021-12-16</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/185"><span class="rp-item-num">#185</span><span class="rp-item-title">tor_raw_abort native common crash</span><span class="rp-item-extra">4 comments · 2026-02-04</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/66"><span class="rp-item-num">#66</span><span class="rp-item-title">some timestamps are in javadoc and bundle.jar break reproducibility</span><span class="rp-item-extra">2 comments · 2021-12-19</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/80"><span class="rp-item-num">#80</span><span class="rp-item-title">crashes on slow devices when obtaining the control socket&#x27;s file descriptor</span><span class="rp-item-extra">2 comments · 2022-06-02</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/70"><span class="rp-item-num">#70</span><span class="rp-item-title">Ship proguard consumer config</span><span class="rp-item-extra">2 comments · 2022-02-07</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/56"><span class="rp-item-num">#56</span><span class="rp-item-title">NullPointerException when accessing TorControlConnection too early</span><span class="rp-item-extra">2 comments · 2021-11-25</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/173"><span class="rp-item-num">#173</span><span class="rp-item-title">Airplane mode doesn&#x27;t seem to reactivate Tor</span><span class="rp-item-extra">1 comments · 2025-08-15</span></a><a class="rp-item" href="https://github.com/guardianproject/tor-android/issues/135"><span class="rp-item-num">#135</span><span class="rp-item-title">Error Report: Connection Issues and Empty Responses with Response Code 204 in Tor Android Library in webview </span><span class="rp-item-extra">1 comments · 2024-01-01</span></a></div></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-01T04:22:17Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-02T12:06:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/guardianproject__tor-android.json">JSON</a></p></div>
 </main>
 

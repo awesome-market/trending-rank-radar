@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">学園アイドルマスター（学マス）小助手 | Assistant For Gakuen Idolmaster</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>25</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>26</b></span><span class="rp-stat" title="issues">● <b>23</b></span><span class="rp-stat" title="releases">▤ <b>41</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>303</b></span><span class="rp-stat" title="forks">⑂ <b>25</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>26</b></span><span class="rp-stat" title="issues">● <b>23</b></span><span class="rp-stat" title="releases">▤ <b>42</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">AGPL-3.0</span><span class="rp-meta-bit">Created 2025-05-22</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/SuperWaterGod/MaaGakumasu">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.5.4</span><a class="rp-dl-a" href="https://github.com/SuperWaterGod/MaaGakumasu/releases/tag/v1.5.4">v1.5.4 ↓</a><span class="rp-dl-ver">1.5.4</span><span class="rp-dl-date">2026-11-19</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">41</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.6.0</span><a class="rp-dl-a" href="https://github.com/SuperWaterGod/MaaGakumasu/releases/tag/v1.6.0">v1.6.0 ↓</a><span class="rp-dl-ver">1.6.0</span><span class="rp-dl-date">2026-12-02</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">303</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">MaaGakumasu
 
 基于全新架构的 学園アイドルマスター(学マス) 小助手。图像技术 + 模拟控制 + 深度学习，解放双手！  
@@ -149,7 +149,7 @@ var _hmt = _hmt || [];
 | 模块 | 当前支持 |
 | --- | --- |
 | 启动与日常 | 启动游戏、领取活动费、邮箱礼物、任务奖励、每周免费礼包 |
-| 竞赛挑战 | 指定挑战、自动选择分差最小的对手、无编队时自动编队 |
+| 竞赛挑战 | 可按分差、对手评分、随机或固定位置选择对手，无编队时自动编队 |
 | 社团互动 | 自动请求库存较少的物品，或按配置指定请求 |
 | 安排工作 | 领取奖励、自动或指定偶像、自动或指定工作时长 |
 | 商店购买 | 扭蛋、金币/AP 兑换、推荐物品与碎片兑换，支持自动免费刷新 |
@@ -253,31 +253,36 @@ chmod a+x python/bin/python3
 ./MFAAvalonia
 
 
-若启动失败并提示缺少运行库，请按提示安装 .NET 运行库。若系统提示“Apple 无法检查其是否包含恶意软件”，请在“系统设置”中的“隐私与安全性”里选择</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/44"><span class="rp-item-num">#44</span><span class="rp-item-title">希望可以调整dmm版的鼠标点击频率</span><span class="rp-item-extra">13 comments · 2026-10-04</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/48"><span class="rp-item-num">#48</span><span class="rp-item-title">智能P卡</span><span class="rp-item-extra">5 comments · 2026-11-21</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/45"><span class="rp-item-num">#45</span><span class="rp-item-title">无法连续培育</span><span class="rp-item-extra">5 comments · 2026-10-05</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/49"><span class="rp-item-num">#49</span><span class="rp-item-title">饮料已满导致自动培育卡住</span><span class="rp-item-extra">1 comments · 2026-11-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/SuperWaterGod/MaaGakumasu/releases"><b>v1.5.4</b> <span class="rp-rel-tag">v1.5.4</span> <span class="rp-item-extra">2026-11-19</span></a><pre class="rp-pre">1.5.4 (2026-11-18)
+若启动失败并提示缺少运行库，请按提示安装 .NET 运行库。若系统提示“Apple 无法检查其是否包含恶意软件”，请在“系统设置”中的“隐私与安全</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/44"><span class="rp-item-num">#44</span><span class="rp-item-title">希望可以调整dmm版的鼠标点击频率</span><span class="rp-item-extra">13 comments · 2026-10-04</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/48"><span class="rp-item-num">#48</span><span class="rp-item-title">智能P卡</span><span class="rp-item-extra">5 comments · 2026-11-21</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/45"><span class="rp-item-num">#45</span><span class="rp-item-title">无法连续培育</span><span class="rp-item-extra">5 comments · 2026-10-05</span></a><a class="rp-item" href="https://github.com/SuperWaterGod/MaaGakumasu/issues/49"><span class="rp-item-num">#49</span><span class="rp-item-title">饮料已满导致自动培育卡住</span><span class="rp-item-extra">1 comments · 2026-11-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/SuperWaterGod/MaaGakumasu/releases"><b>v1.6.0</b> <span class="rp-rel-tag">v1.6.0</span> <span class="rp-item-extra">2026-12-02</span></a><pre class="rp-pre">1.6.0 (2026-12-02)
 
  ✨ 新功能
 
-- (produce) 新增冰渡香名江培育卡片及偶像支持 @SuperWaterGod
+- (produce) 新增培育出牌决策数据采集与技能卡匹配 @SuperWaterGod
+
+- (produce) 新增对局战斗状态识别与折叠控制台日志 @SuperWaterGod
+
+- (produce) 接入整轮培育与奖励采集并统一业务模块 @SuperWaterGod
+
+- (produce) 新增结算画面识别与最终评价校验 @SuperWaterGod
+
+- (produce) 新增选择频率分析脚本并修正 SP 候选展示 @SuperWaterGod
+
+- (produce) 完善培育会话录制与报告展示 @SuperWaterGod
+
+- (produce) 新增培育离线审计与报告生成能力 @SuperWaterGod
+
+- (produce) [breaking] 将培育回放报告切换为 HTML 并记录最终试镜结果 @SuperWaterGod
+
+- (produce) 完善培育结算返回与续跑判定 @SuperWaterGod
+
+- (produce) 新增共享本体图标缓存并支持培育页面图标匹配 @SuperWaterGod
+
+- (produce) 增强培育图标缓存识别并支持确认页学习 @SuperWaterGod
+
+- (produce) [breaking] 新增培育资源数据库与素材增量更新 @SuperW</pre></section>
 
 
- 🐛 Bug修复
-
-- (produce) 接入培育世代识别节点避免流程卡滞 @SuperWaterGod
-
-- (produce) 更新培育选择偶像中文图片资源 @SuperWaterGod
-
-- (produce) 修正培育卡片中文歌曲名与效果名称 @SuperWaterGod
-
-
- 🚜 代码重构
-
-- (tools) 重构偶像卡同步脚本并移除旧更新工具 @SuperWaterGod
-
-
-已有 Mirror酱 CDK？点击前往高速下载</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-01T04:22:17Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-02T12:06:37Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/SuperWaterGod__MaaGakumasu.json">JSON</a></p></div>
 </main>
 
