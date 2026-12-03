@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc"></p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>304</b></span><span class="rp-stat" title="forks">⑂ <b>52</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>110</b></span><span class="rp-stat" title="releases">▤ <b>14</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>305</b></span><span class="rp-stat" title="forks">⑂ <b>52</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>110</b></span><span class="rp-stat" title="releases">▤ <b>15</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2025-10-04</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.19</span><a class="rp-dl-a" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/releases/tag/v1.0.19">v1.0.19 ↓</a><span class="rp-dl-ver">1.0.19</span><span class="rp-dl-date">2026-11-19</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">304</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">52</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">110</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">14</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.20</span><a class="rp-dl-a" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/releases/tag/v1.0.20">v1.0.20 ↓</a><span class="rp-dl-ver">1.0.20</span><span class="rp-dl-date">2026-12-03</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">305</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">52</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">110</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">15</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">ComfyUI 启动器
 
  版本：v1.0.15
@@ -176,6 +176,7 @@ python __main__.py help [command]          完整帮助
 - 配置管理: 保存和管理启动参数配置
 - 路径配置: 支持自定义 ComfyUI 根目录与 Python 解释器路径
 - CLI 模式: 无 GUI 后台启动/停止/状态查询，适合服务器与自动化场景
+- 进阶服务（v1.0.20+）：可按环境安装和管理 OpenJutsu、H3 短剧工作台和 WebUI 工作台。首页可选择随 ComfyUI 一起启动的服务。
 
  版本与更新
 - 获取并展示版本信息
@@ -219,23 +220,23 @@ bash
 - build_parameters.json 自动更新版本号与构建时间（dev 环境 fallback 到 sys.executable mtime，见 core/build_meta.py）
 
  说明
-- Nuitka 构建产物体积更小、启动更快（build_parameters.json 中 mode: nuitka_release）。
-- 若自定义图标，替换 assets/rabbit.ico 即可。
-- 调试日志可通过在 launcher 目录下创建</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/110"><span class="rp-item-num">#110</span><span class="rp-item-title">v9整合包启动日志输出python标准输出流与子进程输出流编码不一错误</span><span class="rp-item-extra">6 comments · 2026-10-21</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/104"><span class="rp-item-num">#104</span><span class="rp-item-title">9月2日，今天comfyui的自动补全提示词的插件不能正常用的问题被我用WB修复，我把相关日志发您。希望可以有利于下一个版本升级</span><span class="rp-item-extra">1 comments · 2026-09-02</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/93"><span class="rp-item-num">#93</span><span class="rp-item-title">base版comfyui_mienodes无法正常加载</span><span class="rp-item-extra">1 comments · 2026-08-05</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/89"><span class="rp-item-num">#89</span><span class="rp-item-title">Launcher 标题栏颜色跟随明暗主题 及 Nuitka/Enigma 打包问题修复建议</span><span class="rp-item-extra">1 comments · 2026-06-30</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/87"><span class="rp-item-num">#87</span><span class="rp-item-title">建议新增环境硬件列表</span><span class="rp-item-extra">1 comments · 2026-06-24</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">关于插件管理自定义</span><span class="rp-item-extra">1 comments · 2026-01-31</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/102"><span class="rp-item-num">#102</span><span class="rp-item-title">9月2日，今天comfyui发现日志有这一个关于插件错误的提示，不知道怎么操作，请帮看一下，谢谢</span><span class="rp-item-extra">0 comments · 2026-09-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/releases"><b>v1.0.19</b> <span class="rp-rel-tag">v1.0.19</span> <span class="rp-item-extra">2026-11-19</span></a><pre class="rp-pre">v1.0.19 更新内容
+- Nuitka 构建产物体积更小、启动更快（build_parameters.json 中 m</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/110"><span class="rp-item-num">#110</span><span class="rp-item-title">v9整合包启动日志输出python标准输出流与子进程输出流编码不一错误</span><span class="rp-item-extra">6 comments · 2026-10-21</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/104"><span class="rp-item-num">#104</span><span class="rp-item-title">9月2日，今天comfyui的自动补全提示词的插件不能正常用的问题被我用WB修复，我把相关日志发您。希望可以有利于下一个版本升级</span><span class="rp-item-extra">1 comments · 2026-09-02</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/93"><span class="rp-item-num">#93</span><span class="rp-item-title">base版comfyui_mienodes无法正常加载</span><span class="rp-item-extra">1 comments · 2026-08-05</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/89"><span class="rp-item-num">#89</span><span class="rp-item-title">Launcher 标题栏颜色跟随明暗主题 及 Nuitka/Enigma 打包问题修复建议</span><span class="rp-item-extra">1 comments · 2026-06-30</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/87"><span class="rp-item-num">#87</span><span class="rp-item-title">建议新增环境硬件列表</span><span class="rp-item-extra">1 comments · 2026-06-24</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">关于插件管理自定义</span><span class="rp-item-extra">1 comments · 2026-01-31</span></a><a class="rp-item" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/issues/102"><span class="rp-item-num">#102</span><span class="rp-item-title">9月2日，今天comfyui发现日志有这一个关于插件错误的提示，不知道怎么操作，请帮看一下，谢谢</span><span class="rp-item-extra">0 comments · 2026-09-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/MieMieeeee/ComfyUI-Mie-Package-Launcher/releases"><b>v1.0.20</b> <span class="rp-rel-tag">v1.0.20</span> <span class="rp-item-extra">2026-12-03</span></a><pre class="rp-pre">更新内容
 
- 插件更新修复（issue 111）
+- 首页新增「同时启动」。当前环境装有进阶服务时，可选择随 ComfyUI 启动的服务，选择按环境保存。ComfyUI 就绪后再启动所选服务，启动失败会显示原因和日志路径。
+- 「进阶服务」可管理 OpenJutsu、H3 短剧工作台和 WebUI 工作台，统一显示安装状态、版本、日志、更新和移除入口。
+- 三项服务的网页监听跟随首页的局域网访问开关。OpenJutsu 的局域网登录使用用户自行配置的 OPENJUTSU_PASSWORD，未配置密码时可以在本机打开。
 
-- 根因修复：插件更新/安装报「cm-cli update 退出码 1」。整合包自带 PortableGit（tools/PortableGit/bin/git.exe）不在系统 PATH 里，而 ComfyUI-Manager 的命令行（cm-cli）在启动时要 import git，找不到就直接崩溃 —— 之前启动器启动 ComfyUI 时会带上 git 路径，调用 cm-cli 时却漏了。现在两条路径统一：cm-cli 子进程会显式拿到 git 可执行文件。
-  - 症状：所有插件的「更新选中 / 更新全部 / 安装」都失败，弹窗只有一句「退出码 1」。
-  - 影响面：只在「系统 PATH 里没有 git」的整合包环境上出现（装了 Git for Windows 的不受影响）。
-- 失败原因不再只剩一句「退出码 1」：更新/安装失败时，弹窗直接展示 cm-cli 的原始输出（含完整报错栈），并提供「复制详情」按钮，用户自己就能判断是网络、依赖还是插件的问题；CLI 的 plugins install / update plugins --json 新增 error_detail 字段，agent 可直接读取。
+ 修复与优化
 
- H3 短剧工作台（Beta）+ 伴生服务框架
+- 修复首次进入 ComfyUI 实时日志时整份日志在界面线程读取导致的卡顿。现在后台倒读近期日志，切换环境或清空时会丢弃旧的回填结果。
+- 修复 Windows 图形界面启动 OpenJutsu 时，密码检查因无效的标准输入句柄而失败的问题。兼容便携 Python 中的 WebUI 工作台导入。
+- Windows 环境安装 OpenJutsu 后，启动器为 ComfyUI 子进程设置 AIOHTTP_NOSENDFILE=1，改善视频拖动进度条时的文件传输兼容性。已运行的 ComfyUI 需重启生效。
+- 优化进阶服务状态探测和端口查询，减少界面切换时的阻塞。
 
-- 新增 H3 短剧工作台（服务 id h3-</pre></section>
+下载 ZIP 后完整解压，运行其中的 ComfyUI启动器.exe。命令行入口为同目录的 ComfyUI启动器-CLI.c</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-02T12:06:37Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-03T16:12:47Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/MieMieeeee__ComfyUI-Mie-Package-Launcher.json">JSON</a></p></div>
 </main>
 
