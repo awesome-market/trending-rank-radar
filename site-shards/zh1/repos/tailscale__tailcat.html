@@ -109,7 +109,7 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/tailscale">tailscale</a>
         <span class="rp-sep">/</span><span class="rp-name">tailcat</span>
       </h1>
-      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#43</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#33</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#117</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#90</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#195</b></a></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#105</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#85</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#191</b></a></div>
     </div>
     <p class="rp-desc">like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane</p>
     <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>11,611</b></span><span class="rp-stat" title="forks">⑂ <b>543</b></span><span class="rp-stat" title="watchers">👁 <b>35</b></span><span class="rp-stat" title="prs">⑃ <b>130</b></span><span class="rp-stat" title="issues">● <b>76</b></span><span class="rp-stat" title="releases">▤ <b>8</b></span></div>
@@ -119,7 +119,7 @@ var _hmt = _hmt || [];
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/tailscale/tailcat">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.8.0</span><a class="rp-dl-a" href="https://github.com/tailscale/tailcat/releases/tag/v0.8.0">v0.8.0 ↓</a><span class="rp-dl-ver">0.8.0</span><span class="rp-dl-date">2026-11-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+593</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+1,435</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+2,915</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">11,611</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">543</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">35</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">130</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">76</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.8.0</span><a class="rp-dl-a" href="https://github.com/tailscale/tailcat/releases/tag/v0.8.0">v0.8.0 ↓</a><span class="rp-dl-ver">0.8.0</span><span class="rp-dl-date">2026-11-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+1,413</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+2,898</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">11,611</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">543</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">35</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">130</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">76</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">&quot;Tailscale without Tailscale, by Tailscale&quot;
 
 
@@ -219,7 +219,7 @@ $
 - Server.AllowedClients and Server.AddAllowedClient are replaced by the Server.AllowClient hook, a func(key.NodePublic) bool asked about each client as it connects, so a program embedding tailcat can decide at runtime, for example from a database, instead of listing every key up front. A nil hook allows all clients. The hook runs without any server lock held, so it may block and may call other Server methods. For a list of keys, the new KeySet type&#x27;s Contains method is a ready-made hook: s.AllowClient = allow.Contains. The new Server.DisconnectClient</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-02T12:06:37Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-03T00:14:38Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/tailscale__tailcat.json">JSON</a></p></div>
 </main>
 
