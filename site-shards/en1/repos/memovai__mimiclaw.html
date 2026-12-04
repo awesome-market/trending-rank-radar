@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">MimiClaw: Personal Agent on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS. On device Muse.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,851</b></span><span class="rp-stat" title="forks">⑂ <b>898</b></span><span class="rp-stat" title="watchers">👁 <b>49</b></span><span class="rp-stat" title="prs">⑃ <b>117</b></span><span class="rp-stat" title="issues">● <b>78</b></span><span class="rp-stat" title="releases">▤ <b>2</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,850</b></span><span class="rp-stat" title="forks">⑂ <b>898</b></span><span class="rp-stat" title="watchers">👁 <b>49</b></span><span class="rp-stat" title="prs">⑃ <b>118</b></span><span class="rp-stat" title="issues">● <b>78</b></span><span class="rp-stat" title="releases">▤ <b>2</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/clawdbot">clawdbot</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/memory">memory</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/openclaw">openclaw</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/assistant">assistant</a><a class="rp-topic" href="https://github.com/topics/edge-ai-agents">edge-ai-agents</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/personal-agent">personal-agent</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/muse">muse</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">C</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-02-04</span><a class="rp-meta-bit rp-home" href="https://mimiclaw.io" rel="noopener">mimiclaw.io</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/memovai/mimiclaw">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.1.1</span><a class="rp-dl-a" href="https://github.com/memovai/mimiclaw/releases/tag/v0.1.1">v0.1.1 ↓</a><span class="rp-dl-ver">0.1.1</span><span class="rp-dl-date">2026-03-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+6</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">5,851</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">898</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">117</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">78</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.1.1</span><a class="rp-dl-a" href="https://github.com/memovai/mimiclaw/releases/tag/v0.1.1">v0.1.1 ↓</a><span class="rp-dl-ver">0.1.1</span><span class="rp-dl-date">2026-03-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">5,850</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">898</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">118</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">78</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">MimiClaw: Pocket AI Assistant on a $5 Chip
 
 
@@ -153,102 +153,20 @@ MimiClaw turns a tiny ESP32-S3 board into a personal AI assistant. Plug it into 
 
 !
 
-You send a message on Telegram. The ESP32-S3 picks it up over WiFi, feeds it into an agent loop — the LLM thinks, calls tools, reads memory — and sends the reply back. Supports both Anthropic (Claude) and OpenAI (GPT) as providers, switchable at runtime. Everything runs on a single $5 chip with all your data stored locally on flash.
+Telegram, Feishu and WebSocket messages enter the same FreeRTOS agent loop. The ESP32-S3 selects context from flash, calls a remote Anthropic, OpenAI or Gemini model, executes the requested tools and returns the reply. Session history and memory persist on the board. Selected context and tool results travel to the configured model endpoint.
 
- Quick Start
+ Benchmarks
 
- What You Need
+These measurements come from the final thesis Personal Agents on Resource-Constrained Edge Devices (chapters 3–6). Each row describes its own experiment on ESP32-S3 with 8 MiB PSRAM and remote inference.
 
-- An ESP32-S3 dev board with 16 MB flash and 8 MB PSRAM (e.g. Xiaozhi AI board, ~$10)
-- A USB Type-C cable
-- A Telegram bot token — talk to @BotFather on Telegram to create one
-- An Anthropic API key — from console.anthropic.com, or an OpenAI API key — from platform.openai.com
-
- Install
-
-bash
- You need ESP-IDF v5.5+ installed first:
- https://docs.espressif.com/projects/esp-idf/en/v5.5.2/esp32s3/get-started/
-
-git clone https://github.com/memovai/mimiclaw.git
-cd mimiclaw
-
-idf.py set-target esp32s3
-
-
-
-Ubuntu Install
-
-Recommended baseline:
-
-- Ubuntu 22.04/24.04
-- Python = 3.10
-- CMake = 3.16
-- Ninja = 1.10
-- Git = 2.34
-- flex = 2.6
-- bison = 3.8
-- gperf = 3.1
-- dfu-util = 0.11
-- libusb-1.0-0, libffi-dev, libssl-dev
-
-Install and build on Ubuntu:
-
-bash
-sudo apt-get update
-sudo apt-get install -y git wget flex bison gperf python3 python3-pip python3-venv \
-  cmake ninja-build ccache libffi-dev libssl-dev dfu-util libusb-1.0-0
-
-./scripts/setup_idf_ubuntu.sh
-./scripts/build_ubuntu.sh
-
-
-
-
-
-macOS Install
-
-Recommended baseline:
-
-- macOS 12/13/14
-- Xcode Command Line Tools
-- Homebrew
-- Python = 3.10
-- CMake = 3.16
-- Ninja = 1.10
-- Git = 2.34
-- flex = 2.6
-- bison = 3.8
-- gperf = 3.1
-- dfu-util = 0.11
-- libusb, libffi, openssl
-
-Install and build on macOS:
-
-bash
-xcode-select --install
-/bin/bash -c &quot;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&quot;
-
-./scripts/setup_idf_macos.sh
-./scripts/build_macos.sh
-
-
-
-
- Configure
-
-MimiClaw uses a two-layer config system: build-time defaults in mimi_secrets.h, with runtime overrides via the serial CLI. CLI values are stored in NVS flash and take priority over build-time values.
-
-bash
-cp main/mimi_secrets.h.example main/mimi_secrets.h
-
-
-Edit main/mimi_secrets.h:
-
-c
-define MIMI_SECRET_WIFI_SSID       &quot;YourWiFiName&quot;
-define MIMI_SECRET_WIFI_PASS       &quot;YourWiFiPassword&quot;
-define MIMI_SECRET_TG_TOKEN        &quot;123456:ABC-DEF1234ghIkl</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/68"><span class="rp-item-num">#68</span><span class="rp-item-title">[Bug] not installing</span><span class="rp-item-extra">8 comments · 2026-02-20</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/166"><span class="rp-item-num">#166</span><span class="rp-item-title">现在的工程支持Deepseek的api吗？</span><span class="rp-item-extra">7 comments · 2026-03-31</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">[Bug] HTTP request failed: ESP_ERR_NOT_SUPPORTED</span><span class="rp-item-extra">6 comments · 2026-02-16</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/142"><span class="rp-item-num">#142</span><span class="rp-item-title">[Feature] any hope for Lilygo T-Display S3 support?</span><span class="rp-item-extra">5 comments · 2026-03-11</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/116"><span class="rp-item-num">#116</span><span class="rp-item-title">[Feature] Ollama provider</span><span class="rp-item-extra">5 comments · 2026-03-04</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/78"><span class="rp-item-num">#78</span><span class="rp-item-title">[Bug] Get Current Time</span><span class="rp-item-extra">5 comments · 2026-02-22</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/164"><span class="rp-item-num">#164</span><span class="rp-item-title">[Question] feishu 集成报错</span><span class="rp-item-extra">4 comments · 2026-03-30</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/108"><span class="rp-item-num">#108</span><span class="rp-item-title">Compilation fails on the add-feishu-integration branch</span><span class="rp-item-extra">4 comments · 2026-02-28</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/memovai/mimiclaw/discussions/153"><span class="rp-item-num">#153</span><span class="rp-item-title">连接不上proxy</span><span class="rp-item-extra">1 comments · 2026-03-16</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/discussions/151"><span class="rp-item-num">#151</span><span class="rp-item-title">Welcome to mimiclaw Discussions!</span><span class="rp-item-extra">0 comments · 2026-03-16</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/memovai/mimiclaw/releases"><b>v0.1.1</b> <span class="rp-rel-tag">v0.1.1</span> <span class="rp-item-extra">2026-03-17</span></a><pre class="rp-pre">Flashing Guide
+| Study | Workload and comparison | Measured result |
+|---|---|---|
+| Full τ-bench | 115 retail and 50 airline tasks, three trials per task per host. The device and laptop ran the same Gemini 3.7 Flash policy. The simulator and database ran on the laptop. | Success per trial was 78.8% on device and 80.4% on laptop. The paired difference was −1.6 percentage points (95% interval −3.6 to +0.4). All 990 episodes finished. |
+| Adapted PinchBench | 52 tasks, three trials per model. A trial passed at a score of 0.5 or higher. | GPT-5.4 and Gemini 3.7 Flash each passed 38/52 tasks at least once. They passed all three trials on 33/52 and 21/52 respectively. |
+| Local CSV tools | Three selected tasks, three repetitions in each of four conditions. Compare paged reads with streaming operators under the same prompt. | Mean numerical-section correctness rose from 16.1% to 43.5%. Cumulative request-body bytes fell 42.3%. Mean reply time did not fall. |
+| Memory selection | 144 questions over nine reconstructed historical conversations, with the same 2 KiB prompt budget. | Query-ranked flat selection answered 48/144 correctly against 12/144 without the query signal. The gain was 25.0 points (conversation-bootstrap 95% interval 16.7 to 32.6). |
+| Guarded plans | GPT-5.4, 36 held-out tasks, 431 scored runs across four configurations. | Mean calls fell from 8.1 to 5.8 and mean score moved from 0.728 to 0.757, meeting the prespecified non-inferiority margin. The batching instruction alone accounted for about two thirds of the call reduction. |
+| Packaged Lua skills | Eight device-feasible SkillsBench tasks, three trials per task in each condition. | Packaged libraries solved 20/24 runs, versus 5/24 with</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/68"><span class="rp-item-num">#68</span><span class="rp-item-title">[Bug] not installing</span><span class="rp-item-extra">8 comments · 2026-02-20</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/166"><span class="rp-item-num">#166</span><span class="rp-item-title">现在的工程支持Deepseek的api吗？</span><span class="rp-item-extra">7 comments · 2026-03-31</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">[Bug] HTTP request failed: ESP_ERR_NOT_SUPPORTED</span><span class="rp-item-extra">6 comments · 2026-02-16</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/142"><span class="rp-item-num">#142</span><span class="rp-item-title">[Feature] any hope for Lilygo T-Display S3 support?</span><span class="rp-item-extra">5 comments · 2026-03-11</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/116"><span class="rp-item-num">#116</span><span class="rp-item-title">[Feature] Ollama provider</span><span class="rp-item-extra">5 comments · 2026-03-04</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/78"><span class="rp-item-num">#78</span><span class="rp-item-title">[Bug] Get Current Time</span><span class="rp-item-extra">5 comments · 2026-02-22</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/164"><span class="rp-item-num">#164</span><span class="rp-item-title">[Question] feishu 集成报错</span><span class="rp-item-extra">4 comments · 2026-03-30</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/issues/108"><span class="rp-item-num">#108</span><span class="rp-item-title">Compilation fails on the add-feishu-integration branch</span><span class="rp-item-extra">4 comments · 2026-02-28</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/memovai/mimiclaw/discussions/153"><span class="rp-item-num">#153</span><span class="rp-item-title">连接不上proxy</span><span class="rp-item-extra">1 comments · 2026-03-16</span></a><a class="rp-item" href="https://github.com/memovai/mimiclaw/discussions/151"><span class="rp-item-num">#151</span><span class="rp-item-title">Welcome to mimiclaw Discussions!</span><span class="rp-item-extra">0 comments · 2026-03-16</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/memovai/mimiclaw/releases"><b>v0.1.1</b> <span class="rp-rel-tag">v0.1.1</span> <span class="rp-item-extra">2026-03-17</span></a><pre class="rp-pre">Flashing Guide
 
  1. Merged firmware (easiest)
 
@@ -278,7 +196,7 @@ Upload mimiclaw-v0.1.1.bin via the OTA endpoint.
 Aft</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-03T16:12:47Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-04T21:46:21Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/memovai__mimiclaw.json">JSON</a></p></div>
 </main>
 

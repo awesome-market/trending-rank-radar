@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">多人在线一起听歌系统。支持  四平台搜索点歌，房间内播放队列、进度、歌词多端同步</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>66</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>39</b></span><span class="rp-stat" title="issues">● <b>18</b></span><span class="rp-stat" title="releases">▤ <b>102</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>304</b></span><span class="rp-stat" title="forks">⑂ <b>66</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>39</b></span><span class="rp-stat" title="issues">● <b>18</b></span><span class="rp-stat" title="releases">▤ <b>106</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">NOASSERTION</span><span class="rp-meta-bit">Created 2026-06-17</span><a class="rp-meta-bit rp-home" href="https://qqovo.top" rel="noopener">qqovo.top</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/qq01-hub/openmusic">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v3.7.30</span><a class="rp-dl-a" href="https://github.com/qq01-hub/openmusic/releases/tag/v3.7.30">v3.7.30 ↓</a><span class="rp-dl-ver">3.7.30</span><span class="rp-dl-date">2026-12-03</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">66</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">39</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">102</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v3.7.34</span><a class="rp-dl-a" href="https://github.com/qq01-hub/openmusic/releases/tag/v3.7.34">v3.7.34 ↓</a><span class="rp-dl-ver">3.7.34</span><span class="rp-dl-date">2026-12-04</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+4</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">304</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">66</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">39</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">106</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">🎵 OpenMusic
 
 创建一个音乐房间，和朋友一起点歌、听歌、聊天
@@ -280,24 +280,10 @@ flowchart LR
 | 大厅与分享 | 公开大厅、随机匹配、密码房、常驻房申请、最近访问、链接与二维码分享 |
 | 房间个性化装扮 | 自定义封面、进房公告、主题色、贵宾等级（角标 / 边框 / 欢迎语 / 礼花）与成员归属地 |
 | 权限与托管 | 房主转让、正式管理员、房主离线临时控播；新建房间自动沿用本机上次点歌与聊天规则 |
-| 细粒度点歌</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/qq01-hub/openmusic/releases"><b>v3.7.30</b> <span class="rp-rel-tag">v3.7.30</span> <span class="rp-item-extra">2026-12-03</span></a><pre class="rp-pre">OpenMusic v3.7.30
-
- 错误修复
-- 修复访问令牌到期自动续期排队期间，并发 401、媒体探测或 URL 签名请求清空 refreshAllowed 导致跳过续期并突然踢回登录页的竞态问题
-- 修复弱网超时、切网中断或服务端轮换后偶发抖动时，10 秒刷新宽限期过短与共享 8 秒总超时叠加引发 ACCOUNT_REFRESH_REUSED 误杀整条会话的问题
-- 修复设备休眠唤醒或系统时间漂移超过 60 秒后，非登录请求与主动续期未自动校时重试引发异常退出的问题
-- 修复 Socket 30 秒周期巡检与逐包核验未区分访问令牌自然过期、且对 session_unavailable 直接重置房间会话触发登录拦截的问题
-
- 稳定性改进
-- 刷新令牌轮换宽限期调整为 60 秒（仍要求设备私钥 ECDSA 签名与单次 nonce 防重放），并在服务端轮换落盘后立即附带新会话 Cookie
-- 前端续期链路拆分为独立阶段超时（会话预检 8 秒、刷新请求 15 秒、设备迁移 12 秒），并在主动续期前同步最新 serverTime
-- 识别 ACCOUNT_REFRESH_REUSED 与 ACCOUNT_REFRESH_LIMIT_REACHED 为明确拒绝码，补充前后端单元测试覆盖上述场景
-
- 升级与回滚说明
-- 本次变更仅涉及 Web 端与服务端（不含 App 与桌面端打包</pre></section>
+| 细粒度点歌</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/qq01-hub/openmusic/releases"><b>v3.7.34</b> <span class="rp-rel-tag">v3.7.34</span> <span class="rp-item-extra">2026-12-04</span></a><pre class="rp-pre">全量深度审查加固前后端并发同步、账户会话安全、媒体代理缓存、汽水本地解密稳定性，并支持音量图标悬停滚轮调节。</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-03T16:12:47Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-04T21:46:21Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/qq01-hub__openmusic.json">JSON</a></p></div>
 </main>
 

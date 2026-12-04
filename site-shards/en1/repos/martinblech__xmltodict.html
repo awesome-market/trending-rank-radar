@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Python module that makes working with XML feel like you are working with JSON</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,758</b></span><span class="rp-stat" title="forks">⑂ <b>488</b></span><span class="rp-stat" title="watchers">👁 <b>98</b></span><span class="rp-stat" title="prs">⑃ <b>174</b></span><span class="rp-stat" title="issues">● <b>269</b></span><span class="rp-stat" title="releases">▤ <b>7</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,758</b></span><span class="rp-stat" title="forks">⑂ <b>489</b></span><span class="rp-stat" title="watchers">👁 <b>98</b></span><span class="rp-stat" title="prs">⑃ <b>178</b></span><span class="rp-stat" title="issues">● <b>269</b></span><span class="rp-stat" title="releases">▤ <b>8</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2012-04-17</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/martinblech/xmltodict">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.5</span><a class="rp-dl-a" href="https://github.com/martinblech/xmltodict/releases/tag/v1.0.5">v1.0.5 ↓</a><span class="rp-dl-ver">1.0.5</span><span class="rp-dl-date">2026-12-02</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num down">-2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">5,758</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">488</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">98</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">174</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">269</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">7</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.6</span><a class="rp-dl-a" href="https://github.com/martinblech/xmltodict/releases/tag/v1.0.6">v1.0.6 ↓</a><span class="rp-dl-ver">1.0.6</span><span class="rp-dl-date">2026-12-04</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num down">-2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">5,758</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">489</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">98</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">178</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">269</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">xmltodict
 
 xmltodict is a Python module that makes working with XML feel like you are working with JSON, as in this &quot;spec&quot;:
@@ -227,12 +227,16 @@ It can also be used from the command line to pipe objects to a script like this:
 python
 import sys, marshal
 while True:
-    _, article = marshal.load(sys.stdin)
-    print(article[&#x27;title&#x27;])
+    try:
+        path, item = marshal.load(sys.stdin.buffer)
+    except EOFError:
+        break
+    if path[-1][0] == &#x27;page&#x27;:
+        print(item[&#x27;title&#x27;])
 
 
 sh
-$ bunzip2 enwiki-pages-articles.xml.bz2 | xmltodict.py 2 | myscript.py
+$ bunzip2 -c enwiki-pages-articles.xml.bz2 | python -m xmltodict 2 | python myscript.py
 AccessibleComputing
 Anarchism
 AfghanistanHistory
@@ -246,33 +250,24 @@ Autism
 Or just cache the dicts so you don&#x27;t have to parse that big XML file again. You do this only once:
 
 sh
-$ bunzip2 enwiki-pages-articles.xml.bz2 | xmltodict.py 2 | gzip  enwiki.dicts.gz
+$ bunzip2 -c enwiki-pages-articles.xml.bz2 | python -m xmltodict 2 | gzip  enwiki.dicts.gz
 
 
-And you reuse the dicts with every script that needs them:
+And you reuse the dic</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/443"><span class="rp-item-num">#443</span><span class="rp-item-title">Raise the minimum Python version to 3.11 after 1.0.5</span><span class="rp-item-extra">0 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/438"><span class="rp-item-num">#438</span><span class="rp-item-title">Feature request: optional max_depth and max_nodes limits for parse()</span><span class="rp-item-extra">0 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/418"><span class="rp-item-num">#418</span><span class="rp-item-title">unparse() may emit invalid XML for invalid element or attribute names</span><span class="rp-item-extra">0 comments · 2026-06-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/martinblech/xmltodict/releases"><b>v1.0.6</b> <span class="rp-rel-tag">v1.0.6</span> <span class="rp-item-extra">2026-12-04</span></a><pre class="rp-pre">1.0.6 (2026-12-04)
 
-sh
-$ gunzip enwiki.dicts.gz | script1.py
-$ gunzip enwiki.dicts.gz | script</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/443"><span class="rp-item-num">#443</span><span class="rp-item-title">Raise the minimum Python version to 3.11 after 1.0.5</span><span class="rp-item-extra">0 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/440"><span class="rp-item-num">#440</span><span class="rp-item-title">unparse() emits control characters in text/attribute values, producing XML that parsers reject</span><span class="rp-item-extra">0 comments · 2026-11-16</span></a><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/438"><span class="rp-item-num">#438</span><span class="rp-item-title">Feature request: optional max_depth and max_nodes limits for parse()</span><span class="rp-item-extra">0 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/martinblech/xmltodict/issues/418"><span class="rp-item-num">#418</span><span class="rp-item-title">unparse() may emit invalid XML for invalid element or attribute names</span><span class="rp-item-extra">0 comments · 2026-06-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/martinblech/xmltodict/releases"><b>v1.0.5</b> <span class="rp-rel-tag">v1.0.5</span> <span class="rp-item-extra">2026-12-02</span></a><pre class="rp-pre">1.0.5 (2026-12-02)
-
+1.0.6 is the last planned release supporting Python 3.9 and 3.10. The planned minimum for 1.1.0 is Python 3.11. Python support plan
 
  Bug Fixes
 
- parse: preserve missing-key dict values (435) (702f757)
- streaming: preserve text on streamed items (421) (6e29fba)
- unparse: honor custom attr_prefix for xmlns declaration dicts (422) (4041755)
- unparse: preserve exact namespace URI keys (431) (a6bf885)
- unparse: preserve literal comment text (423) (9a0003b)
- unparse: preserve mapping values (433) (57bc91d)
+ parse: preserve text across input chunks (430) (449) (42bcdd2)
+ preserve attribute local name when namespace prefix is empty (419) (9957c2c)
+ streaming: discard ancestor data while preserving comment postprocessor calls (426) (b37ef19)
+ unparse: close the start tag before writing a comment with short empty elements (428)
+ unparse: check namespace bindings and speed up text validation (451) (def40ae)
+ unparse: use a colon for XML n</pre></section>
 
 
- Documentation
-
- readme: clarify whitespace preservation with pretty printing (77b55aa)
- show @xmlns in the namespace examples (437) (166ca24)</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-03T16:12:47Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-04T21:46:21Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/martinblech__xmltodict.json">JSON</a></p></div>
 </main>
 
