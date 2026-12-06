@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EvanKoe/expressive-cutout · GitHub Trending Rank Radar</title>
+<meta name="description" content="This app aims to recreate Apple&#x27;s dynamic island for Android, but this time, following Google&#x27;s Material Expressive design. ">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="expressive-cutout, EvanKoe, EvanKoe/expressive-cutout, github stars, github trending, star growth, star history, 开源项目, 星标增长, andoid, andoid-app, andoird, dynamic-island, dynamic-island-android, dynamic-island-android-full-application">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/EvanKoe__expressive-cutout">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/EvanKoe__expressive-cutout">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/EvanKoe__expressive-cutout">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/EvanKoe__expressive-cutout">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="EvanKoe/expressive-cutout · GitHub Trending Rank Radar">
+<meta property="og:description" content="This app aims to recreate Apple&#x27;s dynamic island for Android, but this time, following Google&#x27;s Material Expressive design. ">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/EvanKoe__expressive-cutout">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=d4e5cfa3">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "EvanKoe/expressive-cutout", "codeRepository": "https://github.com/EvanKoe/expressive-cutout", "url": "https://zh1.zhuikan.com/repos/EvanKoe__expressive-cutout", "description": "This app aims to recreate Apple's dynamic island for Android, but this time, following Google's Material Expressive design. ", "author": {"@type": "Organization", "name": "EvanKoe", "url": "https://github.com/EvanKoe"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/GPL-3.0.html", "programmingLanguage": "Kotlin", "dateCreated": "2026-07-23", "keywords": "andoid,andoid-app,andoird,dynamic-island,dynamic-island-android,dynamic-island-android-full-application,jetpack-android,jetpack-compose,jetpackcompose,kotlin"}</script>
+</head>
+<body data-repo="EvanKoe/expressive-cutout" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">EvanKoe/expressive-cutout</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="EvanKoe__expressive-cutout"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/72010109?u=bdf8a9736f0cfd4af4d23a2d231ba76b890b0dcf&amp;v=4&s=300" width="300" height="300" alt="EvanKoe avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">expressive-cutout</div>
+      <a class="rp-side-owner" href="https://github.com/EvanKoe">EvanKoe</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/EvanKoe">EvanKoe</a>
+        <span class="rp-sep">/</span><span class="rp-name">expressive-cutout</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">This app aims to recreate Apple&#x27;s dynamic island for Android, but this time, following Google&#x27;s Material Expressive design. </p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>306</b></span><span class="rp-stat" title="forks">⑂ <b>33</b></span><span class="rp-stat" title="watchers">👁 <b>2</b></span><span class="rp-stat" title="prs">⑃ <b>76</b></span><span class="rp-stat" title="issues">● <b>49</b></span><span class="rp-stat" title="releases">▤ <b>10</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/andoid">andoid</a><a class="rp-topic" href="https://github.com/topics/andoid-app">andoid-app</a><a class="rp-topic" href="https://github.com/topics/andoird">andoird</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/dynamic-island">dynamic-island</a><a class="rp-topic" href="https://github.com/topics/dynamic-island-android">dynamic-island-android</a><a class="rp-topic" href="https://github.com/topics/dynamic-island-android-full-application">dynamic-island-android-full-application</a><a class="rp-topic" href="https://github.com/topics/jetpack-android">jetpack-android</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/jetpack-compose">jetpack-compose</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Kotlin</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-07-23</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/EvanKoe/expressive-cutout">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">0.4.2-beta : Language, CICD and SWE widgets</span><a class="rp-dl-a" href="https://github.com/EvanKoe/expressive-cutout/releases/tag/0.4.2-beta">0.4.2-beta ↓</a><span class="rp-dl-ver">0.4.2-beta</span><span class="rp-dl-date">2026-12-01</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">306</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">33</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">76</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">10</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Expressive Cutout
+
+English | 简体中文
+
+完全离线的灵动岛，遵循 Google 的 Material Expressive 设计。
+
+Expressive Cutout 把 Android 手机上的挖孔摄像头变成一块小巧、会“活”起来的灵动岛。通知会落在这里，系统事件会从这里掠过，正在播放的内容、来电对象和计时器剩余时间，也都会以实时磁贴的形式出现在屏幕顶端——全部采用 Material Expressive 的形状与弹性动画，以及 Material You 配色，连圆角半径都可以逐项调整。
+
+它完全在本地运行。应用未申请互联网访问权限，因此什么都不会被上传：没有账号、没有分析、也没有追踪。
+
+本说明对应 EvanKoe 发布的 0.4.1-beta。
+
+
+
+
+
+
+
+
+
+---
+
+ 目录
+
+- 本版更新
+- 截图
+- 下载与安装
+- 功能
+- 权限与 Shizuku
+- 特别感谢
+- 许可证
+
+---
+
+ 本版更新
+
+ 新增与调整
+
+- 开启热点时，灵动岛会显示已连接的设备数量。
+- 状态指示点可以放在左侧或右侧。展开灵动岛后，指示点显示在标题栏中。
+- 重新设计了“个人”标签页。
+- 导航栏新增模糊效果，返回按钮新增动画。模糊效果需要 Android API 37.2 或更高版本。
+- 使用三键导航时，导航栏背后不再显示用于增强对比度的遮罩。
+
+ 问题修复
+
+- 锁屏再解锁后，点按空闲灵动岛（SWE）可正常播放动画并执行操作。
+- 状态指示点的位置更靠近前置摄像头。
+- 修复了状态指示点的动画数值变为负数时导致应用崩溃的问题。
+- 系统事件现在能正确识别热点关闭。
+- 计时器磁贴现在会显示即将开始的计时器。
+- 支持识别滴答清单（TickTick）等第三方应用的计时器，并显示相应的操作按钮。
+- 修正了应用启动时模糊效果的颜色。
+
+---
+
+ 下载与安装
+
+
+
+
+
+
+
+需要 Android 10（API 29）或更新版本。首次启动时，应用会引导你完成它所需要的三项设置：通知使用权（用于镜像通知）、无障碍服务（用于绘制悬浮层），以及可选的电池优化豁免，让灵动岛在后台也能稳定工作。
+
+欢迎加入我们的 Discord 服务器，提交反馈、功能建议和问题报告，并与 Expressive by Evan 社区交流。
+
+ 截图
+
+
+ 
+  
+   
+   设置页
+  
+
+  
+   
+   主页
+  
+
+  
+   
+   外观设置
+  
+ 
+
+ 
+  
+   
+   音乐磁贴
+  
+
+  
+   
+   通话磁贴
+  
+
+  
+   
+   回复消息
+  
+ 
+
+
+---
+
+ 功能
+
+声明：这个应用最初是我学习 Jetpack Compose 的项目。开发过程中我使用了人工智能辅助。
+
+| 分类 | 功能 |
+| --- | --- |
+| 通知 | 将任意应用的通知镜像到灵动岛 · 图标直接取自通知本身 · 可自动展开显示标题和正文，也可只保留应用图标 · 可在岛上直接使用操作按钮和内联回复 · 滑动关闭也会同时清除系统通知 |
+| 音乐磁贴 | 正在播放的歌曲名和艺术家 · 收起状态下显示专辑封面，播放时可选择旋转，暂停时停止 · 展开后提供上一首 / 播放暂停 / 下一首控件 |
+| 通话磁贴 | 正在进行的通话会显示来电者姓名、联系人头像和通话时长 · 可使用拨号应用自带的通话操作，例如挂断 · 来电视图会显示来电号码以及接听 / 拒接按钮，点按可打开通话界面 · 可选用更高的两行来电布局和全宽按钮 |
+| 计时器磁贴 | 镜像时钟应用中正在运行的倒计时，包括 Android 16 及以上的实时更新计时器 · 使用时钟应用的真实按钮和标签，例如加 1 分钟和重置 · “暂停”会实时切换为“继续” |
+| 系统事件 | 开始充电和停止充电 · 电量过低 · Wi-Fi 已连接和已断开 · 耳机插入和拔出 · USB 已连接和已移除 · 热点开和关 · 设备已解锁 |
+| 隐私指示点 （Shizuku） | 当有应用正在使用相机（绿色）、麦克风（红色）或位置（蓝色）时，在挖孔处作出标记 · 每个指示点可单独开关，并有各自的颜色 · 可放在左侧或右侧，也可排成一行或叠成一列 |
+| 状态栏 （Shizuku） | 隐藏系统状态栏中的通知图标，只由灵动岛来提示 · 隐藏电池、Wi-Fi 和信号图标 · 隐藏时钟 · 从源头静音系统提醒，从而关闭声音、振动和横幅弹出，只由灵动岛提醒你 · 锁屏可单独设置规则 |
+| 按应用控制 | 关闭某个应用后，它发出的内容都不会进入挖孔区，通知和媒体都不例外 · 也可以让某个应用只出现在普通岛上，永不进入展开态 · 应用列表可搜索 |
+| 按事件自定义 | 可从完整 Material 图标库中任选图标，并带搜索过滤 · 可使用动画图标，并可选择循环播放 · 可为单个事件覆盖颜色 · 可为单个事件设置屏幕停留时间（或在其状态持续期间一直显示） · 也可以一次性为所有事件使用同一种 Material You 颜色 |
+| 尺寸与位置 | 普通岛和展开岛的宽度、高度可分别设置 · 圆角可统一设置，也可只改上/下圆角，或逐角调整 · 可调整垂直和水平位置 · 提供实时预览，并可切换浅色 / 深色背景 · 可恢复默认 |
+| 外观 | 普通岛和展开岛可分别设置纯色或渐变背景，并调整方向和不透明度 · 柔和阴影 · 描边可单独设置宽度和颜色 · 各处均可使用 Material You、预设色或自定义十六进制颜色 · 应用主题可选浅色、深色或跟随系统 |
+| 操作按钮 | 四种按钮样式（Expressive 色调、Expressive 填充、Material You、描边） · 四种回复栏样式，包括分段条 · 可调整按钮颜色和高度 · 取消按钮可放在左侧或发送按钮旁边 · 通话和计时器磁贴可使用各自的按钮颜色 |
+| 动画 | Expressive 弹簧或缓入缓出风格 · 慢速 / 默认 / 快速 · 大弹跳 / 普通 / 小弹跳 · 动画时长可在 0 到 1000 毫秒之间缩放 · 可对照实时示例进行调节 |
+| 行为与手势 | 可在延迟后自动收起，也可保持展开直到点按 · 收起后也可选择完全消失 · 上滑收起 · 左右滑动关闭，普通岛和展开岛可分别设置 · 可在锁屏时隐藏，并彻底拆除悬浮层，不再占用资源 |
+| 隐私 | 未申请互联网访问权限，数据仅在设备上处理 · 没有分析和追踪 · 屏幕内容仅用于实现功能，既不会存储，也不会发送 · 每项权限都会在应用内说明，完整清单可在“权限详情”页面查看 |
+| 测试 | 可给自己发送带回复和操作按钮的测试通知 · 可触发测试中的通话和测试来电 · 可在各事件的详情页预览该系统事件在岛上的效果 |
+
+---
+
+ 权限与 Shizuku
+
+你的数据隐私很重要。应用只会申请维持功能所必需的最低权限。此外，它没有 INTERNET 网络访问权限，这意味着不会有任何内容被发送到互联网：没有分析、没有使用数据，通知内容也不会存储到任何地方。一切始终只留在你的手机上。下面列出的是完整清单，每项权限也会在应用内的“权</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">bug 🐛Unable to pull down Notification Shade</span><span class="rp-item-extra">8 comments · 2026-08-08</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/45"><span class="rp-item-num">#45</span><span class="rp-item-title">Bug: TickTick&#x27;s timer isn&#x27;t being shown as a dynamic island</span><span class="rp-item-extra">6 comments · 2026-09-17</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/105"><span class="rp-item-num">#105</span><span class="rp-item-title">Island when empty</span><span class="rp-item-extra">5 comments · 2026-11-17</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/70"><span class="rp-item-num">#70</span><span class="rp-item-title">Expressive Cutout keeps stopping - Android 17</span><span class="rp-item-extra">5 comments · 2026-10-10</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/55"><span class="rp-item-num">#55</span><span class="rp-item-title">?Bug: Cant set zero</span><span class="rp-item-extra">5 comments · 2026-09-23</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/49"><span class="rp-item-num">#49</span><span class="rp-item-title">App seems to close itself randomly</span><span class="rp-item-extra">4 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">Music</span><span class="rp-item-extra">4 comments · 2026-09-16</span></a><a class="rp-item" href="https://github.com/EvanKoe/expressive-cutout/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">Left camera layout</span><span class="rp-item-extra">4 comments · 2026-07-31</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/EvanKoe/expressive-cutout/releases"><b>0.4.2-beta : Language, CICD and SWE widgets</b> <span class="rp-rel-tag">0.4.2-beta</span> <span class="rp-item-extra">2026-12-01</span></a><pre class="rp-pre">What&#x27;s Changed
+ Features
+ Feature: text color by @EvanKoe in https://github.com/EvanKoe/expressive-cutout/pull/109
+ Feature: added commit message hook by @EvanKoe in https://github.com/EvanKoe/expressive-cutout/pull/110
+ Feature: more SWE widgets by @EvanKoe in https://github.com/EvanKoe/expressive-cutout/pull/121
+ Feature: progress bar color by @EvanKoe in https://github.com/EvanKoe/expressive-cutout/pull/122
+
+ Chores
+ Chore: added fastlane by @EvanKoe in https://github.com/EvanKoe/expressive-cutout/pull/106
+ Chore: added screenshots by @EvanKoe in https://github.com/EvanKoe/expressi</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-05T21:40:01Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/EvanKoe__expressive-cutout.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/purify.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/qrcode.min.js?v=d4e5cfa3"></script>
+<script src="../assets/common.js?v=d4e5cfa3"></script>
+<script src="../assets/repo.js?v=d4e5cfa3"></script>
+</body>
+</html>

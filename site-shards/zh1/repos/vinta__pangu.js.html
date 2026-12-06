@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vinta/pangu.js · GitHub Trending Rank Radar</title>
+<meta name="description" content="Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="pangu.js, vinta, vinta/pangu.js, github stars, github trending, star growth, star history, 开源项目, 星标增长, pangu, nodejs, text-spacing, pangu-spacing, typescript, text-autospace">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/vinta__pangu.js">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/vinta__pangu.js">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/vinta__pangu.js">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/vinta__pangu.js">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="vinta/pangu.js · GitHub Trending Rank Radar">
+<meta property="og:description" content="Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/vinta__pangu.js">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=d4e5cfa3">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "vinta/pangu.js", "codeRepository": "https://github.com/vinta/pangu.js", "url": "https://zh1.zhuikan.com/repos/vinta__pangu.js", "description": "Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment", "author": {"@type": "Organization", "name": "vinta", "url": "https://github.com/vinta"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "TypeScript", "dateCreated": "2012-02-21", "keywords": "pangu,nodejs,text-spacing,pangu-spacing,typescript,text-autospace,ai,chrome-extension,javascript,local-llm"}</script>
+</head>
+<body data-repo="vinta/pangu.js" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">vinta/pangu.js</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="vinta__pangu.js"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/652070?u=25dca0371a54b997c61ed58fcdd2398d4958d1f3&amp;v=4&s=300" width="300" height="300" alt="vinta avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">pangu.js</div>
+      <a class="rp-side-owner" href="https://github.com/vinta">vinta</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/vinta">vinta</a>
+        <span class="rp-sep">/</span><span class="rp-name">pangu.js</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>4,868</b></span><span class="rp-stat" title="forks">⑂ <b>318</b></span><span class="rp-stat" title="watchers">👁 <b>60</b></span><span class="rp-stat" title="prs">⑃ <b>196</b></span><span class="rp-stat" title="issues">● <b>160</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/pangu">pangu</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/nodejs">nodejs</a><a class="rp-topic" href="https://github.com/topics/text-spacing">text-spacing</a><a class="rp-topic" href="https://github.com/topics/pangu-spacing">pangu-spacing</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/typescript">typescript</a><a class="rp-topic" href="https://github.com/topics/text-autospace">text-autospace</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/chrome-extension">chrome-extension</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2012-02-21</span><a class="rp-meta-bit rp-home" href="https://chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliihicmbpd" rel="noopener">chrome.google.com/webstore/detail/paphcfdffjnbcgkokihcdjliih</a></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">TA的项目</div><div class="rp-same-row"><a class="rp-same-link" href="https://zh1.zhuikan.com/repos/vinta__awesome-python"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/652070?u=25dca0371a54b997c61ed58fcdd2398d4958d1f3&amp;v=4" alt="" loading="lazy">awesome-python</a></div></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/vinta/pangu.js">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">4,868</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">318</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">60</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">196</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">160</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">為什麼你們就是不能加個空格呢？
+
+
+
+
+
+
+
+如果你跟我一樣，每次看到網頁上的中文字和英文、數字、符號擠在一塊，就會坐立難安，忍不住想在它們之間加個空格。這個 Google Chrome 外掛正是你在網路世界走跳所需要的東西，它會自動替你在網頁中所有的中文字和半形的英文、數字、符號之間插入空白。
+
+漢學家稱這個空白字元為「盤古之白」，因為它劈開了全形字和半形字之間的混沌。另有研究顯示，打字的時候不喜歡在中文和英文之間加空格的人，感情路都走得很辛苦，有七成的比例會在 34 歲的時候跟自己不愛的人結婚，而其餘三成的人最後只能把遺產留給自己的貓。畢竟愛情跟書寫都需要適時地留白。
+
+與大家共勉之。
+
+
+
+ Installation
+
+ For Users
+
+- Official support:
+  - Google Chrome Extension
+- Community support:
+  - Safari Extension
+
+ For Developers
+
+- Official support:
+  - pangu.js
+  - pangu.py
+  - pangu.go
+  - pangu.java
+  - pangu.space (Website and HTTP API)
+- Community support:
+  - pangu.clj
+  - pangu.dart
+  - pangu.ex
+  - pangu.objective-c
+  - pangu.php
+  - pangu.rb
+  - pangu.rs
+  - pangu.swift
+  - pangu.skill
+
+ Chrome Extension
+
+Install 為什麼你們就是不能加個空格呢？ and it spaces every page you browse. It also comes with the AI Spacing feature:
+
+ AI Spacing
+
+The same symbol can mean totally different things in different contexts:
+
+- For +:
+  - 這裡沒有18+的內容 means &quot;or more&quot; = 這裡沒有 18+ 的內容
+  - Switch 2+瑪利歐賽車世界同捆組 joins two things = Switch 2 + 瑪利歐賽車世界同捆組
+  - 大寫英文字母+9位數字 combines two parts = 大寫英文字母 + 9 位數字
+- For -:
+  - 女朋友今天的氣溫是-273.15度 is a negative number = 女朋友今天的氣溫是 -273.15 度
+  - 博客來-4% 法則：讓錢活得比你久的提領金律 is a separator = 博客來 - 4% 法則：讓錢活得比你久的提領金律
+
+Regex rules can&#x27;t distinguish semantic nuances like these, so the extension asks an LLM. It uses Chrome&#x27;s built-in Prompt API, which runs Gemini Nano on your device. Fully offline, nothing leaves your machine. It&#x27;s free, btw.
+
+GPT Astra writes the prompts. It runs the prompt-experiments skill: propose a change, then test it against the real Gemini Nano in Chrome. When a case fails, it interviews Gemini Nano for clues. When progress stalls, it searches online for new approaches to test. Prompts for a model, tuned by a bigger model, judged on real data.
+
+ JavaScript Library
+
+Opinionated paranoid text spacing: automatically inserts whitespace between CJK (Chinese, Japanese, Korean) and ANS (alphabetical letters, numerical digits and symbols).
+
+bash
+npm install pangu --save-exact
+
+
+See the changelog or npm for details.
+
+ Browser
+
+Make sure to import from pangu/browser in ESM, which is the DOM-aware build (spaceNode(), autoSpacePage()) with matching TypeScript types and resolves correctly across all bundlers.
+
+js
+import pangu from &#x27;pangu/browser&#x27;; // use this with a bundler
+// or
+// import pangu from &#x27;pangu/browser/standalone&#x27;; // use this if no bundler, it&#x27;s one self-contained file
+// or
+//  
+
+const text = pangu.spaceText(&#x27;當你凝視著bug，bug也凝視著你&#x27;);
+// text = &#x27;當你凝視著 bug，bug 也凝視著你&#x27;
+
+pangu.spaceNode(document.getElementById(&#x27;main&#x27;));
+
+if (document.readyState === &#x27;loading&#x27;) {
+  // Start automatic text spacing once the page is ready
+  // Consume the stream of DOM mutations and space dynamic content via MutationObserver
+  document.addEventListener(&#x27;DOMContentLoaded&#x27;, () = pangu.autoSpacePage());
+} else {
+  pangu.autoSpacePage();
+}
+
+
+Also on:
+
+- jsDelivr
+  - https://cdn.jsdelivr.net/npm/pangu@x.y.z/dist/browser/pangu.umd.js (UMD)
+  - https://cdn.jsdeli</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/vinta/pangu.js/issues/127"><span class="rp-item-num">#127</span><span class="rp-item-title">Support Markdown syntax</span><span class="rp-item-extra">7 comments · 2019-01-31</span></a><a class="rp-item" href="https://github.com/vinta/pangu.js/issues/353"><span class="rp-item-num">#353</span><span class="rp-item-title">Boundary spacing reads &lt;rt&gt; and &lt;rp&gt; as part of the line</span><span class="rp-item-extra">1 comments · 2026-12-05</span></a><a class="rp-item" href="https://github.com/vinta/pangu.js/issues/355"><span class="rp-item-num">#355</span><span class="rp-item-title">spaceText() breaks attribute values that hold URLs or IDs</span><span class="rp-item-extra">0 comments · 2026-12-05</span></a><a class="rp-item" href="https://github.com/vinta/pangu.js/issues/350"><span class="rp-item-num">#350</span><span class="rp-item-title">A colon before a paired bracket or quote gets no trailing space</span><span class="rp-item-extra">0 comments · 2026-11-28</span></a></div></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-05T21:40:01Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/vinta__pangu.js.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/purify.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/qrcode.min.js?v=d4e5cfa3"></script>
+<script src="../assets/common.js?v=d4e5cfa3"></script>
+<script src="../assets/repo.js?v=d4e5cfa3"></script>
+</body>
+</html>

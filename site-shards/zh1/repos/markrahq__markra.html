@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>markrahq/markra · GitHub Trending Rank Radar</title>
+<meta name="description" content="A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="markra, markrahq, markrahq/markra, github stars, github trending, star growth, star history, 开源项目, 星标增长, ai-editor, ai-writing, desktop-app, local-first, markdown-editor, react">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/markrahq__markra">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/markrahq__markra">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/markrahq__markra">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/markrahq__markra">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="markrahq/markra · GitHub Trending Rank Radar">
+<meta property="og:description" content="A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/markrahq__markra">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=d4e5cfa3">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "markrahq/markra", "codeRepository": "https://github.com/markrahq/markra", "url": "https://zh1.zhuikan.com/repos/markrahq__markra", "description": "A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.", "author": {"@type": "Organization", "name": "markrahq", "url": "https://github.com/markrahq"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/AGPL-3.0.html", "programmingLanguage": "TypeScript", "dateCreated": "2026-05-04", "keywords": "ai-editor,ai-writing,desktop-app,local-first,markdown-editor,react,tauri,typescript,wysiwyg-markdown"}</script>
+</head>
+<body data-repo="markrahq/markra" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">markrahq/markra</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="markrahq__markra"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/296026734?v=4&s=300" width="300" height="300" alt="markrahq avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">markra</div>
+      <a class="rp-side-owner" href="https://github.com/markrahq">markrahq</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/markrahq">markrahq</a>
+        <span class="rp-sep">/</span><span class="rp-name">markra</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>990</b></span><span class="rp-stat" title="forks">⑂ <b>68</b></span><span class="rp-stat" title="watchers">👁 <b>4</b></span><span class="rp-stat" title="prs">⑃ <b>475</b></span><span class="rp-stat" title="issues">● <b>334</b></span><span class="rp-stat" title="releases">▤ <b>232</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/ai-editor">ai-editor</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-writing">ai-writing</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/desktop-app">desktop-app</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/local-first">local-first</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/markdown-editor">markdown-editor</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/react">react</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/tauri">tauri</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/typescript">typescript</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">AGPL-3.0</span><span class="rp-meta-bit">Created 2026-05-04</span><a class="rp-meta-bit rp-home" href="https://markra.app" rel="noopener">markra.app</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/markrahq/markra">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Markra v2.14.12</span><a class="rp-dl-a" href="https://github.com/markrahq/markra/releases/tag/v2.14.12">Markra-2.14.12 ↓</a><span class="rp-dl-ver">2.14.12</span><span class="rp-dl-date">2026-12-02</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">990</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">68</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">475</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">334</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">232</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">原生支持 AI 的所见即所得 Markdown 编辑器。
+  
+  完全开源，免费使用。数据默认留在本地。
+
+
+
+  English | 简体中文 | Web 编辑器 | 下载 | 演示 | 文档 | 对照 | 核心特性 | 参与贡献 | 贡献者 | 许可证
+
+
+
+  
+  
+  
+  
+  
+  
+  
+
+
+首席赞助
+
+
+  
+    
+      
+        
+        
+        APIvs
+      
+      
+      AI 中转站导航、比价与实测。
+    
+    
+      
+        
+        
+        Ebb
+      
+      
+      支持回看历史的 macOS 系统监控工具。
+    
+  
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+Markra 是一个本地优先的开源 Markdown 编辑器，把 AI 融入写作流程。支持所见即所得和源码两种模式，文件以纯 .md 格式保存在本地，AI 可以帮你润色、改写或扩写内容——所有修改都先预览，确认后才写入。
+
+无需注册账号。文件默认留在磁盘上；可选的 WebDAV 同步、远程图片存储和 AI 请求只会访问你配置的服务。
+
+ 截图
+
+
+  
+
+
+
+  所见即所得 Markdown 编辑，本地文件和文档内容在同一个工作区里。
+
+
+| 原生 AI 命令 | 审阅 AI 修改 |
+| --- | --- |
+| !Markra inline AI command bar | !Markra AI edit preview |
+
+| Markra AI 侧边栏 | 多服务商 AI 设置 |
+| --- | --- |
+| !Markra AI side panel with document context | !Markra AI provider settings |
+
+ 下载
+
+使用 Web 版编辑器：editor.markra.app。
+
+macOS 用户也可以通过 Homebrew 安装：
+
+sh
+brew install --cask markrahq/tap/markra
+
+
+从 GitHub Releases 下载最新桌面版：macOS Apple Silicon/Intel、Windows 安装包/便携包，以及 Linux AppImage、DEB、RPM 和 Arch Linux 安装包。
+
+在 Arch Linux 上，下载 x64 安装包后运行：
+
+sh
+sudo pacman -U ./Markra__linux_x64.pkg.tar.zst
+
+
+ 自定义应用数据目录
+
+桌面版支持 --user-data-dir= 和 --user-data-dir 。相对路径以启动时的工作目录为基准。目录不存在时会自动创建，设置、AI 会话与附件、主题、模板、文档历史、拼写词典、日志和窗口状态都会保存在该目录。不传参数时，继续使用现有系统目录。
+
+将 Windows 便携包放在 U 盘的 Markra 文件夹内，并在旁边放置以下启动脚本：
+
+bat
+@echo off
+cd /d &quot;%~dp0&quot;
+start &quot;&quot; &quot;Markra\Markra.exe&quot; &quot;--user-data-dir=.\Markra_Data&quot;
+
+
+macOS/Linux 可通过已安装的命令行入口或可执行文件运行 markra --user-data-dir &quot;./Markra_Data&quot;。参数后可以继续指定要打开的文件或文件夹。
+
+切换数据目录前，请完全退出 Markra。新目录使用独立配置，不会自动迁移原有数据；Markdown 文档和外部文件路径仍使用原来的保存位置。需要沿用已有设置时，可以在新配置中恢复设置备份。
+
+Windows/Linux 的 WebView 数据也会保存在指定目录。macOS 的 WKWebView 不支持任意缓存目录，因此自定义配置使用临时 WebView 缓存，Markra 的持久数据仍保存在指定目录。
+
+ 演示
+
+
+  
+
+
+
+  打开演示视频
+
+
+ 文档
+
+- 更新日志
+- 隐私与数据流
+- 主题自定义与 Typora 兼容说明
+- 贡献指南
+
+ 桌面版与 Web 版
+
+| 能力 | 桌面版 | Web 版 |
+| --- | --- | --- |
+| 所见即所得和源码编辑 | 完整编辑体验 | 完整编辑体验 |
+| 安装与离线使用 | 安装后的桌面应用可离线编辑本地文件 | 编辑器可安装为 PWA；桌面 Chrome/Edge 首次完整联网加载后可离线重开 |
+| 打开本地文件和文件夹 | 原生文件对话框、真实路径和文件监听 | 浏览器文件选择、文件夹选择和文件句柄 |
+| 文件树操作 | 新建、重命名、移动、删除、排序、定位和多选 | 在浏览器权限允许时新建、重命名、移动和删除 |
+| 自动保存和状态恢复 | 已有文件、标签页、草稿和工作区窗口 | 支持浏览器文件句柄和 IndexedDB 状态时可用 |
+| AI 服务商 | 通过原生运行时请求，支持应用代理设置 | 浏览器直接请求，受服务商 CORS 支持限制 |
+| 拼写检查 | Markra 自维护本地拼写检查，支持按需下载语言包和个人白名单 | 暂不可用 |
+| 图片存储 | 本地文件夹、WebDAV、PicGo/PicList 和 S3 兼容存储 | 本地/浏览器文件句柄，以及 CORS 允许时的 WebDAV |
+| 备份与同步 | 本地备份、WebDAV 笔记同步，以及本地文件、WebDAV 或 S3 兼容存储的配置备份 | 支持本地文件配置备份，并在 CORS 允许时支持 WebDAV；不支持笔记备份与同步 |
+| 自定义主题 | 主题文件夹、独立浅色/深色 CSS 文件、手动刷新，以及 Typora 基础兼容 | 自定义 CSS 编辑、导入/导出，以及 Typora 基础兼容 |
+| 导出 | HTML、PDF，以及配置 Pandoc 后的更多格式 | HTML 下载和浏览器打印/PDF |
+
+离线使用 Web 版前，请先联网打开编辑器，等待应用资源下载完成后关闭并重新打开。通过浏览器安装是可选的，文档仍保存在你选择的磁盘目录，访问权限由浏览器管理。更新会在所有编辑器标签页和已安装窗口关闭后生效。AI、WebDAV、远程图片等服务仍需要网络；本次不覆盖移动端文件夹编辑。
+
+ 对照
+
+Markra 并不是想替代所有 Markdown 工具。它更接近一个安静的本地文档编辑器，并把 AI 编辑流做成原生能力。
+
+| 关注点 | Markra | Typora | Obsidian |
+| --- | --- | --- | --- |
+| 主要适合 | 本地优先 Markdown 写作，内置 AI 编辑 | 极简 live-preview Markdown 写作 | 个人知识库和双链笔记 |
+| 编辑模型 | 所见即所得文档表面，加完整源码模式 | 写作时隐藏 Markdown 语法的实时预览 | Markdown 笔记，支持阅读/实时预览编辑模式 |
+| AI 工作</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/markrahq/markra/issues/520"><span class="rp-item-num">#520</span><span class="rp-item-title">[Feature]: PWA offline</span><span class="rp-item-extra">6 comments · 2026-07-12</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/524"><span class="rp-item-num">#524</span><span class="rp-item-title">[Feature]: 增加侧栏布局平铺显示</span><span class="rp-item-extra">4 comments · 2026-07-13</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/571"><span class="rp-item-num">#571</span><span class="rp-item-title">[Feature\Enhanced]: 图片删除功能进阶,增强维护Markdown文档的图片完整性，find broken link</span><span class="rp-item-extra">3 comments · 2026-07-25</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/749"><span class="rp-item-num">#749</span><span class="rp-item-title">[Feature]: 建议设置 CTRL+Q 为退出 Markra 快捷键，或者允许自定义 退出 Markra 的快捷键</span><span class="rp-item-extra">2 comments · 2026-09-30</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/574"><span class="rp-item-num">#574</span><span class="rp-item-title">[Feature]: 建议增加格式工具栏</span><span class="rp-item-extra">2 comments · 2026-07-25</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/535"><span class="rp-item-num">#535</span><span class="rp-item-title">💖 赞助 Markra：支持开源项目持续发展</span><span class="rp-item-extra">2 comments · 2026-07-15</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/279"><span class="rp-item-num">#279</span><span class="rp-item-title">[Feature]: 关于标签页管理的建议</span><span class="rp-item-extra">2 comments · 2026-06-14</span></a><a class="rp-item" href="https://github.com/markrahq/markra/issues/163"><span class="rp-item-num">#163</span><span class="rp-item-title">[Bug]: 包含Mermaid的md文件显示报错</span><span class="rp-item-extra">2 comments · 2026-06-01</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/markrahq/markra/discussions/453"><span class="rp-item-num">#453</span><span class="rp-item-title">THANK YOU !!</span><span class="rp-item-extra">0 comments · 2026-07-02</span></a><a class="rp-item" href="https://github.com/markrahq/markra/discussions/363"><span class="rp-item-num">#363</span><span class="rp-item-title">Welcome to markra Discussions!</span><span class="rp-item-extra">0 comments · 2026-06-20</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/markrahq/markra/releases"><b>Markra v2.14.12</b> <span class="rp-rel-tag">v2.14.12</span> <span class="rp-item-extra">2026-12-02</span></a><pre class="rp-pre">[log] 
+
+ v2.14.11...v2.14.12
+
+compare changes
+
+ 🩹 Fixes
+
+- editor: Open angle-bracket link destinations (808)
+
+ 🏡 Chore
+
+- Release v2.14.12 (5ac699b8)
+
+ ❤️ Contributors
+
+- MuRong (@murongg)
+- Erik (@duderik)</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-05T21:40:01Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/markrahq__markra.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/purify.min.js?v=d4e5cfa3"></script>
+<script src="../assets/vendor/qrcode.min.js?v=d4e5cfa3"></script>
+<script src="../assets/common.js?v=d4e5cfa3"></script>
+<script src="../assets/repo.js?v=d4e5cfa3"></script>
+</body>
+</html>
