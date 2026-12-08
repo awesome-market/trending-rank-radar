@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">The definitive vLLM runtime for dual RTX 2080 Ti 22GB + NVLink, delivering Qwen 27B local inference with maximum 200+ tok/s single-request decode with support of FP8 weight ( Join Discord :https://discord.gg/VFqVVySdMS )</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,290</b></span><span class="rp-stat" title="forks">⑂ <b>183</b></span><span class="rp-stat" title="watchers">👁 <b>13</b></span><span class="rp-stat" title="prs">⑃ <b>175</b></span><span class="rp-stat" title="issues">● <b>101</b></span><span class="rp-stat" title="releases">▤ <b>31</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,301</b></span><span class="rp-stat" title="forks">⑂ <b>184</b></span><span class="rp-stat" title="watchers">👁 <b>13</b></span><span class="rp-stat" title="prs">⑃ <b>177</b></span><span class="rp-stat" title="issues">● <b>102</b></span><span class="rp-stat" title="releases">▤ <b>32</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Shell</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2026-06-02</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/weicj/vLLM-2080Ti-Definitive">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.3.4-post1</span><a class="rp-dl-a" href="https://github.com/weicj/vLLM-2080Ti-Definitive/releases/tag/v0.3.4-post1">v0.3.4-post1 ↓</a><span class="rp-dl-ver">1</span><span class="rp-dl-date">2026-12-05</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,290</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">183</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">175</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">101</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">31</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.3.5</span><a class="rp-dl-a" href="https://github.com/weicj/vLLM-2080Ti-Definitive/releases/tag/v0.3.5">v0.3.5 ↓</a><span class="rp-dl-ver">0.3.5</span><span class="rp-dl-date">2026-12-07</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+11</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,301</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">184</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">177</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">102</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">⚡ vLLM 2080 Ti Definitive Edition
 
 !vLLM 2080 Ti Definitive Edition 题图
@@ -138,7 +138,7 @@ github.com/weicj 的项目署名。
 
 !0.2.x 单请求推理速度演示
 
-当前版本为 v0.3.4-post1，分支为 0.3.x，基于官方 vLLM Docker 镜像
+当前版本为 v0.3.5，分支为 0.3.x，基于官方 vLLM Docker 镜像
 vllm/vllm-openai:v0.34.0。 上游发行版
 
 仓库维护 SM75 补丁、FlashQLA 扩展、启动脚本和硬件 profile。
@@ -173,23 +173,36 @@ vllm/vllm-openai:v0.34.0。 上游发行版
 
  Qwen4-35B-A3B
 
-v0.3.4 着重优化了 Qwen4 的长文推理性能。在 4 × T10、NVFP4 的单路测试中，输入 100K token、输出 512 token，prefill 从 1,506 提升到 2,700 tok/s（+79%），decode 从 205 提升到 245 tok/s（+20%）。与同一 Profile 的 4K/128 吞吐相比，100K 输入下 prefill 仅下降约 12%，decode 下降约 18%。
+12 月 7 日更新 · v0.3.5 · 4 × T10 FP8权重下测试
+
+- 上下文扩大 · 单路启动 KV 总量 424,307 → 872,261 token（增长 105.6%）。
+- 预填充加快 · 单路 4K/128 prefill 3,058 → 6,739 tok/s（提升 120.4%）。
+- 解码加快 · 单路 4K/128 decode 273 → 360 tok/s（提升 31.5%）。
+- 长文吞吐更稳定 · 单路 100K/512 相对 4K/128，prefill 降幅 26.8% → 17.3%，decode 降幅 16.3% → 15.3%。
+- 三路并发吞吐提升 · 4K/128 总 prefill 4,032 → 5,922 tok/s（+46.9%）。
+
+
+展开测速数据
 
 | 硬件 | 权重 | 上下文 | 测速并发 | 4K/128 吞吐 | 32K/512 吞吐 |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 2 x 2080Ti 22G | NVFP4 | 1 x 1M | 1 | 3226 / 417 | 2454 / 328 |
-| 2 x 2080Ti 22G | NVFP4 | 2 x 524K | 2 | — / 701 | — / 579 |
-| 2 x 2080Ti 22G | NVFP4 | 3 x 300K | 3 | — / 883 | — / 731 |
-| 2 x 2080Ti 22G | NVFP4 | 4 x 262K | 4 | — / 637 | — / 539 |
-| 2 x T10 16G | INT4 | 1 x 426K | 1 | 2149 / 356 | 1744 / 319 |
-| 2 x T10 16G | INT4 | 2 x 164K | 2 | 2218 / 545 | 2029 / 515 |
-| 4 x T10 16G | NVFP4 | 1 x 1M | 1 | 3082 / 298 | 2751 / 266 |
-| 4 x T10 16G | NVFP4 | 2 x 524K | 2 | 2522 / 516 | 2586 / 464 |
-| 4 x T10 16G | NVFP4 | 4 x 262K | 4 | 3399 / 612 | 3101 / 564 |
-| 4 x T10 16G | FP8 | 1 x 393K | 1 | 3058 / 273 | 2788 / 249 |
-| 4 x T10 16G | FP8 | 2 x 151K | 2 | 2443 / 480 | 2570 / 438 |
+| 2 x 2080Ti 22G | NVFP4 | 1 x 1M | 1 | 待复测 | 待复测 |
+| 2 x T10 16G | INT4 | 1 x 420K | 1 | 4985 / 360 | 4019 / 324 |
+| 4 x T10 16G | NVFP4 | 1 x 1M | 1 | 6352 / 365 | 5447 / 326 |
+| 4 x T10 16G | NVFP4 | 2 x 524K | 2 | 5417 / 645 | 4657 / 569 |
+| 4 x T10 16G | NVFP4 | 4 x 262K | 4 | 4548 / 784 | 3977 / 645 |
+| 4 x T10 16G | FP8 | 1 x 850K | 1 | 6739 / 359 | 5727 / 320 |
+| 4 x T10 16G | FP8 | 2 x 360K | 2 | 6079 / 578 | 5810 / 538 |
+| 4 x T10 16G | FP8 | 3 x 200K | 3 | 5921 / 723 | 5817 / 691 |
+
+T10 成绩来自 v0.3.5 候选运行时。四卡指南列出启动 KV 容量、分块及完整配置。 4 x T10 Profile
+
+
 
  Qwen3.8-27B
+
+
+展开测速数据
 
 | 硬件 | 权重 | 上下文 | 测速并发 | 4K/128 吞吐 | 32K/512 吞吐 |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -197,21 +210,14 @@ v0.3.4 着重优化了 Qwen4 的长文推理性能。在 4 × T10、NVFP4 的单
 | 4 x T10 16G | NVFP4 | 4 x 220K | 1 | 1517 / 304 | 1424 / 275 |
 | 4 x T10 16G | NVFP4 | 4 x 220K | 4 | 1585 / 797 | 1540 / 711 |
 | 4 x T10 16G | FP8 | 1 x 262K | 1 | 1583 / 211 | 1466 / 210 |
-| 4 x T10 16G | FP8 | 1 x 240K | 1 | 1584 / 209 | 1443 / 218 |
-| 4 </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/112"><span class="rp-item-num">#112</span><span class="rp-item-title">📣 0.2.x 版本测试反馈收集 | Testing Call for 0.2.x</span><span class="rp-item-extra">36 comments · 2026-08-17</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/216"><span class="rp-item-num">#216</span><span class="rp-item-title">main: DFlash2 + TP4 on SM75 dies with CUDA illegal memory access on the first execute_model</span><span class="rp-item-extra">6 comments · 2026-09-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/240"><span class="rp-item-num">#240</span><span class="rp-item-title">[Feature/Bug] Hybrid GDN + MTP3 + prefix caching on SM75: fine-grained state reuse (checkpoint hook) — manager publishes a checkpoint block that no kernel wrote</span><span class="rp-item-extra">5 comments · 2026-09-30</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/149"><span class="rp-item-num">#149</span><span class="rp-item-title">MTP spec decoding silently disables prefix caching (zero cache hits on repeated prefixes)</span><span class="rp-item-extra">5 comments · 2026-09-08</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/259"><span class="rp-item-num">#259</span><span class="rp-item-title">是已经放弃了2080ti跑qwen3.8-flash-next吗</span><span class="rp-item-extra">4 comments · 2026-10-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/145"><span class="rp-item-num">#145</span><span class="rp-item-title">Qwen/Qwen3.8-Flash-Next会适配吗</span><span class="rp-item-extra">4 comments · 2026-09-04</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/79"><span class="rp-item-num">#79</span><span class="rp-item-title">[Call for Contributors] Validate Hybrid TP/PP Execution Mode</span><span class="rp-item-extra">4 comments · 2026-07-06</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/230"><span class="rp-item-num">#230</span><span class="rp-item-title">Run Qwen3.8 Flash Next by porting DominikBucko/qwen38-flash-next-2x3090 implementations.</span><span class="rp-item-extra">3 comments · 2026-09-25</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/269"><span class="rp-item-num">#269</span><span class="rp-item-title">Show and tell: Inkling 2 Mini on two Tesla T10s without CUDA P2P</span><span class="rp-item-extra">0 comments · 2026-11-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/246"><span class="rp-item-num">#246</span><span class="rp-item-title">Will you support Minimax H3 33B in the future</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/110"><span class="rp-item-num">#110</span><span class="rp-item-title">Check new pre-release of 0.2.1, huge improvement incoming</span><span class="rp-item-extra">0 comments · 2026-08-17</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/26"><span class="rp-item-num">#26</span><span class="rp-item-title">Welcome to vLLM-2080Ti-Definitive Discussions!</span><span class="rp-item-extra">0 comments · 2026-06-05</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/weicj/vLLM-2080Ti-Definitive/releases"><b>v0.3.4-post1</b> <span class="rp-rel-tag">v0.3.4-post1</span> <span class="rp-item-extra">2026-12-05</span></a><pre class="rp-pre">English
+| 4 x T10 16G | FP8 | 1 x 240K | 1 | 1584 / 209 | 1443</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/112"><span class="rp-item-num">#112</span><span class="rp-item-title">📣 0.2.x 版本测试反馈收集 | Testing Call for 0.2.x</span><span class="rp-item-extra">36 comments · 2026-08-17</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/216"><span class="rp-item-num">#216</span><span class="rp-item-title">main: DFlash2 + TP4 on SM75 dies with CUDA illegal memory access on the first execute_model</span><span class="rp-item-extra">6 comments · 2026-09-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/240"><span class="rp-item-num">#240</span><span class="rp-item-title">[Feature/Bug] Hybrid GDN + MTP3 + prefix caching on SM75: fine-grained state reuse (checkpoint hook) — manager publishes a checkpoint block that no kernel wrote</span><span class="rp-item-extra">5 comments · 2026-09-30</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/149"><span class="rp-item-num">#149</span><span class="rp-item-title">MTP spec decoding silently disables prefix caching (zero cache hits on repeated prefixes)</span><span class="rp-item-extra">5 comments · 2026-09-08</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/259"><span class="rp-item-num">#259</span><span class="rp-item-title">是已经放弃了2080ti跑qwen3.8-flash-next吗</span><span class="rp-item-extra">4 comments · 2026-10-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/145"><span class="rp-item-num">#145</span><span class="rp-item-title">Qwen/Qwen3.8-Flash-Next会适配吗</span><span class="rp-item-extra">4 comments · 2026-09-04</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/79"><span class="rp-item-num">#79</span><span class="rp-item-title">[Call for Contributors] Validate Hybrid TP/PP Execution Mode</span><span class="rp-item-extra">4 comments · 2026-07-06</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/issues/279"><span class="rp-item-num">#279</span><span class="rp-item-title">[Perf / Feature] Native CUDA WMMA Sparse Attention + cuBLAS FP16 Indexer for Qwen4 QSA on SM75 (+30%~74% Prefill, +3%~5% 100K Decode)</span><span class="rp-item-extra">3 comments · 2026-12-06</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/269"><span class="rp-item-num">#269</span><span class="rp-item-title">Show and tell: Inkling 2 Mini on two Tesla T10s without CUDA P2P</span><span class="rp-item-extra">0 comments · 2026-11-23</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/246"><span class="rp-item-num">#246</span><span class="rp-item-title">Will you support Minimax H3 33B in the future</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/110"><span class="rp-item-num">#110</span><span class="rp-item-title">Check new pre-release of 0.2.1, huge improvement incoming</span><span class="rp-item-extra">0 comments · 2026-08-17</span></a><a class="rp-item" href="https://github.com/weicj/vLLM-2080Ti-Definitive/discussions/26"><span class="rp-item-num">#26</span><span class="rp-item-title">Welcome to vLLM-2080Ti-Definitive Discussions!</span><span class="rp-item-extra">0 comments · 2026-06-05</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/weicj/vLLM-2080Ti-Definitive/releases"><b>v0.3.5</b> <span class="rp-rel-tag">v0.3.5</span> <span class="rp-item-extra">2026-12-07</span></a><pre class="rp-pre">v0.3.5 improves Qwen4-35B-A3B long-context and concurrent inference on SM75. The Docker runtime is based on official vLLM v0.34.0.
 
-v0.3.4-post1 adds Qwen4-35B-A3B AutoRound INT4 support on 2 × T10 16 GB, with Marlin, FP8 KV, and DFlash2 (n=7). The new text-and-image profiles support 1 × 426K or 2 × 164K contexts. The launcher detects AutoRound weights and shows the matching profiles. Based on the official vLLM v0.34.0 Docker image.
-
-Dual-T10 profiles and benchmark results
-
- 简体中文
-
-v0.3.4-post1 为 2 × T10 16G 增加 Qwen4-35B-A3B AutoRound INT4 支持，使用 Marlin、FP8 KV 和 DFlash2（n=7）。新增 单路 426K 和 双路各 164K 两档图文 Profile。Launcher 自动识别 AutoRound 权重，并显示匹配的 Profile。基于官方 vLLM v0.34.0 Docker 镜像。
-
-双卡 T10 Profile 和实测数据</pre></section>
+- 4 × T10, FP8. At 32K/512, prefill is up 105% for one stream and 126% for two streams compared with v0.3.4-post1. The new text-and-image profiles support 1 × 850K, 2 × 360K, and 3 × 200K. Profiles and benchmarks
+- 2 × T10, AutoRound INT4. The 420K profile reaches 4,985 tok/s prefill at 4K/128 and 4,020 tok/s at 32K/512. Profile and benchmarks
+- Experimental profiles. The Launcher adds Looped Qwen4 and a dedicated menu for experimental presets. Experimental profil</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-06T21:35:41Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-08T03:17:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/weicj__vLLM-2080Ti-Definitive.json">JSON</a></p></div>
 </main>
 

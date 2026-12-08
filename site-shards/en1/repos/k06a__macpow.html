@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">💻🔋 Real-time power tree TUI for Apple Silicon</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,036</b></span><span class="rp-stat" title="forks">⑂ <b>47</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>15</b></span><span class="rp-stat" title="issues">● <b>13</b></span><span class="rp-stat" title="releases">▤ <b>23</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,039</b></span><span class="rp-stat" title="forks">⑂ <b>47</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>15</b></span><span class="rp-stat" title="issues">● <b>13</b></span><span class="rp-stat" title="releases">▤ <b>24</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-03-29</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/k06a/macpow">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.2.0</span><a class="rp-dl-a" href="https://github.com/k06a/macpow/releases/tag/v0.2.0">v0.2.0 ↓</a><span class="rp-dl-ver">0.2.0</span><span class="rp-dl-date">2026-12-06</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+8</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+30</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">1,036</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">47</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">15</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.3.0</span><a class="rp-dl-a" href="https://github.com/k06a/macpow/releases/tag/v0.3.0">v0.3.0 ↓</a><span class="rp-dl-ver">0.3.0</span><span class="rp-dl-date">2026-12-07</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+26</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">1,039</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">47</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">15</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">macpow
 
 
@@ -187,30 +187,34 @@ macpow                     Interactive TUI (default 250 ms sampling)
 macpow --interval 500      Base sampling period in ms (100..=60000)
 macpow --json              Compact JSON Lines stream: one snapshot per line
 macpow --json | jq .       Pretty-printed live stream
+macpow --json --count 20   Twenty snapshots, then exit 0 (for scripts)
+macpow --no-dns            TUI without DNS queries: remote hosts by address
+macpow run -- make test    Run a command and report the energy it used
+macpow --report .          Diagnostics: write both dumps below into ./--macOS-/
 macpow --dump              Diagnostics: dump subscribed IOReport channels, DVFS tables, topology
 macpow --dump-smc          Diagnostics: dump all SMC keys, types, decoded values, and raw bytes
 
 
---json flushes each record as a single line as soon as it is sampled, exits cleanly with status 0 on SIGPIPE (macpow --json | head -1), and terminates immediately on SIGINT.
+--json flushes each record as a single line as soon as it is sampled, exits cleanly with status 0 on SIGPIPE (macpow --json | head -1), and terminates immediately on SIGINT. With --count N it ends by itself after N lines.
 
----
+ Energy of One Command
 
- Reading the Interface
+macpow run --  runs the command with your terminal, and when it ends prints to stderr what it and its child processes used. Its exit status is the command&#x27;s.
 
- Screen Structure
+text
+$ macpow run -- python3 burn.py
+macpow: python3 burn.py: 4.08 s, exit status 0
+  energy  ≈ 7.19 </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/k06a/macpow/issues/14"><span class="rp-item-num">#14</span><span class="rp-item-title">Battery charging</span><span class="rp-item-extra">1 comments · 2026-05-08</span></a><a class="rp-item" href="https://github.com/k06a/macpow/issues/15"><span class="rp-item-num">#15</span><span class="rp-item-title">USB power draw not detected for non-data/charging devices (direct connection)</span><span class="rp-item-extra">0 comments · 2026-05-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/k06a/macpow/releases"><b>v0.3.0</b> <span class="rp-rel-tag">v0.3.0</span> <span class="rp-item-extra">2026-12-07</span></a><pre class="rp-pre">macpow v0.3.0
 
-The TUI separates energy supply, hardware dissipation, and software demand into distinct sections so numbers are never summed across incompatible layers:
+An audit of 0.2.0 found numbers that were wrong, DNS queries that should not have been sent, and a few ways to crash or mislead. This release fixes them and adds five things built on the corrected data.
 
-- Supply &amp; Battery (top) — sticky Power Supply section header with negotiated adapter wattage/voltage/current, expandable USB-PD profiles (5V–20V), and net battery charge or drain rate (+W / +Wh when charging, -W / +Wh / -Wh when discharging), % charge/load share, health, cycle count, and temperature.
-- Hardware Power Tree (middle) — sticky Hardware section header with % share to the right of Energy (100% = SMC PSTR), organ</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/k06a/macpow/issues/14"><span class="rp-item-num">#14</span><span class="rp-item-title">Battery charging</span><span class="rp-item-extra">1 comments · 2026-05-08</span></a><a class="rp-item" href="https://github.com/k06a/macpow/issues/15"><span class="rp-item-num">#15</span><span class="rp-item-title">USB power draw not detected for non-data/charging devices (direct connection)</span><span class="rp-item-extra">0 comments · 2026-05-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/k06a/macpow/releases"><b>v0.2.0</b> <span class="rp-rel-tag">v0.2.0</span> <span class="rp-item-extra">2026-12-06</span></a><pre class="rp-pre">Highlights in v0.2.0
+ New
 
-- 5-Mode Interactive Software Telemetry (Power¹ | Memory² | Disk³ | Net⁴ | Wakeups⁵):
-  - Dedicated mode tabs (Tab / m / 1–5 or mouse click) with sticky section headers, resizable bottom charts (⇕), and multi-axis contextual Inspector strips.
-  - Per-Domain Network Attribution (Net⁴): Resolves live TCP/UDP/QUIC sockets (250 ms XNU PROC_PIDFDSOCKETINFO + nettop + bounded PTR/hint DnsResolver + PROCARGS2 host hints) into expandable ⇄  Download/Upload trees.
-  - Causal Process Hierarchy &amp; Window Focus (❐ / w): Groups causal ppid/responsibility trees, multi-window workspaces,</pre></section>
+- macpow run --  runs a command and reports the energy it and its child processes used, by CPU, GPU, DRAM and SSD, next to what the whole Mac used in that time. The kernel&#x27;s exact CPU time of the command says how much of it the 100 ms scans saw; the CPU energy is scaled up for the rest. A command that ends before a scan sees it is reported as not measured.
+- ? explains the</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-06T21:35:41Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-08T03:17:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/k06a__macpow.json">JSON</a></p></div>
 </main>
 
