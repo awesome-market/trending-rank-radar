@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Unofficial Cobalt-based YouTube client for webOS with ad blocking and SponsorBlock support.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>317</b></span><span class="rp-stat" title="forks">⑂ <b>32</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>92</b></span><span class="rp-stat" title="issues">● <b>106</b></span><span class="rp-stat" title="releases">▤ <b>17</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>319</b></span><span class="rp-stat" title="forks">⑂ <b>32</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>93</b></span><span class="rp-stat" title="issues">● <b>108</b></span><span class="rp-stat" title="releases">▤ <b>18</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/adfree">adfree</a><a class="rp-topic" href="https://github.com/topics/adfree-youtube-tv">adfree-youtube-tv</a><a class="rp-topic" href="https://github.com/topics/cobalt">cobalt</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/youtube">youtube</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">C++</span><span class="rp-meta-bit">Created 2026-07-07</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/RF1705/youtube-webos-cobalt-adfree">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v2.0.3</span><a class="rp-dl-a" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/tag/v2.0.3">v2.0.3 ↓</a><span class="rp-dl-ver">2.0.3</span><span class="rp-dl-date">2026-12-06</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+6</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">317</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">92</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">106</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v2.0.4</span><a class="rp-dl-a" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/releases/tag/v2.0.4">v2.0.4 ↓</a><span class="rp-dl-ver">2.0.4</span><span class="rp-dl-date">2026-12-08</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">319</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">93</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">108</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">YouTube webOS Cobalt AdFree
 
 
@@ -128,7 +128,7 @@ var _hmt = _hmt || [];
 
 Unofficial Cobalt-based YouTube modification for LG webOS TVs with ad blocking and SponsorBlock support.
 
-The v2.0.3 stable release focuses on startup reliability, native media stability, autostart and UI refinements. Version 2.0 introduced the starterless Cobalt architecture, while v2.0.1 and v2.0.2 improved playback speed switching, seeking and video quality. See the v2.0.0 release notes for architectural background.
+The v2.0.4 stable release improves Developer Mode storage, native LG TV identification, remote control compatibility, account selection and UI customization. Version 2.0 introduced the starterless Cobalt architecture, while v2.0.1 and v2.0.2 improved playback speed switching, seeking and video quality. See the v2.0.0 release notes for architectural background.
 
  This project is unofficial and is not affiliated with YouTube, Google, LG or webOS.
 
@@ -136,14 +136,16 @@ The v2.0.3 stable release focuses on startup reliability, native media stability
 
 !YouTube playback with SponsorBlock segments and dislike counts
 
- What&#x27;s new in v2.0.3
+ What&#x27;s new in v2.0.4
 
-- Automatic retries after Cobalt connection errors to avoid hanging on startup.
-- Improved Starfish media handling, including correct application ID propagation and protection against missing video decoder threads.
-- Shared A/V marker persistence across cold boots.
-- Safer native signal-handler thread shutdown when exiting the application.
-- Restored EIM autostart integration through supportGIP.
-- Dislike count typography aligned with the native Like button.
+- Persistent Cobalt storage in Developer Mode, fixing lost sign-in and settings after app restarts.
+- Native LG webOS TV identification instead of generic Linux desktop metadata.
+- Native Magic Remote cursor behavior, respecting TV pointer size settings.
+- Support for dedicated Pause buttons and improved numeric input in PIN and modal dialogs.
+- Optional pure-black OLED menus and an option to hide video end-screen cards (both opt-in).
+- Automatic account selection when returning to the app or opening cast/shared video links.
+- Improved Return YouTube Dislike lifecycle handling when switching videos.
+- Localized playback quality settings and playback speed notifications, plus an app version badge in the settings header.
 
 See the release notes and full changelog for details.
 
@@ -153,13 +155,15 @@ See the release notes and full changelog for details.
 - Advertisement blocking
 - SponsorBlock support
 - Return YouTube Dislike support
-- Automatic account selection on startup
+- Automatic account selection on startup, app return and cast/shared links
 - Smooth playback speed switching, including pause/resume and seeking
 - Optional playback quality preference (Auto, highest available, or a 2160p/1440p/1080p cap)
-- Optional Shorts visibility
+- Optional Shorts visibility and hiding of video end-screen cards
+- Optional pure-black OLED menus
 - Optional autostart integration
 - Native starterless Cobalt runtime without the legacy LG Cobalt starter binary
-- LG Magic Remote scroll wheel integration
+- LG Magic Remote scroll wheel integration, native pointer behavior and dedicated Pause button support
+- Native LG TV identification and persistent storage for Developer Mode
 - Improved webOS launch/DIAL handling and bundled AAC decoder for livestreams
 - Installable .ipk package
 
@@ -170,30 +174,19 @@ While a video is playing, press 1 to decrease playback speed or 3 to increase it
 
 Download the stable .ipk from the GitHub releases page and install it using Homebrew Channel, webOS Device Manager, ares-cli, or the webOS app install service on rooted devices.
 
-Current stable package: youtube.leanback.v4_2.0.3_arm.ipk.
+Current stable package: youtube.leanback.v4_2.0.4_arm.ipk.
 
 The package uses the original youtube.leanback.v4 application id to preserve YouTube sign-in and phone pairing compatibility. Installing it replaces the official YouTube application.
 
- Homebrew Channel repository
-
-Add the following custom repository in Homebrew Channel:
-
-text
-https://raw.githubusercontent.com/RF1705/youtube-webos-cobalt-adfree/main/repo.json
-
-
-The stable Homebrew Channel entry is automatically synchronized when a new stable release is published. Do not install this package alongside another Homebrew package using the same youtube.leanback.v4 application id.
-
- Autostart
-
-The package declares supportGIP in its appinfo.json, which lets webOS register it as an input source. To start YouTube automatically with the TV, register it </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/150"><span class="rp-item-num">#150</span><span class="rp-item-title">Bugs i&#x27;ve found.</span><span class="rp-item-extra">15 comments · 2026-11-17</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/159"><span class="rp-item-num">#159</span><span class="rp-item-title">Скорость просмотра.</span><span class="rp-item-extra">10 comments · 2026-11-29</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/128"><span class="rp-item-num">#128</span><span class="rp-item-title">v2.0.7-beta: black screen on webOS 4 (OLED B9) — release binary lacks #121, no rendering and no network</span><span class="rp-item-extra">9 comments · 2026-10-31</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/162"><span class="rp-item-num">#162</span><span class="rp-item-title">The app randomnly opens on its own</span><span class="rp-item-extra">6 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/143"><span class="rp-item-num">#143</span><span class="rp-item-title">Feature request: Background audio mode for music and podcasts (screen off / visualizer)</span><span class="rp-item-extra">6 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/161"><span class="rp-item-num">#161</span><span class="rp-item-title">TV screen saver not appearing after video ends with Autoplay off</span><span class="rp-item-extra">5 comments · 2026-11-29</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/184"><span class="rp-item-num">#184</span><span class="rp-item-title">Cobalt log is ~100% MStar `OMX_IndexArenderPause` lines during playback (7.5 KB/s, keeps 8–16 MiB of tmpfs)</span><span class="rp-item-extra">4 comments · 2026-12-06</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/106"><span class="rp-item-num">#106</span><span class="rp-item-title">Feature request - add custom/smaller ranges for playback speed changes + change speed bug</span><span class="rp-item-extra">3 comments · 2026-10-05</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/releases"><b>v2.0.3</b> <span class="rp-rel-tag">v2.0.3</span> <span class="rp-item-extra">2026-12-06</span></a><pre class="rp-pre">What&#x27;s Changed
- fix(shared-av): read Starfish Load appId from APPID environment variable by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/163
- fix: declare supportGIP so EIM autostart works on v2.x by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/164
- fix(ryd): match dislike count typography to native Like button by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/167
- fix(webos): guard null decoder_thread_ in StarfishVideoDecoder::WriteInputBuffers by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/p</pre></section>
+ Homebrew Channel re</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/159"><span class="rp-item-num">#159</span><span class="rp-item-title">Скорость просмотра.</span><span class="rp-item-extra">12 comments · 2026-11-29</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/143"><span class="rp-item-num">#143</span><span class="rp-item-title">Feature request: Background audio mode for music and podcasts (screen off / visualizer)</span><span class="rp-item-extra">8 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/162"><span class="rp-item-num">#162</span><span class="rp-item-title">The app randomnly opens on its own</span><span class="rp-item-extra">7 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/202"><span class="rp-item-num">#202</span><span class="rp-item-title">Stop Playing immediately</span><span class="rp-item-extra">3 comments · 2026-12-08</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/142"><span class="rp-item-num">#142</span><span class="rp-item-title">How can I use the 1 0 and 3 to toggle speeds with a magic remote?</span><span class="rp-item-extra">3 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/106"><span class="rp-item-num">#106</span><span class="rp-item-title">Feature request - add custom/smaller ranges for playback speed changes + change speed bug</span><span class="rp-item-extra">3 comments · 2026-10-05</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/139"><span class="rp-item-num">#139</span><span class="rp-item-title">Feature Request: Add setting to disable AV1</span><span class="rp-item-extra">2 comments · 2026-11-07</span></a><a class="rp-item" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/issues/160"><span class="rp-item-num">#160</span><span class="rp-item-title">Feature request: fall back to IPv6 when IPv4 connections stall (Happy Eyeballs); drop obsolete QUIC Q046</span><span class="rp-item-extra">1 comments · 2026-11-29</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/RF1705/youtube-webos-cobalt-adfree/releases"><b>v2.0.4</b> <span class="rp-rel-tag">v2.0.4</span> <span class="rp-item-extra">2026-12-08</span></a><pre class="rp-pre">What&#x27;s Changed
+ fix(webos): keep Cobalt storage writable in Developer Mode by @Infraviored in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/178
+ fix(webos): preserve TV cursor size via LSM default cursor by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/169
+ fix(webos): map dedicated SDL Pause key to kSbKeyPause by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/187
+ feat(webapp): add opt-in pure black OLED menu theme by @Dani-VP in https://github.com/RF1705/youtube-webos-cobalt-adfree/pull/186
+ fix(webos): integrate LG TV system</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-08T03:17:39Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-09T00:28:55Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/RF1705__youtube-webos-cobalt-adfree.json">JSON</a></p></div>
 </main>
 
