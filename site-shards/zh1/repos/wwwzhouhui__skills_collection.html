@@ -130,6 +130,28 @@ var _hmt = _hmt || [];
 
  分享一些好用的 Claude Code Skills，自用、学习两相宜，适用于 Claude Code v2.0 及以上版本。
 
+ 💗 赞助商
+
+
+点击折叠
+
+
+  
+    
+      
+        
+        
+        RunningHub API
+      
+    
+    
+      感谢 RunningHub 赞助了本项目！RunningHub API 单一接口直连 400+ 主流大模型（Seedance、Kling、MiniMax、Nano Banana、Veo 等，8000+ 版本任选），支持 LLM、多模态、工作流及 AI 应用一站式接入。Seedance 满血版 API 接入全网骨折价，在线工具低至 0.21 元/秒，节省 60%-80% 成本！超稳定高并发、随用随充按需弹性付费，支持无限画布、ComfyUI、Agent 等在线工具从剧本到成片全链路制作，获数千家企业信赖与 500 万 C 端月活验证。通过此链接即可免费测试 API，折扣获取与免费测试联系：zhenyuedong@haima.me。
+    
+  
+
+
+
+
  项目介绍
 
 本项目是个人开发的 Claude Code Skills 集合，提供实用的技能工具，助力提升开发效率和内容创作。分享一些好用的 Claude Code Skills，自用、学习两相宜，适用于 Claude Code v2.0 及以上版本。
@@ -165,11 +187,10 @@ Claude Skills 是 Claude Code 的扩展能力，通过编写技能文档（Skill
 | Skill 名称 | 功能说明 | 技术栈 | 更新时间 | 作者 | 版本 |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------ | -------------- | ---------- | ----- |
 | workbuddy-data-migrator | WorkBuddy 数据安全迁移：将当前用户 .workbuddy 整目录迁到非系统盘，默认目标为 D:\aiwork\WorkBuddy_C；先只读检查，确认退出后复制并校验 SHA-256，保留旧备份、建立 NTFS junction，支持按本轮状态文件回滚；旧备份清理须另行确认，不把会话、数据库或身份材料当作可删除缓存 | Windows PowerShell 5.1、robocopy、NTFS junction | 2026年11月5日 | hailaobao2026 | 未标注 |
-| article-cover-generator | 文章封面 AI 生成：输入文章标题+内容（或文章文件路径），自动提炼主题视觉符号并撰写中文提示词；默认使用第三方中转站 gpt-image-2.5，也可选择魔搭社区 ModelScope 的 MiniMax/MiniMax-H3-Image，一个脚本分别适配两套异步协议并走完创建任务→轮询→下载→格式/尺寸检测；支持 16:9 / 9:16 / 3:4 / 4:3 / 1:1 五种构图比例，密钥按服务分别存技能根目录 .env，零 npm 依赖 | Node.js（≥18，内置 fetch）、gpt-image-2.5 中转站 API、ModelScope MiniMax-H3-Image API | 2026年11月17日 | wwwzhouhui | 1.1.0 |
-| wsl-disk-cleanup | WSL 磁盘一键清理：不进 WSL Linux 终端、不用管理员权限，通过 Windows 侧 wsl.exe 完成「枚举发行版 → 只读扫描 Docker 容器/镜像/卷/占用 → 列清单用户确认范围 → 停用 1Panel 防容器自愈重建 → Docker 全清 → ext4.vhdx 原生压缩 → 前后对比报告」。脚本经 stdin 管道送入 WSL 执行（避开命令替换与路径转换陷阱）；--compact 前自动处理 sparse 互斥；WSL ≥ 3.0.3 即可，旧版降级 diskpart 方案内置。实测：vhdx 80G→57G、Docker 数据 24G→150M、宿主机磁盘可用 +8G | Bash、wsl.exe（WSL 3.0.3+）</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">Poetry Cinema Page demo video attachment (README embed host)</span><span class="rp-item-extra">7 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/4"><span class="rp-item-num">#4</span><span class="rp-item-title">授权询问：希望获得在客户交付包中分发 excel-report-generator 的书面许可</span><span class="rp-item-extra">1 comments · 2026-09-12</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/12"><span class="rp-item-num">#12</span><span class="rp-item-title">收录建议：agent-qa-authoring（保留上游 FSL-1.1-ALv2 许可）</span><span class="rp-item-extra">0 comments · 2026-10-25</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/11"><span class="rp-item-num">#11</span><span class="rp-item-title">whiteboard-video-factory: resolveChromium() 在 Apple Silicon 上恒返回 null（路径表缺 chrome-mac-arm64 与新版应用名）</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/10"><span class="rp-item-num">#10</span><span class="rp-item-title">voice-to-video: scripts/tts.py 的 help 串裸 % 未转义，argparse 崩溃导致脚本完全无法运行</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/9"><span class="rp-item-num">#9</span><span class="rp-item-title">chore: mp-cover-generator/node_modules 被提交进版本库（含平台绑定二进制）</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">whiteboard-video-factory: SKILL.md 的跨平台分支未覆盖 macOS 的 open</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">poetry-cinema-page: BROWSER_CANDIDATES 覆盖不全，macOS/Linux 可能探测不到本机浏览器</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/wwwzhouhui/skills_collection/releases"><b>Poetry Cinema Demo - Jiang Jin Jiu</b> <span class="rp-rel-tag">poetry-cinema-demo</span> <span class="rp-item-extra">2026-09-22</span></a><pre class="rp-pre">Poetry Cinema Page skill demo video: Li Bai Jiang Jin Jiu explanation voiceover video.</pre></section>
+| article-cover-generator | 文章封面 AI 生成：输入文章标题+内容（或文章文件路径），自动提炼主题视觉符号并撰写中文提示词；默认使用第三方中转站 gpt-image-2.5，也可选择魔搭社区 ModelScope 的 MiniMax/MiniMax-H3-Image，一个脚本分别适配两套异步协议并走完创建任务→轮询→下载→格式/尺寸检测；支持 16:9 / 9:16 / 3:4 / 4:3 / 1:1 五种构图比例，密钥按服务分别存技能根目录 .env，零 npm 依赖 | Node.js（≥18，内置 fetch）、gpt-image-2.5 中转站</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">Poetry Cinema Page demo video attachment (README embed host)</span><span class="rp-item-extra">7 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/4"><span class="rp-item-num">#4</span><span class="rp-item-title">授权询问：希望获得在客户交付包中分发 excel-report-generator 的书面许可</span><span class="rp-item-extra">1 comments · 2026-09-12</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/12"><span class="rp-item-num">#12</span><span class="rp-item-title">收录建议：agent-qa-authoring（保留上游 FSL-1.1-ALv2 许可）</span><span class="rp-item-extra">0 comments · 2026-10-25</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/11"><span class="rp-item-num">#11</span><span class="rp-item-title">whiteboard-video-factory: resolveChromium() 在 Apple Silicon 上恒返回 null（路径表缺 chrome-mac-arm64 与新版应用名）</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/10"><span class="rp-item-num">#10</span><span class="rp-item-title">voice-to-video: scripts/tts.py 的 help 串裸 % 未转义，argparse 崩溃导致脚本完全无法运行</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/9"><span class="rp-item-num">#9</span><span class="rp-item-title">chore: mp-cover-generator/node_modules 被提交进版本库（含平台绑定二进制）</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">whiteboard-video-factory: SKILL.md 的跨平台分支未覆盖 macOS 的 open</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a><a class="rp-item" href="https://github.com/wwwzhouhui/skills_collection/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">poetry-cinema-page: BROWSER_CANDIDATES 覆盖不全，macOS/Linux 可能探测不到本机浏览器</span><span class="rp-item-extra">0 comments · 2026-10-03</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/wwwzhouhui/skills_collection/releases"><b>Poetry Cinema Demo - Jiang Jin Jiu</b> <span class="rp-rel-tag">poetry-cinema-demo</span> <span class="rp-item-extra">2026-09-22</span></a><pre class="rp-pre">Poetry Cinema Page skill demo video: Li Bai Jiang Jin Jiu explanation voiceover video.</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-10T04:50:24Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-11T06:54:23Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/wwwzhouhui__skills_collection.json">JSON</a></p></div>
 </main>
 
