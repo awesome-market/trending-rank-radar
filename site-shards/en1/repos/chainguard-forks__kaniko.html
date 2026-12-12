@@ -39,7 +39,7 @@ var _hmt = _hmt || [];
   s.parentNode.insertBefore(hm, s);
 })();
 </script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "chainguard-forks/kaniko", "codeRepository": "https://github.com/chainguard-forks/kaniko", "url": "https://en1.zhuikan.com/repos/chainguard-forks__kaniko", "description": "Build Container Images In Kubernetes", "author": {"@type": "Organization", "name": "chainguard-forks", "url": "https://github.com/chainguard-forks"}, "isAccessibleForFree": true, "license": "https://www.apache.org/licenses/LICENSE-2.0", "programmingLanguage": "Go", "dateCreated": "2025-06-05"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "chainguard-forks/kaniko", "codeRepository": "https://github.com/chainguard-forks/kaniko", "url": "https://en1.zhuikan.com/repos/chainguard-forks__kaniko", "description": "Build Container Images In Kubernetes", "author": {"@type": "Organization", "name": "chainguard-forks", "url": "https://github.com/chainguard-forks"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/Apache-2.0.html", "programmingLanguage": "Go", "dateCreated": "2025-06-05"}</script>
 </head>
 <body data-repo="chainguard-forks/kaniko" data-base="../">
 
@@ -97,7 +97,7 @@ var _hmt = _hmt || [];
 <span class="rp-crumb-cur">chainguard-forks/kaniko</span></nav>
 <div class="rp-top">
   <aside class="rp-side">
-    <a href="chainguard-forks__kaniko"><img class="rp-side-av" src="https://github.com/chainguard-forks.png?size=300" width="300" height="300" alt=""></a>
+    <a href="chainguard-forks__kaniko"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/242464385?v=4&s=300" width="300" height="300" alt="chainguard-forks avatar"></a>
     <div class="rp-side-body card">
       <div class="rp-side-name">kaniko</div>
       <a class="rp-side-owner" href="https://github.com/chainguard-forks">chainguard-forks</a>
@@ -112,18 +112,131 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Build Container Images In Kubernetes</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>990</b></span><span class="rp-stat" title="forks">⑂ <b>97</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>990</b></span><span class="rp-stat" title="forks">⑂ <b>97</b></span><span class="rp-stat" title="watchers">👁 <b>6</b></span><span class="rp-stat" title="prs">⑃ <b>564</b></span><span class="rp-stat" title="issues">● <b>0</b></span><span class="rp-stat" title="releases">▤ <b>26</b></span></div>
     <div class="rp-topics"></div>
-    <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Created 2025-06-05</span></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2025-06-05</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/chainguard-forks/kaniko">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">990</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">97</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">releases</div></div></div>
-</section>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.25.25</span><a class="rp-dl-a" href="https://github.com/chainguard-forks/kaniko/releases/tag/v1.25.25">v1.25.25 ↓</a><span class="rp-dl-ver">1.25.25</span><span class="rp-dl-date">2026-11-30</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">990</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">97</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">6</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">564</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">kaniko - Build Images In Kubernetes
+
+!kaniko logo
+
+kaniko is a tool to build container images from a Dockerfile, inside a container
+or Kubernetes cluster.
+
+ [!IMPORTANT]
+ This is a supported replacement of the original GoogleContainerTools/kaniko
+ repository, which was archived in June of 2025. Further details in
+ History and Status.
+
+ History and Status
+
+kaniko was originally created by Priya Wadhwa
+(@priyawadhwa), Dan Lorenc
+(dlorenc), and others at Google and published at
+GoogleContainerTools/kaniko.
+The project was archived in June 2025 and forked by Chainguard, including Priya
+and
+Dan,
+to chainguard-dev/kaniko to continue
+upkeep with security patches and maintenance of the project.
+
+No major feature work is planned.
+
+ Releases
+
+kaniko releases are only created as tags on the source
+repository.
+
+Release notes and source code archives are available on the releases
+section.
+
+Binary release artifacts such as container images are not published. The old
+container images as gcr.io/kaniko-project/executor and
+gcr.io/kaniko-project/warmer are unmaintained and no longer updated. Users
+must build these artifacts themselves or use the Chainguard
+container images as customer:
+
+ kaniko
+ kaniko-warmer
+ kaniko-fips
+ kaniko-warmer-fips
+
+Other available images:
+
+ kaniko-build organization
+
+ Community
+
+Some community members can be found on kaniko on Kubernetes Slack 
+but there is no active monitoring, regular availability, or access to older discussions.
 
 
-<p class="rp-meta">Snapshot: 2026-12-11T17:56:41Z · Data license Apache-2.0 ·
+
+kaniko doesn&#x27;t depend on a Docker daemon and executes each command within a
+Dockerfile completely in userspace. This enables building container images in
+environments that can&#x27;t easily or securely run a Docker daemon, such as a
+standard Kubernetes cluster.
+
+kaniko is meant to be run as an image. We do not recommend
+running the kaniko executor binary in another image, as it might not work as you
+expect - see Known Issues.
+
+
+
+
+Table of Contents _generated with
+DocToc_
+
+- kaniko - Build Images In Kubernetes
+  - History and Status
+  - Community
+  - Releases
+  - How does kaniko work?
+  - Known Issues
+  - Demo
+  - Tutorial
+  - Using kaniko
+    - kaniko Build Contexts
+    - Using Azure Blob Storage
+    - Using Private Git Repository
+    - Using Standard Input
+    - Running kaniko
+      - Running kaniko in a Kubernetes cluster
+        - Kubernetes secret
+      - Running kaniko in gVisor
+      - Running kaniko in Google Cloud Build
+      - Running kaniko in Docker
+    - Caching
+      - Caching Layers
+      - Caching Base Images
+    - Pushing to Different Registries
+      - Pushing to Docker Hub
+      - Pushing to Google GCR
+      - Pushing to GCR using Workload Identity
+      - Pushing to Amazon ECR
+      - Pushing to Azure Container Registry
+      - Pushing to JFrog Container Registry or to JFrog Artifactory
+    - Additional Flags
+      - Flag --build-arg
+      - Flag --cache
+      - Flag --cache-dir
+      - Flag --cache-repo
+      - Flag --cache-copy-layers
+      - Flag --cache-run-layers
+      - Flag --cache-ttl</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/chainguard-forks/kaniko/releases"><b>v1.25.25</b> <span class="rp-rel-tag">v1.25.25</span> <span class="rp-item-extra">2026-11-30</span></a><pre class="rp-pre">Security fix
+
+This release makes kaniko fail the build when a layer&#x27;s bytes do not match its digest (572). Before, such a layer was extracted without an error. The differences in behaviour that come with the fix are listed in 572 under &quot;Known differences&quot;. Thanks to @mzihlmann for reporting that a layer was not checked against its digest when it was extracted.
+
+ What&#x27;s Changed
+ chore(deps): bump github.com/moby/moby/api from 1.56.1 to 1.57.0 by @dependabot[bot] in https://github.com/chainguard-forks/kaniko/pull/558
+ chore(deps): bump google.golang.org/api from 0.314.0 to 0.315.0 by @dependabot</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-12T06:52:40Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/chainguard-forks__kaniko.json">JSON</a></p></div>
 </main>
 

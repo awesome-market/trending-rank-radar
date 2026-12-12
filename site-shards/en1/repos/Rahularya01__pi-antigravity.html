@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc"></p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>313</b></span><span class="rp-stat" title="forks">⑂ <b>92</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>115</b></span><span class="rp-stat" title="issues">● <b>57</b></span><span class="rp-stat" title="releases">▤ <b>24</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>312</b></span><span class="rp-stat" title="forks">⑂ <b>92</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>116</b></span><span class="rp-stat" title="issues">● <b>57</b></span><span class="rp-stat" title="releases">▤ <b>25</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-07-18</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/Rahularya01/pi-antigravity">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.16.0</span><a class="rp-dl-a" href="https://github.com/Rahularya01/pi-antigravity/releases/tag/v0.16.0">v0.16.0 ↓</a><span class="rp-dl-ver">0.16.0</span><span class="rp-dl-date">2026-11-27</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">313</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">92</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">115</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">57</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.17.0</span><a class="rp-dl-a" href="https://github.com/Rahularya01/pi-antigravity/releases/tag/v0.17.0">v0.17.0 ↓</a><span class="rp-dl-ver">0.17.0</span><span class="rp-dl-date">2026-12-11</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">312</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">92</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">116</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">57</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">pi-antigravity
 
 
@@ -128,25 +128,22 @@ var _hmt = _hmt || [];
 
 
 
-pi-antigravity is a Pi Coding Agent provider that lets Pi talk directly to Google Antigravity / Cloud Code Assist models — Gemini, plus the Claude and GPT-OSS models Antigravity also advertises. Sign in with Google, pick a model, and go. Under the hood it handles OAuth login, native streaming, model routing, and quota diagnostics itself, so it never shells out to an external Antigravity CLI.
+pi-antigravity is a Pi Coding Agent provider for Google Antigravity that talks strictly through the official Antigravity CLI (agy acp) over the Agent Client Protocol (ACP) — while keeping Pi&#x27;s native experience intact.
 
-Using OpenCode instead of Pi? Install the companion plugin @rahularya01/opencode-antigravity.
-
-Want to equip Pi with MCP, web access, subagents, and todos? Install pi-essentials (currently in beta), an all-in-one companion extension designed for Pi.
-
- [!WARNING]
- Unofficial integration &amp; Terms of Service risk. This project is not affiliated with or endorsed by Google. Section 6 of the Google Antigravity Additional Terms of Service prohibits using third-party software, tools, or harnesses to access consumer Antigravity OAuth endpoints, and Google has suspended or disabled consumer accounts for doing so (see 154). Use this extension at your own risk only with accounts and services you are authorized to access, review the source before granting OAuth permissions, and consider the official agy CLI or a licensed Gemini Enterprise setup if account compliance is required.
+- Account-safe (strictly ACP-only): Never uses third-party OAuth clients, never spoofs Antigravity wire headers, and never sends direct requests to cloudcode-pa endpoints. All authentication, model access, and quota handling go exclusively through your installed official agy CLI.
+- Works like native Pi: Bridges Pi&#x27;s active tools (read, write, edit, bash, grep, find, ls, read_url_content, and custom Pi extensions) to agy acp over a local bearer-authenticated loopback MCP server so Pi itself executes and renders every coding tool with Pi&#x27;s diffs, hooks, and permissions.
+- Live thinking &amp; session continuity: Syncs Pi&#x27;s thinking level (Shift+Tab) to agy acp thought_level, streams agent_thought_chunk into Pi&#x27;s collapsible thinking blocks, forwards Pi&#x27;s registered MCP servers, persists discovered models across restarts, and resumes ACP sessions via session/load.
+- Quota-friendly: Reuses the persistent ACP session for prompt caching, lets agy acp use its built-in search_web and image-generator directly during Antigravity chats (zero nested session overhead), and reuses a warm idle-reaped helper session for slash commands and non-Antigravity tool calls.
 
  Contents
 
 - Requirements
 - Install
 - Quick start
-- Authentication and credential safety
 - Commands
 - Tools
-- Models and routing
 - Configuration
+- Upgrading from 0.16.x
 - Troubleshooting
 - Development
 
@@ -154,8 +151,7 @@ Want to equip Pi with MCP, web access, subagents, and todos? Install pi-essentia
 
 - Node 22.19.0 or later
 - Pi Coding Agent and Pi AI version 0.80.0 or later
-- A Google account that can use the relevant Cloud Code Assist / Antigravity services
-- A browser to complete the Google sign-in. Same-machine is best (the browser hits the local callback automatically); on a remote/headless machine, complete sign-in anywhere and paste the resulting callback URL back into Pi (see Troubleshooting).
+- Official Antigravity CLI (agy) installed and signed in (agy login)
 
  Install
 
@@ -173,48 +169,30 @@ pi install git:github.com/Rahularya01/pi-antigravity
 
 On Oh My Pi, install the same package with omp plugin install npm:pi-antigravity.
 
-Restart Pi (or run /reload) after installation. To update the npm package later, use pi update npm:pi-antigravity.
+Restart Pi (or run /reload) after installation. To update later, run pi update npm:pi-antigravity.
 
  Quick start
 
-Using a consumer Google account? Google prohibits third-party access to consumer Antigravity under its Additional Terms of Service. Use the official agy CLI for consumer Antigravity.
-
-1. Start Pi and run /login antigravity.
-2. Complete Google sign-in in your browser.
-3. Select a model, for example:
+1. Install the official Antigravity CLI (agy) and sign in with agy login (or run /login antigravity / /antigravity.acp login inside Pi, which delegates to agy acp --login).
+2. Start Pi and pick a model (use /antigravity.models to see all models advertised by your account):
 
    text
-   /model antigravity/gemini-3.8-flash
+   /model antigravity/gemini-4-neon
    
 
-4. Start working. If a request fails, run /antigravity.doctor for sanitized diagnostics.
+3. Use Shift+Tab in Pi to adjust thinking level (low, medium, high, xhigh).
+4. Start working:
+   - Pi&#x27;s coding tools (read, write, edit, bash, grep, find, ls, read_url_content, and custom extensions) run natively inside Pi with Pi&#x27;s diffs, hooks, and permissions.
+   - Antigravity&#x27;s built-in search_web and image-generator work directly inside your Antigravity session without extra nested session overhead.
+   - Native Antigravity tool permissions prompt in Pi&#x27;s UI (or can be configured with /antigravity.acp mode ).
+   - Native Antigravity slash commands and skills (/plan, /boost, /browser, /team</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/154"><span class="rp-item-num">#154</span><span class="rp-item-title">bug: Account banned (ToS violation) after using pi-antigravity is a fingerprint/compliance fix possible?</span><span class="rp-item-extra">28 comments · 2026-11-16</span></a><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/169"><span class="rp-item-num">#169</span><span class="rp-item-title">Preserve prompt cache on retries (sessionId rotation) &amp; expose retry/route telemetry</span><span class="rp-item-extra">0 comments · 2026-11-29</span></a><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/164"><span class="rp-item-num">#164</span><span class="rp-item-title">feat: support video input for Gemini models</span><span class="rp-item-extra">0 comments · 2026-11-22</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/discussions/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Will it get us banned from Antigravity?</span><span class="rp-item-extra">4 comments · 2026-08-04</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/Rahularya01/pi-antigravity/releases"><b>v0.17.0</b> <span class="rp-rel-tag">v0.17.0</span> <span class="rp-item-extra">2026-12-11</span></a><pre class="rp-pre">What&#x27;s New in 0.17.0
 
-To link another account without losing the existing one, run /login antigravity
-again and complete Google sign-in with the other account. Manage linked accounts with:
-
-text
-/antigravity.accounts
-/antigravity.accounts switch 
-/antigravity.accounts remove 
-
-
-On a hard quota wa</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/154"><span class="rp-item-num">#154</span><span class="rp-item-title">bug: Account banned (ToS violation) after using pi-antigravity is a fingerprint/compliance fix possible?</span><span class="rp-item-extra">28 comments · 2026-11-16</span></a><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/169"><span class="rp-item-num">#169</span><span class="rp-item-title">Preserve prompt cache on retries (sessionId rotation) &amp; expose retry/route telemetry</span><span class="rp-item-extra">0 comments · 2026-11-29</span></a><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/issues/164"><span class="rp-item-num">#164</span><span class="rp-item-title">feat: support video input for Gemini models</span><span class="rp-item-extra">0 comments · 2026-11-22</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/Rahularya01/pi-antigravity/discussions/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Will it get us banned from Antigravity?</span><span class="rp-item-extra">4 comments · 2026-08-04</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/Rahularya01/pi-antigravity/releases"><b>v0.16.0</b> <span class="rp-rel-tag">v0.16.0</span> <span class="rp-item-extra">2026-11-27</span></a><pre class="rp-pre">Added
-
-- ANTIGRAVITY_PROXY routes OAuth exchanges and provider API calls through a dedicated proxy. Search-source requests keep their existing routing.
-
- Fixed
-
-- Removed the redundant “(Antigravity)” suffix from static, discovered, cached, and native image model names. Model IDs are unchanged.
-- Google Terms of Service suspensions now stop stream fallback and show appeal guidance.
-
- Documentation
-
-- Documented video pass-through for Pi extensions and the frame-extraction workaround. Native video attachments are not included; live Gemini video acceptance remains unverified.
-
-Full changes: 168.</pre></section>
+ Added
+- Official Antigravity ACP (agy acp) transport: All model inference, authentication, model discovery, and quota reporting now route strictly through the official Antigravity CLI (agy acp --stdio, agy models, agy usage, agy acp --login), eliminating third-party OAuth and direct consumer cloudcode-pa requests (154).
+- Native Pi tool execution bridge (PiMcpToolBridge): Exposes Pi&#x27;s active coding, URL, and custom extension tools (read, write, edit, bash, grep, find, ls, read_url_content, etc.) to agy acp over a per-session bearer-authenticated loopback (127.0.0.1) HTTP</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-11T06:54:23Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-12T06:52:40Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/Rahularya01__pi-antigravity.json">JSON</a></p></div>
 </main>
 

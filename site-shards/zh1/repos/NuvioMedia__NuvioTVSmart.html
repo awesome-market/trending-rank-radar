@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Official Nuvio WebOS, TizenOS Repository</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,009</b></span><span class="rp-stat" title="forks">⑂ <b>241</b></span><span class="rp-stat" title="watchers">👁 <b>8</b></span><span class="rp-stat" title="prs">⑃ <b>736</b></span><span class="rp-stat" title="issues">● <b>1,395</b></span><span class="rp-stat" title="releases">▤ <b>125</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,011</b></span><span class="rp-stat" title="forks">⑂ <b>243</b></span><span class="rp-stat" title="watchers">👁 <b>8</b></span><span class="rp-stat" title="prs">⑃ <b>741</b></span><span class="rp-stat" title="issues">● <b>1,396</b></span><span class="rp-stat" title="releases">▤ <b>125</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">JavaScript</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-03-12</span><a class="rp-meta-bit rp-home" href="https://nuvio.tv" rel="noopener">nuvio.tv</a></div>
     <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">TA的项目</div><div class="rp-same-row"><a class="rp-same-link" href="https://zh1.zhuikan.com/repos/NuvioMedia__NuvioMobile"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/267417830?v=4" alt="" loading="lazy">NuvioMobile</a></div></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/NuvioMedia/NuvioTVSmart">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">1.5.7</span><a class="rp-dl-a" href="https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.5.7">1.5.7 ↓</a><span class="rp-dl-ver">1.5.7</span><span class="rp-dl-date">2026-12-09</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+15</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,009</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">241</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">736</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1,395</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">125</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">1.5.7</span><a class="rp-dl-a" href="https://github.com/NuvioMedia/NuvioTVSmart/releases/tag/1.5.7">1.5.7 ↓</a><span class="rp-dl-ver">1.5.7</span><span class="rp-dl-date">2026-12-09</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+14</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,011</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">243</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">741</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1,396</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">125</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">A free, open-source media app for your phone, your desktop, and the TV you already own.
     
     Bring your own sources. Nuvio turns them into a library with artwork, ratings, subtitles, and your place saved on every screen.
@@ -131,11 +131,16 @@ Website · GitHub releases · Support Nuvio
 
  Get Nuvio TV
 
-Nuvio TV supports Samsung Tizen TVs from 2018 onward (Tizen 4+) and LG webOS TVs from 2020 onward (webOS 5+).
-The startup compatibility baseline is Samsung Tizen 4.0 / Chromium 56 and LG webOS 5.0 / Chromium 68 when the platform reports those versions.
+Nuvio TV supports Samsung Tizen TVs from 2017 onward (Tizen 3+) and LG webOS TVs from 2016 onward (webOS 3+).
+The startup compatibility baseline is Samsung Tizen 3.0 / Chromium 47 and LG webOS 3.0 / Chromium 38 when the platform reports those versions.
+
+The package ships two application bundles built from the same source: the current bundle for Chromium 56 and newer, and an ES5 bundle for older engines. The boot guard selects the correct one before the app starts, so the package, app id, data and UI are the same on every supported TV. Only the JavaScript engine target changes.
 
 Platform capabilities are intentionally version-dependent:
 
+- LG webOS 3.x — the app, direct playback and external subtitles are supported. The companion service (embedded track metadata and torrent/P2P) and plugins are unavailable because the runtime has neither Node 8 nor WebAssembly; trailers are unavailable because Chromium 38 cannot run the trailer embed.
+- LG webOS 4.x — the app, direct playback and external subtitles are supported. The companion service (embedded track metadata and torrent/P2P) is unavailable because webOS 4 runs Node 0.12; plugin execution requires webOS 5.
+- Samsung Tizen 3.x — the app and direct playback are supported, but torrent/P2P and plugins are unavailable by design.
 - Samsung Tizen 4.x — the app and direct playback are supported, but torrent/P2P playback is unavailable by design. Some advanced audio and subtitle features may also be limited.
 - Samsung Tizen 5.x — torrent/P2P playback is supported through the bundled local EngineFS service. The packaged PluginService, plugin execution and remote plugin synchronization also run on Tizen 5.x, including the Node 4.4.3 service runtime of Tizen 5.5.
 - Samsung Tizen 6+ — torrent/P2P and the packaged PluginService are supported. Plugin execution requires the packaged service plus the TV runtime&#x27;s Worker and WebAssembly support. Tizen 6 and later use the same current Tizen service pipeline.
@@ -149,30 +154,7 @@ On Tizen 5+ and LG webOS, torrent/P2P uses only the bundled local companion serv
 - Nuvio TV Installer for Android as an APK for phones and tablets
 - Samsung Tizen WGT for manual installation
 - LG webOS Homebrew repository
-- LG webOS IPK for manual installation
-
- Build from source
-
-bash
-git clone https://github.com/NuvioMedia/NuvioTVSmart.git NuvioTVSmart
-cd NuvioTVSmart
-npm install
-npm run build
-
-
-Build TV packages with:
-
-bash
-npm run package:tizen
-npm run package:tizen:store
-npm run package:webos
-
-
-package:tizen creates the unsigned WGT used by development and the Nuvio TV Installer. The installer signs it locally for the target TV before installation. package:tizen:store is a separate Seller Office build: it requires Tizen Studio/Web CLI and a configured security profile, and creates the signed Store package with the local EngineFS service included so Tizen 5+ retains torrent/P2P playback. Tizen 4 still reports P2P as unsupported at runtime. Nuvio TV is built with JavaScript, HTML, CSS, and platform TV APIs. Building requires Node.js and npm; package installation additionally requires the relevant Tizen or webOS tools.
-
- License
-
-GNU General Public License v3.0</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2085"><span class="rp-item-num">#2085</span><span class="rp-item-title">[Bug]: most of movies not opening coming like playback error</span><span class="rp-item-extra">21 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2136"><span class="rp-item-num">#2136</span><span class="rp-item-title">[Feature]: please add screen off feature in screensaver</span><span class="rp-item-extra">1 comments · 2026-12-11</span></a><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2134"><span class="rp-item-num">#2134</span><span class="rp-item-title">[Bug]: Discover shows empty utility catalogs that require unsupported extra parameters (calendarVideosIds, similar)</span><span class="rp-item-extra">0 comments · 2026-12-11</span></a><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2132"><span class="rp-item-num">#2132</span><span class="rp-item-title">[Bug]: Hide unreleased content misses same-year future released dates and collection folders</span><span class="rp-item-extra">0 comments · 2026-12-11</span></a><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2130"><span class="rp-item-num">#2130</span><span class="rp-item-title">[Bug]: Tizen AVPlay freezes indefinitely mid-playback when native backend disconnects</span><span class="rp-item-extra">0 comments · 2026-12-10</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/NuvioMedia/NuvioTVSmart/releases"><b>1.5.7</b> <span class="rp-rel-tag">1.5.7</span> <span class="rp-item-extra">2026-12-09</span></a><pre class="rp-pre">Improvements &amp; Fixes
+- LG webOS IPK for manua</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/NuvioMedia/NuvioTVSmart/issues/2085"><span class="rp-item-num">#2085</span><span class="rp-item-title">[Bug]: most of movies not opening coming like playback error</span><span class="rp-item-extra">24 comments · 2026-12-07</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/NuvioMedia/NuvioTVSmart/releases"><b>1.5.7</b> <span class="rp-rel-tag">1.5.7</span> <span class="rp-item-extra">2026-12-09</span></a><pre class="rp-pre">Improvements &amp; Fixes
 - Play MKV files with FLAC or Opus audio on webOS 6; FLAC tracks can also be converted to AC3 like DTS and TrueHD (@WhiteGiso)
 - DTS and TrueHD conversions no longer stop on smaller source blocks or at the last block of a file (@WhiteGiso)
 - Skip the source list when leaving auto-selected playback (@WhiteGiso)
@@ -182,7 +164,7 @@ GNU General Public License v3.0</pre><h3 class="rp-ph">Top issues</h3><div class
 - Animate </pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-11T06:54:23Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-12T06:52:40Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/NuvioMedia__NuvioTVSmart.json">JSON</a></p></div>
 </main>
 
