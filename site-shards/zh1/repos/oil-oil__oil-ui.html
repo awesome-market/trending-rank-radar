@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>oil-oil/oil-ui · GitHub Trending Rank Radar</title>
+<meta name="description" content="UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="oil-ui, oil-oil, oil-oil/oil-ui, github stars, github trending, star growth, star history, 开源项目, 星标增长, agent-skills, ai-design, claude-code, claude-skills, codex, frontend">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/oil-oil__oil-ui">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/oil-oil__oil-ui">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/oil-oil__oil-ui">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/oil-oil__oil-ui">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="oil-oil/oil-ui · GitHub Trending Rank Radar">
+<meta property="og:description" content="UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/oil-oil__oil-ui">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=370a6412">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "oil-oil/oil-ui", "codeRepository": "https://github.com/oil-oil/oil-ui", "url": "https://zh1.zhuikan.com/repos/oil-oil__oil-ui", "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。", "author": {"@type": "Organization", "name": "oil-oil", "url": "https://github.com/oil-oil"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "Python", "dateCreated": "2026-09-30", "keywords": "agent-skills,ai-design,claude-code,claude-skills,codex,frontend,ui-design,ux-design,claude-code-skill,cursor"}</script>
+</head>
+<body data-repo="oil-oil/oil-ui" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">oil-oil/oil-ui</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="oil-oil__oil-ui"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/57465570?u=bfb4b7b49075d78526c6d04cae123aeeacd4e85a&amp;v=4&s=300" width="300" height="300" alt="oil-oil avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">oil-ui</div>
+      <a class="rp-side-owner" href="https://github.com/oil-oil">oil-oil</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/oil-oil">oil-oil</a>
+        <span class="rp-sep">/</span><span class="rp-name">oil-ui</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>4,554</b></span><span class="rp-stat" title="forks">⑂ <b>268</b></span><span class="rp-stat" title="watchers">👁 <b>11</b></span><span class="rp-stat" title="prs">⑃ <b>36</b></span><span class="rp-stat" title="issues">● <b>9</b></span><span class="rp-stat" title="releases">▤ <b>81</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="rp-topic" href="https://github.com/topics/ai-design">ai-design</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/claude-skills">claude-skills</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/codex">codex</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/frontend">frontend</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ui-design">ui-design</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ux-design">ux-design</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-09-30</span><a class="rp-meta-bit rp-home" href="https://ui.oiloil.org" rel="noopener">ui.oiloil.org</a></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">TA的项目</div><div class="rp-same-row"><a class="rp-same-link" href="https://zh1.zhuikan.com/repos/oil-oil__oil-cover"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/57465570?u=bfb4b7b49075d78526c6d04cae123aeeacd4e85a&amp;v=4" alt="" loading="lazy">oil-cover</a></div></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/oil-oil/oil-ui">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.35.3</span><a class="rp-dl-a" href="https://github.com/oil-oil/oil-ui/releases/tag/v0.35.3">v0.35.3 ↓</a><span class="rp-dl-ver">0.35.3</span><span class="rp-dl-date">2026-12-10</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+15</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+272</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">4,554</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">268</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">11</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">36</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">81</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">English · 中文 · 日本語 · 한국어 · Deutsch · Español
+
+ Oil UI
+
+     
+
+给 AI 编程 Agent 用的全流程 UI/UX 设计 Skill——覆盖从 0 到 1 界面设计、按需 3 方向同屏对比、截图与原型还原、独立真实浏览器盲审、老项目 UI 与流程翻新及 DESIGN.md 规范治理，支持 Claude Code、Codex、Cursor 及任意兼容 SKILL.md 的 Agent。
+
+浏览 141 件在线真实作品 → · 核心工作流 · 90 秒快速上手 · 交互式原理展厅 · 15 次匿名横评
+
+
+  
+
+
+---
+
+ 核心工作流全景
+
+Oil UI 不只用于多方向对比——默认先推荐一个明确方向直接推进，并按实际 UI 任务自动切换对应工作流：
+
+| 核心工作流 | 做什么 | 版本归属 |
+| --- | --- | --- |
+| 从 0 到 1 界面设计 | 默认先推荐 1 个清晰视觉方向再编码落地，覆盖官网、移动 App、桌面工作台与独立组件 | 开源版 （多页铺开与工作台深度规则在 Pro） |
+| 按需 3 方向同屏对比 | 同一 brief 生成离线 HTML 对比页，选定方向后再做完整页面 | 开源版 |
+| 截图 / 原型还原与互动表现 | 按截图精准还原并补齐手机端布局；支持强手感交互节奏与实时 3D 小游戏场景 | 开源版 （原型到工程代码映射核对在 Pro） |
+| 独立真实浏览器盲审与 UX 走查 | 桌面 + 手机真实截图独立打分与轻量 UX 走查，只读评审不改代码 （无看图或浏览器环境自动降级跳过） | 开源版 （多轮冲 9 分精修与自主风险探针在 Pro） |
+| 存量老项目 UI 与流程翻新 | 盘点现状、先诊断后从共享样式与组件源头改造，区分优化 UI / 改流程 / 加新功能，不破坏业务逻辑 | Pro （开源版负责意图分流） |
+| DESIGN.md 规范治理与深度打磨 | 提炼或合并冲突规范为单一 DESIGN.md、结构化多轮回改、单组件极致打磨 | Pro （开源版负责排查规范冲突） |
+| 配套专项 Skill | 免费开源动效与逐帧手感检查（oil-motion-effect）；随 Pro 免费附赠的艺术感品牌官网（oil-art-landing） | oil-motion-effect：开源版 · oil-art-landing：Pro |
+
+---
+
+ 快速上手
+
+先在线看效果（免安装）： 直接打开 141 件可交互在线作品（每件附原始提示词与制作模型），或先逛一遍 交互式原理与方法展厅。
+
+本地跑起来（约 90 秒）：
+
+ 1. 安装主 Skill
+
+bash
+npx skills add oil-oil/oil-ui --skill oil-ui
+
+
+或者把这句话直接发给支持安装 Skill 的 Agent：
+
+text
+请帮我安装 oil-ui：运行 npx skills add oil-oil/oil-ui --skill oil-ui
+
+
+
+指定宿主安装（Claude Code / Cursor / Codex / DeepSeek Harness）或手动安装
+
+- 安装到指定宿主（加 -g 为用户全局安装，默认项目级）：
+  bash
+  npx skills add oil-oil/oil-ui --skill oil-ui -a claude-code
+  npx skills add oil-oil/oil-ui --skill oil-ui -a cursor
+  npx skills add oil-oil/oil-ui --skill oil-ui -a codex
+  
+- DeepSeek Harness：安装原生插件 dsh-oil-ui（dsh plugin --profile web add github:oil-oil/dsh-oil-ui，内置开源版，并自动检测本机已装的 Oil UI Pro）。
+- 手动安装：克隆 oil-oil/oil-ui，将 SKILL.md 连同 references/、assets/、scripts/ 放进对应宿主的 Skill 目录（例如 ~/.claude/skills/oil-ui 或 .cursor/skills/oil-ui）。
+- 已经装了 Oil UI Pro？ 不必再装开源版，两个同时装会抢着接同一类请求。
+
+
+
+ 2. 按手头任务发一条提示词
+
+- 从 0 到 1 单方向直出（默认）：
+  text
+  用 oil-ui 给这个团队协作产品设计并实现一个响应式定价页，先推荐一个明确的设计方向确认后再写代码。
+  
+- 按需 3 方向同屏对比（复现首屏效果）：
+  text
+  用 oil-ui 为 AI 建站与开发平台 Orvo（突出“AI 生成 + 专家协同”）探索 3 套构图、字体和配色都不同的官网首页方向，放进同屏对比页让我选完再做完整响应式页面。
+  
+- 只读视觉与 UX 评审： “用 oil-ui 对这个首页做桌面与手机截图评审，列出要改的地方和原因，不要改动代码文件。”
+- 截图精准还原： “用 oil-ui 按这张截图精准还原页面，并补齐 390px 手机端布局。”
+- 已有项目润色改造： “用 oil-ui 诊断这个老页面的视觉噪音和布局问题，按项目现有设计规范给出不破坏业务逻辑的改动方案。”
+
+有品牌资料、截图或现成项目可以一并交给 Agent。候选稿、截图与缓存默认留在 .oil-ui，正式代码和生产素材直接写回项目。
+
+---
+
+ 开源版能做什么
+
+ 1. 自带离线 3 方向风格对比页
+
+默认推荐一个明确方向确认后推进；当你要求比较时，它会通过 scripts/build_explorer.py 生成可离线打开的对比页，并强制约束任意两个方向在版式、字体、配色与主视觉四项里最多只允许一项相同，避免换皮凑数。
+
+
+  
+
+
+候选支持 HTML 文件、图片或本地运行中的开发服务器（当前版本可排第一位作对照）。支持切换 桌面 1280 / 手机 390、单张实际尺寸查看、方向键翻看，选中后点选择即可复制一句话粘贴回 Agent 继续推进。
+
+ 2. 真实浏览器截图盲审与轻量 UX 走查
+
+1. 先认清产品，定下具体北极星。 动手写样式前先定品类、看标杆，从具体材质、场景或视觉语言出发，不靠“高级”“简约”这类空泛形容词。
+2. 首屏服从用户真实任务。 后台、工具和浏览页首屏直接给内容与核心操作；只有品牌发布与说服型页面才安排叙事开场。
+3. 以桌面和手机真实截图为准。 页面完成后在真实浏览器打开双端视口（scripts/shoot.mjs），派没有制作上下文的独立评审打分，并对主要操作路径做一次轻量 UX 走查。
+4. 交付前做一轮减法。 清掉冗余装饰，把注意力留给一两处让人记住的关键交互。
+
+ 宿主能力与降级说明： 真实截图视觉验收需要宿主具备看图能力且本机装有 Chrome/Chromium/Edge（Node.js 22+）；交互走查需要可运行预览。若当前宿主无</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/oil-oil/oil-ui/issues/43"><span class="rp-item-num">#43</span><span class="rp-item-title">python PySide6 设计界面支持</span><span class="rp-item-extra">0 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/oil-oil/oil-ui/issues/17"><span class="rp-item-num">#17</span><span class="rp-item-title">建议：工具型 UI 设计区分业务示例与产品约束，避免上下文污染和固定示例文案</span><span class="rp-item-extra">0 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/oil-oil/oil-ui/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">建议支持 Claude Code (claude)、Codex、Pi、Antigravity (agy) 的原生插件安装方式（替代纯 Skill 安装）</span><span class="rp-item-extra">0 comments · 2026-10-23</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/oil-oil/oil-ui/releases"><b>v0.35.3</b> <span class="rp-rel-tag">v0.35.3</span> <span class="rp-item-extra">2026-12-10</span></a><pre class="rp-pre">截图更快更稳：静态截图自动快结算、多尺寸并发截图，新增整页与轻量评审图一次产出，生图前置探测合并为一条命令
+
+- scripts/shoot.mjs 提速与稳定：静态截图默认智能快结算（只快进预算内的有限动画，不放宽 lint）；多尺寸 / 多目标按独立隔离标签页并发截图（--concurrency，默认 4），超时自动整次串行重跑；慢速外链字体不再卡住加载（--font-wait，默认 1200ms）。
+- 新增 --size desktop,desktop:full,mobile 在同一次页面打开内连拍视口图与整页图，--review-pack 另出单边 ≤1600px 的轻量 WebP 评审图，PNG 原图保持不变。
+- scripts/oiloil-image.mjs 新增 preflight 子命令：一次返回生图偏好、登录态与余额（偏好为 host 时跳过远端查询，支持 --json），主入口生图前置探测统一改用它。
+- 评审文档收紧：评审输出改为简洁结构化清单，证据与反馈处理规则去冗；UX 走查与视觉评审在宿主支持隔离并发时可同轮并行派发。</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-12T06:52:40Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/oil-oil__oil-ui.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=370a6412"></script>
+<script src="../assets/vendor/purify.min.js?v=370a6412"></script>
+<script src="../assets/vendor/qrcode.min.js?v=370a6412"></script>
+<script src="../assets/common.js?v=370a6412"></script>
+<script src="../assets/repo.js?v=370a6412"></script>
+</body>
+</html>
