@@ -97,7 +97,7 @@ var _hmt = _hmt || [];
 <span class="rp-crumb-cur">actionbook/rust-skills</span></nav>
 <div class="rp-top">
   <aside class="rp-side">
-    <a href="actionbook__rust-skills"><img class="rp-side-av" src="https://github.com/actionbook.png?size=300" width="300" height="300" alt=""></a>
+    <a href="actionbook__rust-skills"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/250428866?v=4&s=300" width="300" height="300" alt="actionbook avatar"></a>
     <div class="rp-side-body card">
       <div class="rp-side-name">rust-skills</div>
       <a class="rp-side-owner" href="https://github.com/actionbook">actionbook</a>
@@ -112,18 +112,191 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,746</b></span><span class="rp-stat" title="forks">⑂ <b>123</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,748</b></span><span class="rp-stat" title="forks">⑂ <b>123</b></span><span class="rp-stat" title="watchers">👁 <b>10</b></span><span class="rp-stat" title="prs">⑃ <b>24</b></span><span class="rp-stat" title="issues">● <b>21</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Shell</span><span class="rp-meta-bit">Created 2026-01-17</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/actionbook/rust-skills">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">1,746</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">123</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">releases</div></div></div>
-</section>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">1,748</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">123</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">10</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">21</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Rust Skills
+
+English | 日本語
+
+ 基于元认知框架的 AI Rust 开发助手
 
 
-<p class="rp-meta">Snapshot: 2026-12-12T16:46:25Z · Data license Apache-2.0 ·
+
+
+
+ 什么是 Rust Skills？
+
+Rust Skills 是一个 Claude Code 插件，它改变了 AI 辅助 Rust 开发的方式。它不再给出表面答案，而是通过认知层追溯，提供领域正确的架构方案。
+
+ 问题
+
+传统 AI 的 Rust 辅助：
+
+用户: &quot;我的交易系统报 E0382&quot;
+AI: &quot;用 .clone()&quot;  ← 表面修复，忽略领域约束
+
+
+ 解决方案
+
+带元认知的 Rust Skills：
+
+用户: &quot;我的交易系统报 E0382&quot;
+
+AI (使用 Rust Skills):
+├── Layer 1: E0382 = 所有权错误 → 为什么需要这个数据？
+│       ↑
+├── Layer 3: 交易记录是不可变审计数据 → 应该共享而非复制
+│       ↓
+├── Layer 2: 使用 Arc 作为共享不可变值
+│       ↓
+└── 建议: 重新设计为 Arc，而非 clone()
+
+
+ 功能特性
+
+- 元认知框架: 三层认知模型 (领域 → 设计 → 机制)
+- 实时信息获取: 通过后台 agents 获取最新 Rust 版本和 crate 信息
+- 动态 Skills: 从 Cargo.toml 依赖自动生成 skills
+- 领域扩展: 金融科技、机器学习、云原生、物联网、嵌入式、Web、CLI 支持
+- 编码规范: 完整的 Rust 编码规范和最佳实践
+
+ 安装
+
+Rust Skills 支持两种安装模式：
+
+- Plugin 模式（Claude Code）：完整功能，包含 hooks、agents 和自动元认知触发
+- Skills-only 模式：适用于任何支持 skills 的编码助手（Claude Code、Vercel AI 等）
+
+---
+
+ Skills-only 安装（推荐）
+
+最简单的安装方式。适用于任何支持 skills 的编码助手，包括 Claude Code、Vercel add-skills 等。
+
+Skills 现已内置内联回退逻辑 —— 当 agent 文件不可用时，skills 会使用内置工具（actionbook、agent-browser、WebFetch）直接执行。
+
+ 方式 A：NPX（最简单）
+
+bash
+npx skills add actionbook/rust-skills
+
+
+ 方式 B：CoWork CLI
+
+通过 CoWork（基于 Rust 的 skills 管理工具）安装：
+
+bash
+ 安装 CoWork
+cargo install cowork
+
+ 方式 1：直接安装
+cowork install actionbook/rust-skills
+
+ 方式 2：配置文件安装（推荐团队使用）
+cowork config init                     创建 .cowork/Skills.toml
+ 编辑 Skills.toml 添加 rust-skills（见下方配置）
+cowork config install                  安装所有配置的 skills
+
+
+Skills.toml 配置示例：
+
+toml
+[project]
+name = &quot;my-rust-project&quot;
+
+[skills.install]
+rust-skills = &quot;actionbook/rust-skills&quot;
+
+[security]
+trusted_authors = [&quot;ZhangHanDong&quot;]
+
+
+ CoWork（简写 co）提供版本管理、依赖解析、lock 文件和安全审计功能。详见 CoWork 文档。
+
+ 方式 C：手动复制
+
+bash
+git clone https://github.com/actionbook/rust-skills.git
+cp -r rust-skills/skills/ ~/.claude/skills/
+
+
+ 注意：Skills-only 模式不包含 hooks，元认知不会自动触发。可以手动调用 /rust-router 或特定 skills。后台 agents 会自动回退到内联执行模式。
+
+---
+
+ Claude Code Plugin 安装（完整功能）
+
+适用于想要获得完整体验的 Claude Code 用户，包含 hooks、后台 agents 和自动元认知触发。
+
+ 方式 A：Marketplace
+
+bash
+ 步骤 1: 添加 marketplace
+/plugin marketplace add actionbook/rust-skills
+
+ 步骤 2: 安装插件
+/plugin install rust-skills@rust-skills
+
+
+ 注意：步骤 1 仅添加 marketplace（插件源）。步骤 2 才是真正安装 rust-skills 插件，启用所有功能。
+
+ 方式 B：完整插件（本地）
+
+bash
+ 克隆仓库
+git clone https://github.com/actionbook/rust-skills.git
+
+ 使用插件目录启动
+claude --plugin-dir /path/to/rust-skills
+
+
+---
+
+ 功能对比
+
+| 功能 | Plugin（Marketplace） | Plugin（本地） | Skills-only（NPX/CoWork/手动） |
+|------|---------------------|---------------|-------------------------------|
+| 全部 31 个 Skills | ✅ | ✅ | ✅ |
+| 自动触发元认知 | ✅ | ✅ | ❌（手动调用） |
+| Hook 路由 | ✅ | ✅ | ❌ |
+| 后台 Agents | ✅ | ✅ | ✅（内联回退） |
+| 便捷更新 | ✅ | ❌ | ✅（NPX/CoWork） |
+| 兼容其他编码助手 | ❌ | ❌ | ✅ |
+
+ 权限配置
+
+后台 agents 需要运行 agent-browser 的权限。在项目中配置：
+
+bash
+ 复制示例配置
+cp /path/to/rust-skills/.claude/settings.example.json .claude/settings.local.json
+
+
+或手动创建：
+
+bash
+mkdir -p .claude
+cat  .claude/settings.local.json  共享不可变数据
+
+Layer 1: 语言机制 (HOW - 怎么做)
+├── Rust 语言特性和编译器规则
+└── 例：E0382 是所有权设计问题的表现
+
+
+ 路由规则
+
+| 用户信号 | 入口层 | 追溯方向 | 首选 Skill |
+|----------|--------|----------|------------|
+| E0xxx 错误 | Layer 1 | 向上追溯</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">how to install in cursor?</span><span class="rp-item-extra">4 comments · 2026-01-19</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/13"><span class="rp-item-num">#13</span><span class="rp-item-title">可否不要使用.sh作为hook</span><span class="rp-item-extra">2 comments · 2026-01-23</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/39"><span class="rp-item-num">#39</span><span class="rp-item-title">UserPromptSubmit hook fires on unrelated prompts — matcher regex lacks word boundaries, hook has no project-context gate</span><span class="rp-item-extra">1 comments · 2026-07-21</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/22"><span class="rp-item-num">#22</span><span class="rp-item-title">什么时候支持trae cn?</span><span class="rp-item-extra">1 comments · 2026-02-19</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/16"><span class="rp-item-num">#16</span><span class="rp-item-title">对于codex的适配有些问题</span><span class="rp-item-extra">1 comments · 2026-01-25</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/15"><span class="rp-item-num">#15</span><span class="rp-item-title">/home and /tmp must be on the same file system</span><span class="rp-item-extra">1 comments · 2026-01-25</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/44"><span class="rp-item-num">#44</span><span class="rp-item-title">UserPromptSubmit hook fires on unrelated prompts</span><span class="rp-item-extra">0 comments · 2026-11-27</span></a><a class="rp-item" href="https://github.com/actionbook/rust-skills/issues/42"><span class="rp-item-num">#42</span><span class="rp-item-title">core-dynamic-skills: the clean-up command deletes every skill in ~/.claude/skills</span><span class="rp-item-extra">0 comments · 2026-10-28</span></a></div></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-13T05:28:21Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/actionbook__rust-skills.json">JSON</a></p></div>
 </main>
 

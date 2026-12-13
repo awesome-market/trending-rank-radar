@@ -119,7 +119,7 @@ var _hmt = _hmt || [];
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/yournextstore/yournextstore">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.0.0</span><a class="rp-dl-a" href="https://github.com/yournextstore/yournextstore/releases/tag/v1.0.0">v1.0.0 ↓</a><span class="rp-dl-ver">1.0.0</span><span class="rp-dl-date">2026-01-26</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+8</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+26</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">5,562</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">678</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">132</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">97</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.0.0</span><a class="rp-dl-a" href="https://github.com/yournextstore/yournextstore/releases/tag/v1.0.0">v1.0.0 ↓</a><span class="rp-dl-ver">1.0.0</span><span class="rp-dl-date">2026-01-26</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+7</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+26</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">5,562</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">678</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">132</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">97</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Your Next Store
 
 
@@ -168,49 +168,24 @@ Open localhost:3000 — your store is running.
 | | |
 |---|---|
 | Familiar patterns | Idiomatic Next.js App Router (Server Components, Server Actions, &quot;use cache&quot;) — matches what LLMs have seen thousands of times |
-| Commerce Kit SDK | Methods like productBrowse() and cartUpsert() have defined input/output shapes. LLMs write correct code when they know the contracts |
+| Commerce Kit SDK | productCards() and cartUpsert() have typed inputs and responses |
 | Well-defined domain | Products, variants, carts, checkout — the data models already exist with clear types. No need for the LLM to invent them |
 | AGENTS.md | Full project context, SDK examples, Biome rules, and validation checklist — AI agents understand the codebase before writing a single line |
+
+ Storefront data
+
+The template requires commerce-kit 0.93.0 or later. Use the shared commerce client in lib/commerce.ts and the cached navigation and sitemap loaders in lib/catalog-paths.ts. When upgrading an existing theme, verify that its platform serves the compact views before updating the SDK and the template together.
+
+Use productCards for grids and ranked search, collectionCards for shelves, collectionPage for a collection with structured data and productRelatedCards for suggestions. Use productPaths for sitemap entries, categoryTree for navigation and productGetCached once for a product page. Indexes use collectionLinks, legalPageLinks, collectionTeasers, postTeasers and productExcerpts.
+
+bun run check checks request shapes and counts offline. On the matching benchmark catalog, run bun scripts/check-catalog.ts small or bun scripts/check-catalog.ts graingold with that store&#x27;s API key in the server environment. The script resolves the store once and checks one GET per measured view. Only post teasers require credentials after the store lookup. The small fixture also checks that the shelf and collection page agree on products and ordering. The script prints JSON, gzip and Brotli sizes. Review fixture drift before changing limits.
+
+Run bun scripts/check-catalog.ts graingold --release once the target platform serves all compact views. It checks three home shelves, related cards, menu links, legal links, post teasers and product excerpts.
 
  Tech Stack
 
 - Next.js 16 — App Router, React Server Components, React Compiler
-- Bun — Fast JavaScript runtime and package manager
-- Commerce Kit SDK — Headless commerce API integration
-- Tailwind CSS v4 — Utility-first styling
-- Shadcn UI — 50+ accessible components built on Radix UI
-- TypeScript — Strict type-safe development
-- Biome — Lightning-fast linter and formatter
-
-Performance and accessibility defaults — prerendered chrome on every route, optimizer-served icons,
-WCAG-AA colour tokens, tappable controls — are spelled out in AGENTS.md
-and checked by bun run build and bun test.
-
- Prerequisites
-
-- Node.js 24+
-- Bun 1.0+
-- YNS API key from https://yns.store/manage/settings/api
-
- Environment Variables
-
-Copy .env.example to .env.local and set:
-
-- YNS_API_KEY — Your API token from the admin panel
-
- Publishing &amp; Store API from the CLI
-
-Two small scripts in scripts/ talk to the YNS platform using only the store&#x27;s YNS_API_KEY (read from .env.local / .env):
-
-bash
-bun run publish:store             Trigger a production publish (same as the admin &quot;Publish&quot; button) and wait for the build
-bun run publish:store --no-wait   Fire and forget
-
-bun run api GET  /products?limit=5                       Call any Store API endpoint
-bun run api POST /products &#x27;{&quot;name&quot;:&quot;Tee&quot;,&quot;price&quot;:29.99}&#x27;
-
-
-scripts/publish.sh deploys the tenant repo&#x27;s remote main — push your commits first. scripts/api.sh is a thin wrapper around curl that handles auth, base-URL resolution, and pretty JSON output for e</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/72"><span class="rp-item-num">#72</span><span class="rp-item-title">Custom Shipping Options</span><span class="rp-item-extra">8 comments · 2024-11-13</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/90"><span class="rp-item-num">#90</span><span class="rp-item-title">commerce-kit source code</span><span class="rp-item-extra">4 comments · 2025-01-29</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/235"><span class="rp-item-num">#235</span><span class="rp-item-title">clone-website pre-flight installs agent-browser globally without a version</span><span class="rp-item-extra">0 comments · 2026-11-19</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/234"><span class="rp-item-num">#234</span><span class="rp-item-title">Idea: a checked support reference alongside an order confirmation</span><span class="rp-item-extra">0 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/116"><span class="rp-item-num">#116</span><span class="rp-item-title">v1.0.0</span><span class="rp-item-extra">0 comments · 2026-01-26</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/77"><span class="rp-item-num">#77</span><span class="rp-item-title">Trieve Functionality.</span><span class="rp-item-extra">1 comments · 2024-11-23</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/65"><span class="rp-item-num">#65</span><span class="rp-item-title">Welcome to YNS Discussions!</span><span class="rp-item-extra">0 comments · 2024-11-06</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/yournextstore/yournextstore/releases"><b>v1.0.0</b> <span class="rp-rel-tag">v1.0.0</span> <span class="rp-item-extra">2026-01-26</span></a><pre class="rp-pre">Your Next Store - Storefront Template for LLMs v1.0.0 
+- Bun — Fast Jav</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/72"><span class="rp-item-num">#72</span><span class="rp-item-title">Custom Shipping Options</span><span class="rp-item-extra">8 comments · 2024-11-13</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/90"><span class="rp-item-num">#90</span><span class="rp-item-title">commerce-kit source code</span><span class="rp-item-extra">4 comments · 2025-01-29</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/issues/235"><span class="rp-item-num">#235</span><span class="rp-item-title">clone-website pre-flight installs agent-browser globally without a version</span><span class="rp-item-extra">0 comments · 2026-11-19</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/234"><span class="rp-item-num">#234</span><span class="rp-item-title">Idea: a checked support reference alongside an order confirmation</span><span class="rp-item-extra">0 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/116"><span class="rp-item-num">#116</span><span class="rp-item-title">v1.0.0</span><span class="rp-item-extra">0 comments · 2026-01-26</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/77"><span class="rp-item-num">#77</span><span class="rp-item-title">Trieve Functionality.</span><span class="rp-item-extra">1 comments · 2024-11-23</span></a><a class="rp-item" href="https://github.com/yournextstore/yournextstore/discussions/65"><span class="rp-item-num">#65</span><span class="rp-item-title">Welcome to YNS Discussions!</span><span class="rp-item-extra">0 comments · 2024-11-06</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/yournextstore/yournextstore/releases"><b>v1.0.0</b> <span class="rp-rel-tag">v1.0.0</span> <span class="rp-item-extra">2026-01-26</span></a><pre class="rp-pre">Your Next Store - Storefront Template for LLMs v1.0.0 
 
 This is the first stable release of the Your Next Store LLM-friendly template; an open-source, Stripe-native Next.js storefront built to work with AI coding tools.
 
@@ -222,7 +197,7 @@ This is the first stable release of the Your Next Store LLM-friendly template; a
 This release is about stability, clarity, and making AI-assisted commerce development boring in the</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-12T06:52:40Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-13T05:28:21Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/yournextstore__yournextstore.json">JSON</a></p></div>
 </main>
 
