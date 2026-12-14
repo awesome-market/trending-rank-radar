@@ -202,7 +202,7 @@ site/                        # GitHub Pages 根目录（或 /docs）
 - `<head>`：canonical、robots、author、hreflang（zh/en/x-default）、OG/Twitter 全套、JSON-LD（WebSite + Dataset）、`manifest.webmanifest`
 - `robots.txt`（rank.py 生成）：允许全部爬虫，并显式放行 AI/LLM 爬虫（GPTBot、ClaudeBot、PerplexityBot、Google-Extended 等）——开放数据项目主动拥抱 GEO
 - `llms.txt`：LLM 友好的站点说明 + 全部 JSON 数据端点 + 字段字典 + 口径说明
-- `sitemap.xml`（rank.py 生成）：首页 + 各榜单入口（`?board=*`）
+- `sitemap.xml`（rank.py 生成）：首页 + 无日期榜单页 `/b/<board>`（+zh 镜像）+ langs 页；`/b/<board>/<date>` 日期归档页有自指 canonical、正常可爬，但**不进 sitemap**——45 天窗口后删除，近千个临时页会稀释抓取预算（GSC "已发现未收录" 的主要来源）
 - `site/CNAME` 随 artifact 发布维持自定义域名绑定
 
 ## 统计埋点

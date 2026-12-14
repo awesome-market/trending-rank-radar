@@ -45,7 +45,7 @@ api-site.zhuikan.com     不动：/data/** JSON、auth、social、search、stats
 | zh canonical | `https://zh{shard}.zhuikan.com/repos/<fn>` | `https://tag{shard}.zhuikan.com/tags/<slug>` |
 | hreflang | `en`→en{shard}、`zh-CN`→zh{shard}、`x-default`→zh{shard} | 无（`_bi()` 单 URL 双语） |
 | sitemap | 每 {lang}{shard} 自带 sitemap + robots | tag{shard} 自带 sitemap + robots |
-| www sitemap | 只收壳页（index/b/langs/user 等） | — |
+| www sitemap | 只收壳页（index/`/b/<board>` 无日期版/langs 等）；`/b/<board>/<date>` 归档页不收 | — |
 
 **迁移面（全部一次性，共 ~6.4k URL）**：
 
@@ -73,7 +73,8 @@ api-site.zhuikan.com     不动：/data/** JSON、auth、social、search、stats
       "sig": "sha256…",            // §5 增量渲染签名
       "rendered_stars": 99939,
       "boards": ["total"],
-      "release_sig": ["v0.3.7", "loop-recover 0.3.7", "2026-11-14"]
+      "release_sig": ["v0.3.7", "loop-recover 0.3.7", "2026-11-14"],
+      "lm": "2026-12-14"           // sitemap lastmod：SSR 字节最后变化日
     }
   }
 }

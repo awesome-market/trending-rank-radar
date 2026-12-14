@@ -1833,11 +1833,11 @@ def main() -> int:
         if payload["boards"] or material(ssr_payload, rec, asset_v):
             en_payload = dict(ssr_payload,
                               readme_excerpt=readme_txt or readme_zh_txt)
-            write_if_changed(
+            zh_changed = write_if_changed(
                 SHARDS_DIR / f"zh{payload['shard']}" / "repos"
                 / f"{owner}__{repo}.html",
                 render_repo_page(ssr_payload, repo_tpl, base, "zh"))
-            write_if_changed(
+            en_changed = write_if_changed(
                 SHARDS_DIR / f"en{payload['shard']}" / "repos"
                 / f"{owner}__{repo}.html",
                 render_repo_page(en_payload, repo_tpl, base, "en"))
@@ -1849,6 +1849,11 @@ def main() -> int:
                 "release_sig": [rel.get("tag"), rel.get("name"),
                                 rel.get("published_at")],
             })
+            # sitemap lastmod = last day the served bytes actually changed —
+            # skipped long-tail pages keep their older date instead of
+            # claiming "modified today" every run
+            if zh_changed or en_changed:
+                rec["lm"] = latest_day
             rendered += 1
         else:
             skipped += 1
@@ -2025,14 +2030,14 @@ def main() -> int:
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
                sm_url(f"{base}/", latest_day), sm_url(f"{base}/zh/", latest_day)]
-    # board entry points — latest-day page + every dated page, both languages
+    # board entry points — latest-day page only, both languages. Dated
+    # /b/<board>/<date> archives stay live + interlinked but are kept OUT of
+    # the sitemap: they expire after ~45d (bcut) and were ~95% of this
+    # sitemap, diluting crawl budget on ephemeral near-duplicate pages.
     for b in ALL_BOARDS:
         if (bdir / f"{b}.html").exists():
             sitemap.append(sm_url(f"{base}/b/{b}", latest_day))
             sitemap.append(sm_url(f"{base}/zh/b/{b}", latest_day))
-        for f in sorted((bdir / b).glob("*.html")) if (bdir / b).is_dir() else []:
-            sitemap.append(sm_url(f"{base}/b/{b}/{f.stem}", f.stem))
-            sitemap.append(sm_url(f"{base}/zh/b/{b}/{f.stem}", f.stem))
     # per-language static pages
     for lm in langs_meta:
         sitemap.append(sm_url(f"{base}/langs/{lm['slug']}", latest_day))
@@ -2056,7 +2061,15 @@ def main() -> int:
 
     write_robots(SITE_DIR, base)
 
-    # per-shard sitemap + robots — one repo page per line, lastmod = latest day
+    # repo lastmod backfill — pages rendered before rec["lm"] existed get
+    # stamped once with latest_day, then only real byte changes bump it
+    # (incl. repos that fell out of detail_repos and keep frozen pages)
+    for rec in shard_state["repos"].values():
+        rec.setdefault("lm", latest_day)
+
+    # per-shard sitemap + robots — one repo page per line, lastmod = the
+    # day its SSR bytes last changed (rec["lm"]); tag pages embed the build
+    # date so they legitimately stay on latest_day
     for host_dir in sorted(SHARDS_DIR.iterdir()) if SHARDS_DIR.is_dir() else []:
         if not host_dir.is_dir():
             continue
@@ -2066,7 +2079,10 @@ def main() -> int:
         rdir = host_dir / "repos"
         if rdir.is_dir():
             for f in sorted(rdir.glob("*.html")):
-                sm.append(sm_url(f"{host}/repos/{f.stem}", latest_day))
+                rec = shard_state["repos"].get(
+                    f.stem.replace("__", "/", 1)) or {}
+                sm.append(sm_url(f"{host}/repos/{f.stem}",
+                                 rec.get("lm") or latest_day))
         tdir = host_dir / "tags"
         if tdir.is_dir():
             for f in sorted(tdir.glob("*.html")):
