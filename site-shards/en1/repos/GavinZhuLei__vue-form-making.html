@@ -127,62 +127,71 @@ var _hmt = _hmt || [];
   简体中文 | English
 
 
-FormMaking is a visual form designer for Vue 3 and TypeScript. Drag fields onto the canvas, configure properties and interactions, and generate a form Schema. Pass it to the renderer to display the form, collect values, and submit data in your application.
+FormMaking is a visual form designer for Vue 3 and TypeScript. Drag and drop fields to build forms, preview them, and render them in your application.
 
 Try it online
 
+The project uses a pnpm monorepo with separate packages for the designer, renderer, and each UI library&#x27;s fields. The designer and renderer share field definitions. You can extend fields, containers, property editors, actions, and styles.
 
+ Supported UI libraries
 
-The project uses a pnpm monorepo. Extend fields, containers, property editors, event actions, and styles. Use the provided fields or integrate your own Vue components.
+| UI library     | Integration                                                                                                                                  |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| shadcn         | Use the @form-making/shadcn npm package or the FormMakingShadcn browser global. See the quick start below.                               |
+| Element Plus   | Use the field package from the community repository. See the Playground configuration.   |
+| Ant Design Vue | Use the field package from the community repository. See the Playground configuration. |
 
-The following UI libraries are supported:
-
-- shadcn: The project&#x27;s built-in shadcn-style UI and fields.
-- Element Plus: Fields built with Element Plus controls.
-
-To request another UI library, open an issue describing the library and your use case. Requests help inform future integrations.
+Support for more UI libraries is planned. Wrap your existing Vue controls as custom fields, or open an issue with the library, the controls you need, and your use case.
 
  Features
 
-The designer and renderer use the same field definitions. Designs and entered values are stored separately, so you can integrate form configuration into your existing business workflows:
+- Visual design - Drag and drop fields, edit their properties, and preview the form. Undo and redo edits or import and export the schema.
 
-- Visual design: Drag-and-drop field creation and nested sorting, property editing, a form outline, undo and redo, and Schema import and export.
-- Fields and layouts: Input, selection, and date fields with groups, Flex, grids, and cards to organize forms.
-- Repeated records: Inline and card subforms with record creation, deletion, copying, and nesting.
-- Data and validation: Defaults, data source options, required and format rules, and custom asynchronous validation.
-- Expressions and actions: Calculate values and control field states with expressions. Use event actions to assign values, request data, or submit a form.
-- Themes and devices: Desktop and mobile design previews, light and dark themes, primary colors, English and Chinese, and custom language resources.
-- Custom extensions: Register fields, containers, property editors, and actions, and combine controls from different libraries.
+- Field library - Use built-in fields or register Vue components from your application as fields.
 
- Edit the source
+- Responsive layouts - Build forms that adapt to different screen sizes.
 
-The community repository contains three field packages and an example application. Base packages such as the designer and renderer are installed from npm. Among the field libraries, only shadcn has an official npm package; Element Plus and Ant Design Vue are provided as source. See the Playground README for startup instructions and source entry points.
+- Mobile support - Assign a mobile component to the same field to adapt its interaction to the device.
 
-text
-packages/shadcn/        shadcn field source
-packages/element-plus/  Element Plus field source
-playground/            Designer and form examples
-scripts/               Build tools
+- Layout containers - Organize complex forms with grids, tabs, and table layouts.
 
+- Property extensions - Add configurable properties and property editors to fields.
 
-After editing a field, inspect the result in the example. Run checks or build from the repository root:
+- Data sources - Connect backend data to forms, for example to populate a dropdown.
+
+- Event configuration - Configure actions in the event panel to set values, fetch data, or submit a form.
+
+- Expressions - Use built-in functions for calculations, conditions, and dynamic values, or register your own functions.
+
+ Quick start with Vue
+
+Use pnpm to install the latest community SDK in a project running Vue 3.5 or a later Vue 3 release. The SDK uses APIs introduced in Vue 3.5 and supports ^3.5.0. This example uses Vite. Components load their styles automatically without additional Tailwind CSS configuration.
 
 sh
-pnpm typecheck
-pnpm lint
-pnpm format:check
-pnpm build
+pnpm add @form-making/core @form-making/designer @form-making/shadcn
 
 
- License
+Register the field definitions shared by the designer and the business page in src/form-fields.ts.
 
-The community edition uses Apache-2.0, which permits commercial use under its terms. For full-edition features or commercial services, see the commercial license agreement.</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/GavinZhuLei/vue-form-making/releases"><b>1.2.0</b> <span class="rp-rel-tag">1.2.0</span> <span class="rp-item-extra">2019-06-30</span></a><pre class="rp-pre">升级设计器样式
+ts
+import {
+  flexField,
+  groupField,
+  inputField,
+  selectField,
+  switchField,
+  textareaField,
+} from &#x27;@form-making/shadcn&#x27;
+
+export const containerFields = [groupField, flexField]
+export const basicFields = [inputField, textareaField, selectField, switchField]
+export const fie</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/GavinZhuLei/vue-form-making/releases"><b>1.2.0</b> <span class="rp-rel-tag">1.2.0</span> <span class="rp-item-extra">2019-06-30</span></a><pre class="rp-pre">升级设计器样式
  添加表单重置
  添加清空操作
  其它优化</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-13T05:28:21Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-14T04:45:08Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/GavinZhuLei__vue-form-making.json">JSON</a></p></div>
 </main>
 
