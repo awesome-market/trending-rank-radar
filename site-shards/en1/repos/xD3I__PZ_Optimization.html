@@ -97,7 +97,7 @@ var _hmt = _hmt || [];
 <span class="rp-crumb-cur">xD3I/PZ_Optimization</span></nav>
 <div class="rp-top">
   <aside class="rp-side">
-    <a href="xD3I__PZ_Optimization"><img class="rp-side-av" src="https://github.com/xD3I.png?size=300" width="300" height="300" alt=""></a>
+    <a href="xD3I__PZ_Optimization"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/17519675?u=7fa4a6bf63e3ba3fea9675d9a57d65681aa8b93a&amp;v=4&s=300" width="300" height="300" alt="xD3I avatar"></a>
     <div class="rp-side-body card">
       <div class="rp-side-name">PZ_Optimization</div>
       <a class="rp-side-owner" href="https://github.com/xD3I">xD3I</a>
@@ -112,18 +112,95 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Project Zomboid Build 42 performance work: class overrides, harness, findings</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>290</b></span><span class="rp-stat" title="forks">⑂ <b>32</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>290</b></span><span class="rp-stat" title="forks">⑂ <b>32</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>20</b></span><span class="rp-stat" title="issues">● <b>120</b></span><span class="rp-stat" title="releases">▤ <b>237</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Java</span><span class="rp-meta-bit">Created 2026-09-15</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/xD3I/PZ_Optimization">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">290</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">releases</div></div></div>
-</section>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Build 42.23.0 (bda9fe80f6) from 05e195ed</span><a class="rp-dl-a" href="https://github.com/xD3I/PZ_Optimization/releases/tag/b42.23.0-20261215-1344-05e195ed">b42.23.0-20261215-1344-05e195ed ↓</a><span class="rp-dl-ver">b42.23.0-20261215-1344-05e195ed</span><span class="rp-dl-date">2026-12-15</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">290</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">20</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">120</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">237</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Project Zomboid without the stutter
 
 
-<p class="rp-meta">Snapshot: 2026-12-16T13:23:10Z · Data license Apache-2.0 ·
+Class overrides for Project Zomboid Build 42.22.2 (Windows, Linux, macOS): smoother frames, faster chunk loading,
+a faster boot, and optional modern graphics. projectzomboid.jar is never modified; every change has a switch.
+
+
+
+Steam Workshop ·
+Latest release ·
+Discord ·
+Live benchmark dashboard ·
+Install guide
+
+
+
+
+
+
+
+
+
+
+
+
+Desktop (Ryzen 7 9800X3D, RTX 4090, 5120x2160, Linux), 120 km/h through Rosewood at 19:00, uncapped. Optimizations:
+every optimization at its default. Enhancements: the experimental ones too and every Visuals option but remembered places,
+HDR and upscaling. The stock car waits for chunks; its side shows where it passed the same spot.
+Runs
+
+ Latest numbers
+
+The daily re-measure of the newest release against the game as it ships, on the same desktop and routes
+(every scene and machine):
+
+| Desktop, uncapped | Stock | Optimized | Faster | Optimized: GPU / game thread |
+|---|---|---|---|---|
+| 120 km/h drive | 107 fps · p99 21.5 ms | 663 fps · p99 3.3 ms | 6.2x | 97 / 70 % |
+| 120 km/h drive, thunderstorm + heavy fog | 53 fps · p99 58.8 ms | 504 fps · p99 4.4 ms | 9.5x | 96 / 85 % |
+| Spinning walk through Rosewood, thunderstorm + heavy fog | 31 fps · p99 95.6 ms | 293 fps · p99 9.0 ms | 9.3x | 82 / 95 % |
+| Horde shootout on the Riverside pier (150 zombies) | 144 fps · p99 15.3 ms | 333 fps · p99 6.4 ms | 2.3x | 92 / 83 % |
+| Downtown Louisville horde (~2,000 zombies) | 44 fps · p99 55.1 ms | 133 fps · p99 16.9 ms | 3.0x | 40 / 96 % |
+
+Ryzen 7 9800X3D, RTX 4090, 5120x2160, Linux, Build 42.21, max zoom (the shootout at zoom 1), Enhancements off.
+Stock: the game as it ships; its 240 fps cap is never reached. Optimized: release a0cc7a4a (2026-10-15) at its defaults.
+Mean of two runs a side; stock 2026-10-02/04, Louisville stock 2026-10-15 (one run). With the experimental optimizations
+on too, Louisville runs at 222 fps (5.0x, below).
+Runs: drive ·
+storm drive ·
+storm walk ·
+shootout ·
+Louisville
+
+
+
+ [!IMPORTANT]
+ Windows and Mac players, Build 42.22 and later: one extra step, a Steam launch option. The game&#x27;s jar is signed
+ since 42.22.1, so PZ Optimization now loads through a Java agent, and on these two systems the game only starts it
+ through a Steam launch option. After installing, in Steam: right-click Project Zomboid  Properties  General 
+ Launch Options and paste the line the installer prints (it also copies it to the clipboard on Windows). Keep any
+ options you had after %command%.
+
+ Windows (use your own game folder; both paths in full). Without it the game closes at once with the agent in
+ ProjectZomboid64.json: Windows does not find the game&#x27;s Java libraries for the agent when Steam starts the game.
+ Found and fixed by tieeeeen1994, thank you.
+
+ 
+ &quot;C:\Windows\System32\conhost.exe&quot; --headless &quot;C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid\pzopt-launch.cmd&quot; %command%
+ 
+
+ macOS (the app has no launcher file; without it the game runs stock):
+
+ 
+ JAVA_TOOL_OPTIONS=&quot;-javaagent:</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/136"><span class="rp-item-num">#136</span><span class="rp-item-title">[Bug] [Stable B42.22.2] Game doesn&#x27;t launch with both installer &amp; manually install on both machine Win10 &amp; Win11!</span><span class="rp-item-extra">19 comments · 2026-11-21</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/125"><span class="rp-item-num">#125</span><span class="rp-item-title">[Question]  how install on b42.22</span><span class="rp-item-extra">8 comments · 2026-11-15</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/156"><span class="rp-item-num">#156</span><span class="rp-item-title">[Bug | BETA] Unverified update (dba9fe80f6) not updated with error</span><span class="rp-item-extra">7 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/120"><span class="rp-item-num">#120</span><span class="rp-item-title">[Question]Npcs not spawning Project A life</span><span class="rp-item-extra">7 comments · 2026-11-14</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/11"><span class="rp-item-num">#11</span><span class="rp-item-title">[Suggestion] Java 27 &amp; Generational Shenandoah</span><span class="rp-item-extra">7 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/88"><span class="rp-item-num">#88</span><span class="rp-item-title">The mod has been removed from the Steam Workshop.</span><span class="rp-item-extra">6 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/124"><span class="rp-item-num">#124</span><span class="rp-item-title">[Bug] Invisible Zombies on Viewpoint nightly 0.1.7 RC4</span><span class="rp-item-extra">5 comments · 2026-11-15</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/issues/108"><span class="rp-item-num">#108</span><span class="rp-item-title">[Bug] Error 260 on MacOS</span><span class="rp-item-extra">5 comments · 2026-11-11</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/151"><span class="rp-item-num">#151</span><span class="rp-item-title">Anyone have an active Discord invite link?</span><span class="rp-item-extra">0 comments · 2026-12-04</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/141"><span class="rp-item-num">#141</span><span class="rp-item-title">PZ hotfix !!!</span><span class="rp-item-extra">0 comments · 2026-11-23</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/134"><span class="rp-item-num">#134</span><span class="rp-item-title">Game not working after a proper installation</span><span class="rp-item-extra">0 comments · 2026-11-19</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/131"><span class="rp-item-num">#131</span><span class="rp-item-title">Bug causes Drying Racks to be uninteractable.</span><span class="rp-item-extra">1 comments · 2026-11-17</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/129"><span class="rp-item-num">#129</span><span class="rp-item-title">do the modders reply to issues on this page ?</span><span class="rp-item-extra">0 comments · 2026-11-17</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/122"><span class="rp-item-num">#122</span><span class="rp-item-title">Visual Bug - &quot;Bake translucent tiles&quot; visually hiding sinks (and potentially other important things)</span><span class="rp-item-extra">0 comments · 2026-11-14</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/113"><span class="rp-item-num">#113</span><span class="rp-item-title">Per-pixel Lighting Black Wall</span><span class="rp-item-extra">1 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/xD3I/PZ_Optimization/discussions/112"><span class="rp-item-num">#112</span><span class="rp-item-title">There&#x27;s something wrong with the graphics — pixel lighting makes the walls too dark. How can I fix this?</span><span class="rp-item-extra">1 comments · 2026-11-12</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/xD3I/PZ_Optimization/releases"><b>Build 42.23.0 (bda9fe80f6) from 05e195ed</b> <span class="rp-rel-tag">b42.23.0-20261215-1344-05e195ed</span> <span class="rp-item-extra">2026-12-15</span></a><pre class="rp-pre">Prebuilt class overrides for Windows, Linux and macOS, built 2026-12-15 from 05e195ed for game revision bda9fe80f6 (Build 42.23.0).
+
+Two lighting fixes: a fast car no longer flashes at night, and voxel lighting no longer leaves blotches on walls and roofs.
+
+- The car flashing at night (on for everyone): from about 60 km/h the car drove into its own headlight beam, because the game updates its light only about 10 times a second. It went from dark to fully lit and back about 10 times a second. The unmodded game does this too. A moving car now takes its light from where it stood at the last updat</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-16T21:59:45Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/xD3I__PZ_Optimization.json">JSON</a></p></div>
 </main>
 

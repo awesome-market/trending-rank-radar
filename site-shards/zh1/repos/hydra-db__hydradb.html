@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">HydraDB - fast graph database on object storage</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>13,176</b></span><span class="rp-stat" title="forks">⑂ <b>5,338</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>272</b></span><span class="rp-stat" title="issues">● <b>234</b></span><span class="rp-stat" title="releases">▤ <b>5</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>13,178</b></span><span class="rp-stat" title="forks">⑂ <b>5,338</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>274</b></span><span class="rp-stat" title="issues">● <b>235</b></span><span class="rp-stat" title="releases">▤ <b>5</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">NOASSERTION</span><span class="rp-meta-bit">Created 2026-07-03</span><a class="rp-meta-bit rp-home" href="https://hydradb.com" rel="noopener">hydradb.com</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/hydra-db/hydradb">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.6.0</span><a class="rp-dl-a" href="https://github.com/hydra-db/hydradb/releases/tag/v0.6.0">v0.6.0 ↓</a><span class="rp-dl-ver">0.6.0</span><span class="rp-dl-date">2026-12-15</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-2</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">13,176</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">5,338</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">272</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">234</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.6.0</span><a class="rp-dl-a" href="https://github.com/hydra-db/hydradb/releases/tag/v0.6.0">v0.6.0 ↓</a><span class="rp-dl-ver">0.6.0</span><span class="rp-dl-date">2026-12-15</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">13,178</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">5,338</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">274</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">235</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">HydraDB
 
 
@@ -133,6 +133,7 @@ var _hmt = _hmt || [];
  This repository is the HydraDB graph database engine, which you run yourself.
  To add the hosted HydraDB to your project or coding agent, with no account
  needed first, tell your agent: Set up HydraDB in this project by following https://docs.hydradb.com/get-started/prompt.md
+ It can start on a temporary hosted database, which you claim later to keep.
 
 HydraDB is an object-store-native distributed graph database written in Rust.
 It pairs durable graph storage on SlateDB with snapshot-consistent OpenCypher
@@ -146,6 +147,49 @@ HydraDB is source-available under the Elastic License 2.0 (ELv2).
 Join the community on Discord. Contributions
 start with an approved issue; see CONTRIBUTING.md.
 
+HydraDB is an object storage graph database: a graph database on S3-compatible
+object storage.
+
+Links: hydradb.com ·
+docs.hydradb.com ·
+benchmarks ·
+GitHub
+
+ What HydraDB is
+
+HydraDB stores vertices, labels, typed relationships, and properties on both,
+and queries them with a practical OpenCypher subset. Clients connect with
+Bolt 5.x drivers or the typed JSON and streaming NDJSON HTTP API. Traversal can
+use SuiteSparse GraphBLAS on a pinned snapshot.
+
+ How HydraDB stores a graph on S3
+
+The durable graph lives in S3-compatible object storage. SlateDB holds the WAL,
+manifests, and SSTs; writer leases and immutable CSC index generations sit in
+the same object store. Graph records are SlateDB keys, not one object per vertex
+or edge. graph-node and graph-indexer keep only a disposable cache in memory
+and on local SSD. See architecture.md.
+
+ Quickstart
+
+Run the published image, ghcr.io/hydra-db/hydradb, with the commands in
+Run with Docker, or build from source and
+run a local node. A local development node listens on Bolt
+127.0.0.1:7687, HTTP 127.0.0.1:8443, and admin 127.0.0.1:9090.
+
+ HydraDB at a glance
+
+| Property | Value |
+|---|---|
+| Product | Object-store-native distributed graph database written in Rust |
+| Durable storage | S3-compatible object storage via SlateDB |
+| Compute | graph-node and graph-indexer, with disposable memory and SSD cache |
+| Queries | Practical OpenCypher subset, plus algo.SPpaths, algo.SSpaths, algo.MSpaths, algo.degree |
+| Clients | Bolt 5.x drivers; JSON and streaming NDJSON over HTTP |
+| Reads | One pinned SlateDB snapshot per query |
+| License | Source-available, Elastic License 2.0 (ELv2) |
+| Source build | Rust 1.99+ |
+
  Why HydraDB
 
 - Object-store durability. Graph records, WALs, manifests, and immutable
@@ -153,65 +197,7 @@ start with an approved issue; see CONTRIBUTING.md.
 - Independent compute. Query nodes and indexers scale separately and rebuild
   their local caches from durable state.
 - Safe writer handoff. Object-store CAS leases pick the active writer per
-  cell; SlateDB writer epochs fence stale writers.
-- Consistent reads. Every query runs against one pinned SlateDB snapshot,
-  combining a compiled CSC generation with its visible WAL overlay.
-- Graph-native execution. Property indexes, reverse adjacency, sparse
-  traversal, and SuiteSparse GraphBLAS.
-- Familiar clients. Neo4j drivers over Bolt 5.x, or the typed JSON and
-  streaming NDJSON HTTP API.
-- Bounded operation. Auth, deadlines, result limits, backpressure,
-  cancellation, cache budgets, metrics, and traces are part of the runtime.
-
- Architecture
-
-mermaid
-flowchart LR
-    C[&quot;ApplicationsNeo4j drivers or HTTPS&quot;]
-    SVC[&quot;Service or load balancer&quot;]
-
-    subgraph Q[&quot;Query tier&quot;]
-        Q1[&quot;graph-node&quot;]
-        Q2[&quot;graph-node&quot;]
-        QN[&quot;graph-node&quot;]
-    end
-
-    subgraph I[&quot;Indexing tier&quot;]
-        IX1[&quot;graph-indexer&quot;]
-        IXN[&quot;graph-indexer&quot;]
-    end
-
-    CACHE[&quot;Disposable memory and SSD cache&quot;]
-    STORE[&quot;S3-compatible object storageWAL, SSTs, leases, CSC generations&quot;]
-
-    C -- SVC
-    SVC -- Q1
-    SVC -- Q2
-    SVC -- QN
-    Q1  CACHE
-    Q2  CACHE
-    QN  CACHE
-    Q1  STORE
-    Q2  STORE
-    QN  STORE
-    IX1  STORE
-    IXN  STORE
-
-
-Query nodes serve reads and canonical mutations. Indexer workers build immutable
-CSC generations asynchronously and publish them through atomic object-store
-pointers. Readers stay correct when an index is absent or behind because the
-visible WAL tail is applied to the indexed base. See
-architecture.md for the full design.
-
- Getting Started
-
- Run with Docker
-
-The published image needs no Rust toolchain or native libraries. Each release
-pushes ghcr.io/hydra-db/hydradb for linux/amd64 and linux/arm64, tagged
-latest, the version (0.6.0, 0.6, 0), and sha-. Its entrypoint
-is graph-node. Use 0.5.0 or later: a 0.4.x node </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/314"><span class="rp-item-num">#314</span><span class="rp-item-title">Experimental Cypher: ORDER BY and IN treat a computed boolean as a different type from a stored one</span><span class="rp-item-extra">10 comments · 2026-11-11</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/292"><span class="rp-item-num">#292</span><span class="rp-item-title">Cypher 25: GROUP BY ALL and GROUP BY () fail to parse on v0.3.0</span><span class="rp-item-extra">10 comments · 2026-10-28</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/399"><span class="rp-item-num">#399</span><span class="rp-item-title">Ubuntu setup in the README and AGENTS.md never builds LAGraph, so tests and graph-node fail to link with -llagraph</span><span class="rp-item-extra">9 comments · 2026-12-09</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/98"><span class="rp-item-num">#98</span><span class="rp-item-title">Intermittent Bolt result decoding failure with neo4j-driver</span><span class="rp-item-extra">9 comments · 2026-08-16</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/290"><span class="rp-item-num">#290</span><span class="rp-item-title">MATCH reuses one relationship and can delete a node that should not match</span><span class="rp-item-extra">8 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/279"><span class="rp-item-num">#279</span><span class="rp-item-title">Matrix adjacency cache: a zero byte cap evicts the entire cache instead of disabling it</span><span class="rp-item-extra">7 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/309"><span class="rp-item-num">#309</span><span class="rp-item-title">Helm chart accepts 0 for twelve settings that make graph-node exit at startup</span><span class="rp-item-extra">6 comments · 2026-11-05</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/271"><span class="rp-item-num">#271</span><span class="rp-item-title">`graph-indexer` defaults `GRAPH_CELLS` to `cell-0`, but `graph-node` defaults it to `GRAPH_CELL_ID`, so a node on another cell is never indexed</span><span class="rp-item-extra">6 comments · 2026-10-20</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/455"><span class="rp-item-num">#455</span><span class="rp-item-title">0.6.0 over Bolt: how do I supersede a fact atomically when &quot;close old edge + create new edge&quot; can&#x27;t be one statement?</span><span class="rp-item-extra">1 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/435"><span class="rp-item-num">#435</span><span class="rp-item-title">GraphRAG on HydraDB with an external retriever: what&#x27;s the recommended way to expand seed chunk IDs into the graph?</span><span class="rp-item-extra">2 comments · 2026-12-11</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/381"><span class="rp-item-num">#381</span><span class="rp-item-title">Graph database vs vector database for agent memory: when does the graph actually help?</span><span class="rp-item-extra">0 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/218"><span class="rp-item-num">#218</span><span class="rp-item-title">a</span><span class="rp-item-extra">0 comments · 2026-09-25</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/176"><span class="rp-item-num">#176</span><span class="rp-item-title">algo.SSpaths with pathCount: 0 halts BFS after depth 1, missing all multi-hop destinations</span><span class="rp-item-extra">1 comments · 2026-09-03</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/113"><span class="rp-item-num">#113</span><span class="rp-item-title">Welcome to hydradb Discussions!</span><span class="rp-item-extra">0 comments · 2026-08-20</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/hydra-db/hydradb/releases"><b>v0.6.0</b> <span class="rp-rel-tag">v0.6.0</span> <span class="rp-item-extra">2026-12-15</span></a><pre class="rp-pre">Added
+  cell; SlateDB writer epochs fe</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/292"><span class="rp-item-num">#292</span><span class="rp-item-title">Cypher 25: GROUP BY ALL and GROUP BY () fail to parse on v0.3.0</span><span class="rp-item-extra">12 comments · 2026-10-28</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/399"><span class="rp-item-num">#399</span><span class="rp-item-title">Ubuntu setup in the README and AGENTS.md never builds LAGraph, so tests and graph-node fail to link with -llagraph</span><span class="rp-item-extra">10 comments · 2026-12-09</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/314"><span class="rp-item-num">#314</span><span class="rp-item-title">Experimental Cypher: ORDER BY and IN treat a computed boolean as a different type from a stored one</span><span class="rp-item-extra">10 comments · 2026-11-11</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/98"><span class="rp-item-num">#98</span><span class="rp-item-title">Intermittent Bolt result decoding failure with neo4j-driver</span><span class="rp-item-extra">9 comments · 2026-08-16</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/290"><span class="rp-item-num">#290</span><span class="rp-item-title">MATCH reuses one relationship and can delete a node that should not match</span><span class="rp-item-extra">8 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/279"><span class="rp-item-num">#279</span><span class="rp-item-title">Matrix adjacency cache: a zero byte cap evicts the entire cache instead of disabling it</span><span class="rp-item-extra">7 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/309"><span class="rp-item-num">#309</span><span class="rp-item-title">Helm chart accepts 0 for twelve settings that make graph-node exit at startup</span><span class="rp-item-extra">6 comments · 2026-11-05</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/issues/271"><span class="rp-item-num">#271</span><span class="rp-item-title">`graph-indexer` defaults `GRAPH_CELLS` to `cell-0`, but `graph-node` defaults it to `GRAPH_CELL_ID`, so a node on another cell is never indexed</span><span class="rp-item-extra">6 comments · 2026-10-20</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/455"><span class="rp-item-num">#455</span><span class="rp-item-title">0.6.0 over Bolt: how do I supersede a fact atomically when &quot;close old edge + create new edge&quot; can&#x27;t be one statement?</span><span class="rp-item-extra">1 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/435"><span class="rp-item-num">#435</span><span class="rp-item-title">GraphRAG on HydraDB with an external retriever: what&#x27;s the recommended way to expand seed chunk IDs into the graph?</span><span class="rp-item-extra">2 comments · 2026-12-11</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/381"><span class="rp-item-num">#381</span><span class="rp-item-title">Graph database vs vector database for agent memory: when does the graph actually help?</span><span class="rp-item-extra">0 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/218"><span class="rp-item-num">#218</span><span class="rp-item-title">a</span><span class="rp-item-extra">0 comments · 2026-09-25</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/176"><span class="rp-item-num">#176</span><span class="rp-item-title">algo.SSpaths with pathCount: 0 halts BFS after depth 1, missing all multi-hop destinations</span><span class="rp-item-extra">1 comments · 2026-09-03</span></a><a class="rp-item" href="https://github.com/hydra-db/hydradb/discussions/113"><span class="rp-item-num">#113</span><span class="rp-item-title">Welcome to hydradb Discussions!</span><span class="rp-item-extra">0 comments · 2026-08-20</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/hydra-db/hydradb/releases"><b>v0.6.0</b> <span class="rp-rel-tag">v0.6.0</span> <span class="rp-item-extra">2026-12-15</span></a><pre class="rp-pre">Added
 - DataFusion Cypher engine, a DataFusion-backed path for Cypher reads and mutations, selectable with GRAPH_CYPHER_ENGINE=datafusion and covered by the openCypher conformance matrix.
 - Bolt transactions for managed driver APIs, so Neo4j driver execute_read/execute_write and explicit transactions work, each holding a single statement that commits on its own.
 - Untyped relationship patterns, element functions, and numeric SET expressions in Cypher.
@@ -222,7 +208,7 @@ is graph-node. Use 0.5.0 or later: a 0.4.x node </pre><h3 class="rp-ph">Top issu
 - Defaul</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-16T06:52:14Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-16T21:59:45Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/hydra-db__hydradb.json">JSON</a></p></div>
 </main>
 
