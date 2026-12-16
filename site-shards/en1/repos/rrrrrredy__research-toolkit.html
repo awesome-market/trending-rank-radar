@@ -112,73 +112,66 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Research and independent review for AI agents, available as a Skill, plugin, and local CLI.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>33</b></span><span class="rp-stat" title="watchers">👁 <b>24</b></span><span class="rp-stat" title="prs">⑃ <b>171</b></span><span class="rp-stat" title="issues">● <b>1</b></span><span class="rp-stat" title="releases">▤ <b>66</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>33</b></span><span class="rp-stat" title="watchers">👁 <b>24</b></span><span class="rp-stat" title="prs">⑃ <b>171</b></span><span class="rp-stat" title="issues">● <b>1</b></span><span class="rp-stat" title="releases">▤ <b>70</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-research">ai-research</a><a class="rp-topic" href="https://github.com/topics/industry-research">industry-research</a><a class="rp-topic" href="https://github.com/topics/longform-writing">longform-writing</a><a class="rp-topic" href="https://github.com/topics/writing-workflow">writing-workflow</a><a class="rp-topic" href="https://github.com/topics/source-backed-writing">source-backed-writing</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/agent-skill">agent-skill</a><a class="rp-topic" href="https://github.com/topics/industry-analysis">industry-analysis</a><a class="rp-topic" href="https://github.com/topics/research-workflow">research-workflow</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-06-24</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/rrrrrredy/research-toolkit">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Research Toolkit v4.0.1</span><a class="rp-dl-a" href="https://github.com/rrrrrredy/research-toolkit/releases/tag/v4.0.1">Research-4.0.1 ↓</a><span class="rp-dl-ver">4.0.1</span><span class="rp-dl-date">2026-12-15</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">33</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">171</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">66</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Research Toolkit v4.2.0</span><a class="rp-dl-a" href="https://github.com/rrrrrredy/research-toolkit/releases/tag/v4.2.0">Research-4.2.0 ↓</a><span class="rp-dl-ver">4.2.0</span><span class="rp-dl-date">2026-12-16</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">33</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">171</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">70</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Research Toolkit
 
- 
+English · 简体中文 · MIT
 
-English · 简体中文
+Research Toolkit helps AI agents turn original evidence into traceable reports. It goes beyond a prompt. A Skill coordinates the work, 40 deterministic Python 3.10+ modules run locally with zero external dependencies, and the engine seals the version that passed independent review.
 
-Research Toolkit helps agents turn evidence into a report and get an independent check before delivery. Research, revise or continue work in English and Chinese, or request an independent opinion on a draft.
+ Four local checks
 
- Does app growth prove that existing viewers switched channels?
-
-| A study of short dramas | How the claim changed |
+| Stage | What the code enforces |
 | --- | --- |
-| First draft | App use grew while the national viewer count looked relatively stable. The author concluded that existing viewers were switching channels. |
-| Independent review | The CNNIC survey ended in December 2025. QuestMobile measured app usage in September 2026. Those aggregates cannot track the same viewers across channels. |
-| Revision | Migration remains plausible. The data cannot separate new viewers, heavier use and changes in sampling or classification. |
-
-See the edit · Read the full Chinese report · Explore the evidence
+| Freeze originals | SHA-256 binds the evidence, manuscript and review assignment. Changed inputs invalidate prior approval. |
+| Calculate and preflight | A restricted AST evaluates Decimal expressions with receipts. Millisecond-scale preflight catches conflicting values, directions and units in tables and prose. |
+| Isolate reviewers | A non-author context checks the frozen draft. same_findings() rejects verdict reversals and dropped findings during format repair. |
+| Seal under lock | TaskSnapshot and OverlayView validate a zero-copy view of the task tree. Each file replacement is atomic. The completion state goes last. |
 
 
 
  Quick start
 
-Send a request to your agent. If it can read the repository, it can start without installation.
+1. No installation. Ask your agent to read SKILL.md at the repository root. Chat alone cannot run local checks or seal a receipt.
+2. Plugin or Skill. Download research-toolkit-plugin-v.zip and SHA256SUMS from the same release. Run shasum -a 256 -c SHA256SUMS before installing the entire folder.
+3. Local CLI. Run python3 scripts/research_workflow.py --help in the checkout or unpacked folder and follow the action guide.
 
-text
-Read SKILL.md at https://github.com/rrrrrredy/research-toolkit and consult references as needed.
-Research [question] for [reader and purpose]. Use [files, scope, cutoff date or other constraints].
-Deliver a complete report with checkable citations. For a review-only request, preserve my draft
-and return the independent review.
-
-
-For repeated use, download the compact package from the latest release and follow the installation guide. Release packages match their tags. For development or unreleased changes on main, clone the current source.
-
-sh
-git clone --depth 1 https://github.com/rrrrrredy/research-toolkit.git
-
-
- Which should I use?
-
-Use review_only for an opinion on a supplied draft. Use standard to write or revise from a bounded set of materials with an independent check of the result. Use deep for broad investigation. Researchers can work in parallel while one writer decides how to organize the argument.
+| Route | When to use it |
+| --- | --- |
+| review_only | Keep a supplied manuscript read-only and return the independent opinion verbatim. |
+| standard | Write or revise from fixed materials. Require one independent exit review per delivery version. |
+| deep | Research across sources with separate review groups, independent audit and final acceptance. |
 
 For deep research and the existing full workflow, three independent non-author review groups cover seven content perspectives.
 
-Research and writing · Host setup · Skill / Plugin / CLI · Documentation
+ Repository and verification
 
-The local CLI runs on the Python 3.10+ standard library alone.
+| Path | Contents |
+| --- | --- |
+| SKILL.md, references/ | Bilingual entry points and research methods |
+| scripts/ | Production engine, CLI and software checks |
+| plugins/research-toolkit/ | Generated self-contained plugin mirror |
+| agents/, integrations/ | Host guides and capabilities |
+| docs/, release/ | Operating guides and compatibility policy |
+| tests/fixtures/ | Software controls and saved contract snapshots |
 
-Contributing · Changes · Report a failure</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/rrrrrredy/research-toolkit/releases"><b>Research Toolkit v4.0.1</b> <span class="rp-rel-tag">v4.0.1</span> <span class="rp-item-extra">2026-12-15</span></a><pre class="rp-pre">English
+Run python3 -B scripts/check_project.py --jobs 4 for software checks. The independent evaluation suite contains model comparisons, judge calibration and sanitized results. Run python3 -B scripts/check_evals.py there for offline validation.</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/rrrrrredy/research-toolkit/releases"><b>Research Toolkit v4.2.0</b> <span class="rp-rel-tag">v4.2.0</span> <span class="rp-item-extra">2026-12-16</span></a><pre class="rp-pre">Research Toolkit v4.2.0
 
-This patch speeds up local change tracking and reduces repeated work in review. The Skill, CLI and plugin still use only the Python 3.10+ standard library. New full reports default to Contract 3. Contract 4 remains opt-in. All 23 saved snapshots from Contracts 1–3 passed replay.
+This release checks arithmetic in draft reports, gives writers a shorter set of instructions and helps decide whether a revision will leave enough tokens for independent review.
 
- Locating affected claims
+ What changed
 
-On a 2,240-line draft with 500 claims, impact_view produced identical normalized JSON to v4.0.0. The local benchmark alternated versions for five pairs per case. The table shows median wall time and the median increase in peak RSS during each lookup (drss).
-
-| Draft | v4.0.0 | v4.0.</pre></section>
+- Arithmetic in prose and tables. verify_draft.py sets RULE_VERSION to p2-v2 and adds the Tier A finding inline_arithmetic. The checker evaluates explicit numeric equations with Decimal intervals that account for rounding in the printed operands. It skips ambiguous expressions such as unit conversions and variable formulas. Use check-draft --enforce to block a draft on Tier A fi</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-15T21:29:44Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-16T06:52:14Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/rrrrrredy__research-toolkit.json">JSON</a></p></div>
 </main>
 
