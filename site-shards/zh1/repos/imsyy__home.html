@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>imsyy/home · GitHub Trending Rank Radar</title>
+<meta name="description" content="个人主页，我的个人主页，个人主页源码，主页模板，homepage">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="home, imsyy, imsyy/home, github stars, github trending, star growth, star history, 开源项目, 星标增长, home, homepage">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/imsyy__home">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/imsyy__home">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/imsyy__home">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/imsyy__home">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="imsyy/home · GitHub Trending Rank Radar">
+<meta property="og:description" content="个人主页，我的个人主页，个人主页源码，主页模板，homepage">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/imsyy__home">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=73e459b6">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "imsyy/home", "codeRepository": "https://github.com/imsyy/home", "url": "https://zh1.zhuikan.com/repos/imsyy__home", "description": "个人主页，我的个人主页，个人主页源码，主页模板，homepage", "author": {"@type": "Organization", "name": "imsyy", "url": "https://github.com/imsyy"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "Vue", "dateCreated": "2021-09-25", "keywords": "home,homepage"}</script>
+</head>
+<body data-repo="imsyy/home" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">imsyy/home</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="imsyy__home"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/42232682?u=766d3eddfe133ae11d10c5d2a9049b8d34201ea5&amp;v=4&s=300" width="300" height="300" alt="imsyy avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">home</div>
+      <a class="rp-side-owner" href="https://github.com/imsyy">imsyy</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/imsyy">imsyy</a>
+        <span class="rp-sep">/</span><span class="rp-name">home</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">个人主页，我的个人主页，个人主页源码，主页模板，homepage</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>4,529</b></span><span class="rp-stat" title="forks">⑂ <b>2,965</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>154</b></span><span class="rp-stat" title="issues">● <b>177</b></span><span class="rp-stat" title="releases">▤ <b>28</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/home">home</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/homepage">homepage</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Vue</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2021-09-25</span><a class="rp-meta-bit rp-home" href="https://www.imsyy.top" rel="noopener">www.imsyy.top</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/imsyy/home">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v4.1.4</span><a class="rp-dl-a" href="https://github.com/imsyy/home/releases/tag/v4.1.4">v4.1.4 ↓</a><span class="rp-dl-ver">4.1.4</span><span class="rp-dl-date">2024-03-11</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">4,529</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">2,965</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">154</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">177</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">28</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">简体中文 | English
+
+ [!IMPORTANT]
+  致大家
+ 此项目最初只是一个简单的主页。然而，随着越来越多的小伙伴发现了这个项目，它受到了大量本不应有的关注。而且，此项目作为初学前端的作品，其代码相当杂乱且质量低下。此外，该项目还遭到众多不明资源站或下载站的倒卖，致使许多不明真相的购买者从源代码中找到本人的联系方式进行问题咨询或提出功能需求。由于目前个人原因，该仓库进行存档，敬请谅解！
+
+
+無名の主页
+简单的小主页，原来的看够了，重新弄了一个
+
+
+!無名の主页
+
+ 主页的 Logo 字体已经过压缩，若用本站 Logo 以外的字母会变回默认字体，这里是 完整字体，若无法下载，可将字体目录下的 Pacifico-Regular-all.ttf 进行替换
+
+ 👀 Demo
+
+ 由于 CDN 缓存原因，查看最新效果可能需要 Ctrl + F5 强制刷新浏览器缓存
+
+- 無名の主页
+- 無名の主页 - Dev
+- 無名の主页 - 备用线路
+
+ 🎉 功能
+
+- [x] 载入动画
+- [x] 站点简介
+- [x] Hitokoto 一言
+- [x] 日期及时间
+- [x] 实时天气
+- [x] 时光进度条
+- [x] 音乐播放器
+- [x] 移动端适配
+
+ ⚙️ 自动部署
+
+如果遇到构建环境或者打包过程出现错误，则可以采用 Github Actions 来进行自动构建
+
+- 在成功 fork 仓库后，前往 Actions 页面，若您是首次开启，则会出现下面的提示，点击开启
+
+  !步骤1
+
+- 然后在仓库中进行任意修改后均会触发工作流的运行，在工作流完成后，会在下方生成一个可供下载的压缩包，这就是构建出的静态文件，可自行上传至服务器
+
+  !步骤2
+
+ ⚙️ 手动部署
+
+- 安装 node.js 环境
+
+   node  16.16.0  
+   npm  8.15.0
+
+- 然后以 管理员权限 运行 cmd 终端，并 cd 到 项目根目录
+- 在 终端 中输入：
+
+bash
+ 安装 pnpm
+npm install -g pnpm
+
+ 安装依赖
+pnpm install
+
+ 预览
+pnpm dev
+
+ 构建
+pnpm build
+
+
+ 构建完成后，静态资源会在 dist 目录 中生成，可将 dist 文件夹下的文件上传至服务器，也可使用 Vercel 等托管平台一键导入并自动部署
+
+ ⚙️ Docker 部署
+
+ 安装及配置 Docker 将不在此处说明，请自行解决
+
+bash
+ 构建
+docker build -t home .
+ 运行
+docker run -p 12445:12445 -d home
+
+
+ ⚙️ Vercel 部署
+
+ 其他部署平台大致相同，在此不做说明
+
+1. 点击本仓库右上角的 Fork，复制本仓库到你的 GitHub 账号
+2. 复制 /.env.example 文件并重命名为 /.env（ 重要 ）
+3. 按需修改 /.env 文件中的配置
+4. 点击 Deploy，即可成功部署
+
+ 网站链接
+
+在 src/assets/siteLinks.json 中可以自定义网站链接（以指向自己的网站）:
+
+json
+{
+  &quot;icon&quot;: &quot;Blog&quot;,
+  &quot;name&quot;: &quot;博客&quot;,
+  &quot;link&quot;: &quot;https://blog.imsyy.top/&quot;
+},
+
+
+其中 icon 网站链接的图标可以在 src/components/Links/index.vue 中添加:
+
+js
+// 可前往 https://www.xicons.org 自行挑选并在此处引入
+// 此处引入的是 fa 类型
+import {
+  Link,
+  Blog,
+  CompactDisc,
+  Cloud,
+  Compass,
+  Book,
+  Fire,
+  LaptopCode,
+} from &quot;@vicons/fa&quot;;
+
+...
+
+// 网站链接图标
+const siteIcon = {
+  Blog,
+  Cloud,
+  CompactDisc,
+  Compass,
+  Book,
+  Fire,
+  LaptopCode,
+};
+
+
+ 社交链接
+
+在 src/assets/socialLinks.json 中可以自定义社交链接。
+
+ 天气
+
+天气及地区获取需要 高德开放平台 相关 API
+
+- 前往 高德开放平台控制台 创建一个 Web 服务 类型的 Key，并将 Key 填入 .env 中的 VITE_WEATHER_KEY 中
+
+也可自行更换其他方式
+
+ 音乐
+
+ 本项目采用了基于 MetingJS 的 Aplayer 音乐播放器，可实现快速自定义歌单  
+ \仅支持 中国大陆地区
+
+请在 .env 文件中更改歌曲相关参数即可实现自定义歌单列表
+
+bash
+ 歌曲 API 地址
+VITE_SONG_API = &quot;https://api-meting.imsyy.top&quot;
+ 歌曲服务器 ( netease-网易云, tencent-qq音乐 )
+VITE_SONG_SERVER = &quot;netease&quot;
+ 播放类型 ( song-歌曲, playlist-播放列表, album-专辑, search-搜索, artist-艺术家 )
+VITE_SONG_TYPE = &quot;playlist&quot;
+ 播放 ID
+VITE_SONG_ID = &quot;7452421335&quot;
+
+
+ 字体
+
+现采用 HarmonyOS Sans 开源字体，采用字体拆分，提升加载速度
+
+ 由于本站 CDN 已开启防盗链，非本站域名不可访问，请将字体引入链接更改为下方内容，否则 自定义字体将失效
+
+ https://s1.hdslb.com/bfs/static/jinkela/long/font/regular.css
+
+
+旧版方式
+
+ 由于本项目引入了中文字体，需要压缩中文字体以提高网页加载速度（ 也可以取消使用中文字体 ）
+
+ 中文字体去除繁体
+
+- 安装 Python 3.7 和 pip
+- 运行 pip install fonttools
+- 下载 sc_unicode.txt
+- 运行 pyftsubset 字体名称.ttf --unicodes-file=sc_unicode.txt
+
+ 字体进一步压缩
+
+- 编译安装 Google woff2
+
+bash
+sudo apt-get install -y git g++ make
+git clone --recursive https://github.com/google/woff2.git
+cd woff2
+make clean all
+
+
+- 再压缩字体</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/imsyy/home/issues/151"><span class="rp-item-num">#151</span><span class="rp-item-title">天气问题</span><span class="rp-item-extra">18 comments · 2023-06-16</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/370"><span class="rp-item-num">#370</span><span class="rp-item-title">天气数据获取失败</span><span class="rp-item-extra">8 comments · 2024-11-18</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/408"><span class="rp-item-num">#408</span><span class="rp-item-title">高德API有BUG，无法显示天气</span><span class="rp-item-extra">7 comments · 2025-04-15</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/297"><span class="rp-item-num">#297</span><span class="rp-item-title">VIP歌曲问题</span><span class="rp-item-extra">7 comments · 2024-05-13</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/339"><span class="rp-item-num">#339</span><span class="rp-item-title">关于使用“/”访问其他服务出现的问题</span><span class="rp-item-extra">5 comments · 2024-08-12</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/81"><span class="rp-item-num">#81</span><span class="rp-item-title">Safari浏览器bug 版权那不显示</span><span class="rp-item-extra">5 comments · 2023-02-10</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">移动端页面优化以及下滑展示</span><span class="rp-item-extra">5 comments · 2023-01-19</span></a><a class="rp-item" href="https://github.com/imsyy/home/issues/397"><span class="rp-item-num">#397</span><span class="rp-item-title">部署的音乐API无效</span><span class="rp-item-extra">4 comments · 2025-03-12</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/imsyy/home/discussions/417"><span class="rp-item-num">#417</span><span class="rp-item-title">音乐播放器可以用Spotify吗？</span><span class="rp-item-extra">0 comments · 2026-03-01</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/390"><span class="rp-item-num">#390</span><span class="rp-item-title">音乐自动播放</span><span class="rp-item-extra">0 comments · 2025-02-22</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/387"><span class="rp-item-num">#387</span><span class="rp-item-title">”您可以在此编写任何内容“ 要如何编写</span><span class="rp-item-extra">0 comments · 2025-02-04</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/367"><span class="rp-item-num">#367</span><span class="rp-item-title">一些问题</span><span class="rp-item-extra">0 comments · 2024-10-27</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/366"><span class="rp-item-num">#366</span><span class="rp-item-title">子链接</span><span class="rp-item-extra">1 comments · 2024-10-19</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/360"><span class="rp-item-num">#360</span><span class="rp-item-title">本地部署生成的dist文件上传到githubpage后是空白页</span><span class="rp-item-extra">2 comments · 2024-10-02</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/354"><span class="rp-item-num">#354</span><span class="rp-item-title">求助，请问下音乐api自行搭建成功后，该怎么使用自己的歌单</span><span class="rp-item-extra">1 comments · 2024-09-08</span></a><a class="rp-item" href="https://github.com/imsyy/home/discussions/346"><span class="rp-item-num">#346</span><span class="rp-item-title">vip歌曲问题</span><span class="rp-item-extra">0 comments · 2024-08-21</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/imsyy/home/releases"><b>v4.1.4</b> <span class="rp-rel-tag">v4.1.4</span> <span class="rp-item-extra">2024-03-11</span></a><pre class="rp-pre">What&#x27;s Changed
+ 添加 Prettier 并应用代码格式化 by @OrzMiku in https://github.com/imsyy/home/pull/190
+ 修复了一些小问题 by @first19326 in https://github.com/imsyy/home/pull/210
+ feat: 新增加载音乐失败的处理方法 by @first19326 in https://github.com/imsyy/home/pull/211
+ feat: 优化 logo 区域样式 by @first19326 in https://github.com/imsyy/home/pull/214
+ fix: fix the logo be cut in small screen 157 by @nova1751 in https://github.com/imsyy/home/pull/226
+ feat: 替换 vue3-aplayer 插件，并添加播放器设置选项 by @first19326 in https://github.com/imsyy/home/pull/229
+ fix: 修复了播放器未加载完成或加载失败时，键盘控制事件仍旧生效的问题 by @first19326 in https://github.com/imsyy/home</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-18T18:33:13Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/imsyy__home.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=73e459b6"></script>
+<script src="../assets/vendor/purify.min.js?v=73e459b6"></script>
+<script src="../assets/vendor/qrcode.min.js?v=73e459b6"></script>
+<script src="../assets/common.js?v=73e459b6"></script>
+<script src="../assets/repo.js?v=73e459b6"></script>
+</body>
+</html>
