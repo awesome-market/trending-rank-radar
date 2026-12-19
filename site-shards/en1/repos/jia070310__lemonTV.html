@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">柠檬IPTV直播播放器 内置最新直播源</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>321</b></span><span class="rp-stat" title="forks">⑂ <b>49</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>1</b></span><span class="rp-stat" title="issues">● <b>14</b></span><span class="rp-stat" title="releases">▤ <b>21</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>321</b></span><span class="rp-stat" title="forks">⑂ <b>49</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>1</b></span><span class="rp-stat" title="issues">● <b>14</b></span><span class="rp-stat" title="releases">▤ <b>23</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Kotlin</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-01-30</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/jia070310/lemonTV">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">柠檬IPTV直播 v1.1.14</span><a class="rp-dl-a" href="https://github.com/jia070310/lemonTV/releases/tag/v1.1.14">柠檬IPTV直播-1.1.14 ↓</a><span class="rp-dl-ver">1.1.14</span><span class="rp-dl-date">2026-11-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+7</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">321</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">14</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">21</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">柠檬IPTV直播 v1.1.16</span><a class="rp-dl-a" href="https://github.com/jia070310/lemonTV/releases/tag/v1.1.16">柠檬IPTV直播-1.1.16 ↓</a><span class="rp-dl-ver">1.1.16</span><span class="rp-dl-date">2026-12-19</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+6</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">321</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">14</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">🍋 柠檬IPTV直播
 
 4K直播源单独开了一个仓库
@@ -156,7 +156,7 @@ var _hmt = _hmt || [];
 
 | 文件名 | 说明 |
 |--------|------|
-| LemonIPTV-v1.1.11-release.apk | 正式发布版（推荐） |
+| LemonIPTV-v1.1.16-release.apk | 正式发布版（推荐） |
 | LemonIPTV.apk | GitHub Actions 自动构建时的产物命名（以 Releases 页面附件为准） |
 
  安装时如提示&quot;未知来源&quot;，请在系统设置中允许安装即可。
@@ -164,6 +164,18 @@ var _hmt = _hmt || [];
 ---
 
  📝 更新日志
+
+ v1.1.16（2026-12-19）
+
+- 功能：扩充 GitHub 加速器候选，启动自动测速并选用最快可用节点。
+- 功能：检查/下载更新失败时强制重测加速器并重试。
+- 设置：新增「加速器自动测速」开关，默认开启。
+
+ v1.1.15（2026-12-19）
+
+- 功能：多直播源融合 — 已添加的多个源按频道名合并为多线路，减少频繁切源。
+- 功能：后台静默探测源可用性，不可用源不参与融合（约每 6 小时一次）。
+- 设置：新增「多源融合」开关，默认开启。
 
  v1.1.11（2026-07-12）
 
@@ -222,6 +234,19 @@ var _hmt = _hmt || [];
 
 ---
 
+ 💖 赞赏支持
+
+如果这个项目对你有帮助，欢迎扫码请作者喝杯柠檬水 🍋  
+你的支持是持续更新的动力。
+
+
+  
+  
+  微信扫一扫 · 谢谢您的支持
+
+
+---
+
  📄 开源协议
 
 本项目基于原始开源项目二次开发，遵循相应开源协议。详见 LICENSE。
@@ -229,15 +254,13 @@ var _hmt = _hmt || [];
 ---
 
 
-  🍋 柠檬IPTV直播 · 让电视直播更简单</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">是否支持本地直播源？</span><span class="rp-item-extra">4 comments · 2026-08-14</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">iptv-fe.m3u报错了，还请看看咋回事</span><span class="rp-item-extra">4 comments · 2026-03-29</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/13"><span class="rp-item-num">#13</span><span class="rp-item-title">问题反馈 默认的直播放不了是不是地址失效了？</span><span class="rp-item-extra">2 comments · 2026-11-05</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/3"><span class="rp-item-num">#3</span><span class="rp-item-title">4K频道怎么切换出来了？</span><span class="rp-item-extra">2 comments · 2026-03-20</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/9"><span class="rp-item-num">#9</span><span class="rp-item-title">自定义源无法添加直接添加内容</span><span class="rp-item-extra">1 comments · 2026-08-27</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">问题反馈，自动切换源导致不能播放。</span><span class="rp-item-extra">1 comments · 2026-06-28</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/6"><span class="rp-item-num">#6</span><span class="rp-item-title">TV端导入源播放器不正常</span><span class="rp-item-extra">1 comments · 2026-05-20</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/1"><span class="rp-item-num">#1</span><span class="rp-item-title">第一次打开正常，第二次就会报错，清除应用数据后又正常</span><span class="rp-item-extra">1 comments · 2026-02-13</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/jia070310/lemonTV/releases"><b>柠檬IPTV直播 v1.1.14</b> <span class="rp-rel-tag">v1.1.14</span> <span class="rp-item-extra">2026-11-23</span></a><pre class="rp-pre">更新内容
-- 设置改版：直播设置 / 关于·其它，界面项移入直播设置
-- 直播源失败提示后换源；优先本地缓存启动
-- 频道台标（信息浮层 + 横/竖列表），走 GitHub 加速器与磁盘缓存
-- 默认节目单更换为 migu playback.xml，拉取走加速器；移除失效旧地址
-- 定时同步改为每小时，并同时检测 migu / cctv 上游变更</pre></section>
+  🍋 柠檬IPTV直播 · 让电视直播更简单</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">是否支持本地直播源？</span><span class="rp-item-extra">4 comments · 2026-08-14</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">iptv-fe.m3u报错了，还请看看咋回事</span><span class="rp-item-extra">4 comments · 2026-03-29</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/13"><span class="rp-item-num">#13</span><span class="rp-item-title">问题反馈 默认的直播放不了是不是地址失效了？</span><span class="rp-item-extra">2 comments · 2026-11-05</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/3"><span class="rp-item-num">#3</span><span class="rp-item-title">4K频道怎么切换出来了？</span><span class="rp-item-extra">2 comments · 2026-03-20</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/9"><span class="rp-item-num">#9</span><span class="rp-item-title">自定义源无法添加直接添加内容</span><span class="rp-item-extra">1 comments · 2026-08-27</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">问题反馈，自动切换源导致不能播放。</span><span class="rp-item-extra">1 comments · 2026-06-28</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/6"><span class="rp-item-num">#6</span><span class="rp-item-title">TV端导入源播放器不正常</span><span class="rp-item-extra">1 comments · 2026-05-20</span></a><a class="rp-item" href="https://github.com/jia070310/lemonTV/issues/1"><span class="rp-item-num">#1</span><span class="rp-item-title">第一次打开正常，第二次就会报错，清除应用数据后又正常</span><span class="rp-item-extra">1 comments · 2026-02-13</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/jia070310/lemonTV/releases"><b>柠檬IPTV直播 v1.1.16</b> <span class="rp-rel-tag">v1.1.16</span> <span class="rp-item-extra">2026-12-19</span></a><pre class="rp-pre">更新内容
+- 扩充 GitHub 加速器候选列表（十余个常用镜像）
+- 启动自动测速，选用最快可用加速器；更新失败时强制重测并重试
+- 设置新增「加速器自动测速」开关</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-18T18:33:13Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-19T18:00:06Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/jia070310__lemonTV.json">JSON</a></p></div>
 </main>
 
