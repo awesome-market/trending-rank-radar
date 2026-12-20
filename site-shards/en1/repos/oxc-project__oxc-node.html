@@ -97,7 +97,7 @@ var _hmt = _hmt || [];
 <span class="rp-crumb-cur">oxc-project/oxc-node</span></nav>
 <div class="rp-top">
   <aside class="rp-side">
-    <a href="oxc-project__oxc-node"><img class="rp-side-av" src="https://github.com/oxc-project.png?size=300" width="300" height="300" alt=""></a>
+    <a href="oxc-project__oxc-node"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/149946238?v=4&s=300" width="300" height="300" alt="oxc-project avatar"></a>
     <div class="rp-side-body card">
       <div class="rp-side-name">oxc-node</div>
       <a class="rp-side-owner" href="https://github.com/oxc-project">oxc-project</a>
@@ -112,18 +112,116 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Run TypeScript directly in Node.js, powered by Oxc.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>299</b></span><span class="rp-stat" title="forks">⑂ <b>13</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>299</b></span><span class="rp-stat" title="forks">⑂ <b>13</b></span><span class="rp-stat" title="watchers">👁 <b>6</b></span><span class="rp-stat" title="prs">⑃ <b>890</b></span><span class="rp-stat" title="issues">● <b>72</b></span><span class="rp-stat" title="releases">▤ <b>42</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">Created 2024-07-05</span></div>
-    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">More from this author</div><div class="rp-same-row"><a class="rp-same-link" href="https://en1.zhuikan.com/repos/oxc-project__oxc"><img class="rp-same-av" src="" alt="" loading="lazy">oxc</a><a class="rp-same-link" href="https://en1.zhuikan.com/repos/oxc-project__tsrs"><img class="rp-same-av" src="" alt="" loading="lazy">tsrs</a></div></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">More from this author</div><div class="rp-same-row"><a class="rp-same-link" href="https://en1.zhuikan.com/repos/oxc-project__oxc"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/149946238?v=4" alt="" loading="lazy">oxc</a><a class="rp-same-link" href="https://en1.zhuikan.com/repos/oxc-project__tsrs"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/149946238?v=4" alt="" loading="lazy">tsrs</a></div></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/oxc-project/oxc-node">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">releases</div></div></div>
-</section>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.4</span><a class="rp-dl-a" href="https://github.com/oxc-project/oxc-node/releases/tag/v1.0.4">v1.0.4 ↓</a><span class="rp-dl-ver">1.0.4</span><span class="rp-dl-date">2026-12-08</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">6</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">890</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">72</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">oxc-node
+
+[![Build Status][ci-badge]][ci-url]
+[![npmjs.com][npm-badge]][npm-url]
+
+Run TypeScript directly in Node.js, powered by
+Oxc.
+
+oxc-node adds module resolution and transformation hooks to Node. When Node
+loads a file, oxc-node resolves the import with
+oxc-resolver, transforms the
+source with Oxc, and returns JavaScript with an inline source map for Node to
+execute.
+
+Node remains the runtime. oxc-node is not a JavaScript runtime, bundler, or
+type checker, and it does not write build output to disk.
+
+ What it supports
+
+- TypeScript and TSX without a separate build step
+- ESM and CommonJS, including .mts, .cts, .mjs, and .cjs
+- JSX and selected TypeScript compiler options
+- tsconfig.json path aliases and TypeScript-aware import resolution
+- Imports and require() calls such as ./file.js resolving to ./file.ts or
+  ./file.tsx. From JavaScript files and the entry point, ./file.js itself runs
+  when it exists
+- Source-mapped stack traces
+- Importing TypeScript from a tool, without hooks (@oxc-node/core/importer)
+- Vite&#x27;s import.meta.glob, when you turn it on (see
+  Glob imports)
+- Node features and flags such as watch mode, the test runner, and the
+  inspector
+
+Type annotations are removed at runtime, not checked. Run a type checker
+separately when you need type safety.
+
+ CLI
+
+Install the CLI in a project:
+
+bash
+npm install --save-dev @oxc-node/cli
 
 
-<p class="rp-meta">Snapshot: 2026-12-20T07:52:14Z · Data license Apache-2.0 ·
+Run a TypeScript entry point:
+
+bash
+npx oxnode ./src/index.ts
+
+
+oxnode starts Node with the @oxc-node/core hooks and source maps enabled.
+Arguments are passed through to Node, so normal Node workflows continue to
+work:
+
+bash
+npx oxnode --watch ./src/server.ts
+npx oxnode --test
+npx oxnode --inspect ./src/index.ts
+
+
+Running oxnode without arguments starts the Node REPL. Use
+oxnode --node-help to print Node&#x27;s help; oxnode --help prints help for the
+wrapper.
+
+ Watch mode
+
+There are two watch modes:
+
+| Command                          | Watcher          | Use it for                                                   |
+| -------------------------------- | ---------------- | ------------------------------------------------------------ |
+| oxnode watch ./src/server.ts   | oxnode&#x27;s own     | globs, Return to rerun, a kill timeout, polling              |
+| oxnode --watch ./src/server.ts | Node&#x27;s --watch | Node&#x27;s own flags, such as --watch-path or --watch --test |
+
+bash
+npx oxnode watch ./src/server.ts
+npx oxnode watch --include &quot;./config/.json&quot; --exclude &quot;src//.test.ts&quot; ./src/server.ts --port 3000
+npx oxnode watch --inspect --clear-screen=false ./src/index.ts
+
+
+
+oxnode watch [watch options] [node options] [--]  [script args...]
+             └─────── before the entry ────────┘         └─ to the app ─┘
+
+
+Write Node options as --flag=value. Everything after the entry goes to the
+script, so --port 3000 above reaches the app.
+
+The output looks like this:
+
+
+16:14:24 [oxnode] watching for changes (Enter to rerun)
+RUN v1
+16:14:27 [oxnode] change in ./src/dep.ts, restarting
+RUN v2
+16:14:31 [oxnode] exited with code 1 — </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/oxc-project/oxc-node/issues/449"><span class="rp-item-num">#449</span><span class="rp-item-title">Docs: add oxc-node to https://oxc.rs documentation</span><span class="rp-item-extra">2 comments · 2026-02-10</span></a><a class="rp-item" href="https://github.com/oxc-project/oxc-node/issues/891"><span class="rp-item-num">#891</span><span class="rp-item-title">Support Oxc Built-In Transformer Plugins</span><span class="rp-item-extra">1 comments · 2026-10-24</span></a><a class="rp-item" href="https://github.com/oxc-project/oxc-node/issues/948"><span class="rp-item-num">#948</span><span class="rp-item-title">Level of TS support</span><span class="rp-item-extra">0 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/oxc-project/oxc-node/issues/931"><span class="rp-item-num">#931</span><span class="rp-item-title">Support TypeScript in the oxnode REPL</span><span class="rp-item-extra">0 comments · 2026-11-22</span></a><a class="rp-item" href="https://github.com/oxc-project/oxc-node/issues/329"><span class="rp-item-num">#329</span><span class="rp-item-title">Set up test infra to prevent regressions</span><span class="rp-item-extra">0 comments · 2025-11-09</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/oxc-project/oxc-node/releases"><b>v1.0.4</b> <span class="rp-rel-tag">v1.0.4</span> <span class="rp-item-extra">2026-12-08</span></a><pre class="rp-pre">Highlights
+
+- require(&quot;@oxc-node/core/register&quot;) works from CommonJS (947): the registration hook can be loaded with require() as well as with --import / module.register().
+- oxc 0.162 and oxc_sourcemap 11 (955), with the tsconfig rules kept as they were: discovery stays strict about ownership, so a tsconfig that does not claim a file still does not compile it, and a broken extends / references target is still reported the way it was under oxc_resolver 11.24 (944, 955).
+- Dependency updates: rolldown 1.4.0, napi, oxc_resolver 11.25 and the rest of the tree.</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-20T18:05:20Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/oxc-project__oxc-node.json">JSON</a></p></div>
 </main>
 

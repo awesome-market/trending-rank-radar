@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>supermemoryai/supermemory · GitHub Trending Rank Radar</title>
+<meta name="description" content="Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="supermemory, supermemoryai, supermemoryai/supermemory, github stars, github trending, star growth, star history, 开源项目, 星标增长, cloudflare-pages, cloudflare-workers, drizzle-orm, tailwindcss, typescript, cloudflare-kv">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/supermemoryai__supermemory">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/supermemoryai__supermemory">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/supermemoryai__supermemory">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/supermemoryai__supermemory">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="supermemoryai/supermemory · GitHub Trending Rank Radar">
+<meta property="og:description" content="Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/supermemoryai__supermemory">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=73e459b6">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "supermemoryai/supermemory", "codeRepository": "https://github.com/supermemoryai/supermemory", "url": "https://zh1.zhuikan.com/repos/supermemoryai__supermemory", "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.", "author": {"@type": "Organization", "name": "supermemoryai", "url": "https://github.com/supermemoryai"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "TypeScript", "dateCreated": "2024-02-27", "keywords": "cloudflare-pages,cloudflare-workers,drizzle-orm,tailwindcss,typescript,cloudflare-kv,postgres,remix,vite,agent-memory"}</script>
+</head>
+<body data-repo="supermemoryai/supermemory" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">supermemoryai/supermemory</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="supermemoryai__supermemory"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/171979587?v=4&s=300" width="300" height="300" alt="supermemoryai avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">supermemory</div>
+      <a class="rp-side-owner" href="https://github.com/supermemoryai">supermemoryai</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/supermemoryai">supermemoryai</a>
+        <span class="rp-sep">/</span><span class="rp-name">supermemory</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>32,265</b></span><span class="rp-stat" title="forks">⑂ <b>2,841</b></span><span class="rp-stat" title="watchers">👁 <b>104</b></span><span class="rp-stat" title="prs">⑃ <b>1,574</b></span><span class="rp-stat" title="issues">● <b>455</b></span><span class="rp-stat" title="releases">▤ <b>18</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/cloudflare-pages">cloudflare-pages</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/cloudflare-workers">cloudflare-workers</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/drizzle-orm">drizzle-orm</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/tailwindcss">tailwindcss</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/typescript">typescript</a><a class="rp-topic" href="https://github.com/topics/cloudflare-kv">cloudflare-kv</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/postgres">postgres</a><a class="rp-topic" href="https://github.com/topics/remix">remix</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2024-02-27</span><a class="rp-meta-bit rp-home" href="https://supermemory.ai/docs" rel="noopener">supermemory.ai/docs</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/supermemoryai/supermemory">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Supermemory Local 0.0.9</span><a class="rp-dl-a" href="https://github.com/supermemoryai/supermemory/releases/tag/server-v0.0.9">server-v0.0.9 ↓</a><span class="rp-dl-ver">0.0.9</span><span class="rp-dl-date">2026-10-12</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">32,265</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">2,841</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">104</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1,574</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">455</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">面向 AI 的记忆与上下文引擎，业界领先。
+
+
+
+  文档 ·
+  快速开始 ·
+  控制台 ·
+  Discord
+
+
+
+  
+  
+  
+
+
+
+  English · 简体中文
+
+
+---
+
+Supermemory 是为 AI 设计的记忆与上下文层。在 LongMemEval、LoCoMo 和 ConvoMem 这三大 AI 记忆基准上均位列第一。
+
+我们是一个研究团队，围绕这个引擎打造插件和工具生态。
+
+你的 AI 在对话之间会把一切忘干净，Supermemory 就是来解决这个问题的。
+
+它会自动从对话中学习，提取事实、构建用户画像、处理知识更新与冲突、淘汰过期信息，并在合适的时机交付合适的上下文。完整 RAG、连接器、文件处理——整个上下文栈，一套系统全部搞定。
+
+| | |
+|---|---|
+| 🧠 记忆 | 从对话中提取事实，处理时间变化、冲突，以及自动遗忘。 |
+| 👤 用户画像 | 自动维护的用户上下文——稳定事实 + 近期动态。一次调用，约 50ms。 |
+| 🔍 混合检索 | 一次查询同时跑 RAG 和记忆。知识库文档与个性化上下文一起返回。 |
+| 🔌 连接器 | Google Drive · Gmail · Notion · OneDrive · GitHub——实时 webhook 自动同步。 |
+| 📄 多模态抽取 | PDF、图片（OCR）、视频（转写）、代码（按 AST 切分）。上传即用。 |
+
+这一切都收敛在我们统一的记忆结构和本体里。
+
+
+
+
+---
+
+ 怎么用 Supermemory
+
+
+
+
+
+🧑‍💻 我只是 AI 工具的用户
+
+通过插件或 MCP 服务器，让 Claude Code、Cursor、Codex 和 OpenCode 在每次对话之间保持持久记忆。
+
+你的 AI 会记住你的偏好、项目、历史讨论——而且越用越聪明。
+
+→ 跳到用户安装指南
+
+
+
+
+🔧 我在做 AI 产品
+
+通过一套 API，就能给你的 agent 和应用加上记忆、RAG、用户画像和连接器。
+
+无需配置向量数据库，无需搭 embedding 流水线，无需操心切分策略。
+
+→ 跳到开发者快速开始
+
+
+
+
+
+---
+
+ 给你的 AI 装上记忆
+
+插件和 MCP 服务器可以为任何兼容的 AI 助手提供持久记忆。装一次，AI 从此记住你。
+
+ Supermemory 插件
+
+Supermemory 已经为 Claude Code、Cursor、Codex、OpenCode、OpenClaw、Hermes 提供了开箱即用的插件。
+
+
+
+这些插件本质上是 supermemory API 的实现，全部开源：
+
+- Claude Code 插件：https://github.com/supermemoryai/claude-supermemory
+- Cursor 插件：https://github.com/supermemoryai/cursor-supermemory
+- Codex 插件：https://github.com/supermemoryai/codex-supermemory
+- OpenClaw 插件：https://github.com/supermemoryai/openclaw-supermemory
+- OpenCode 插件：https://github.com/supermemoryai/opencode-supermemory
+- Hermes agent（Supermemory 作为记忆 provider）：https://github.com/NousResearch/hermes-agent
+
+ MCP
+
+服务地址：
+
+text
+https://mcp.supermemory.ai/mcp
+
+
+json
+{
+  &quot;mcpServers&quot;: {
+    &quot;supermemory&quot;: {
+      &quot;url&quot;: &quot;https://mcp.supermemory.ai/mcp&quot;
+    }
+  }
+}
+
+
+更多 MCP 细节见：https://supermemory.ai/docs/supermemory-mcp/mcp
+
+ AI 接入后能用到什么
+
+| 工具 | 作用 |
+|---|---|
+| memory | 保存或删除信息。每当你说出值得记住的内容，AI 会自动调用。 |
+| recall | 按查询条件检索记忆。返回相关记忆 + 用户画像摘要。 |
+| context | 在对话开始时把你完整的画像（偏好、近期活动）注入会话。Cursor 和 Claude Code 里输入 /context 即可。 |
+
+ 工作机制
+
+装好之后，Supermemory 在后台运行：
+
+1. 正常和你的 AI 对话。 聊聊偏好、提提项目、讨论一下问题。
+2. Supermemory 自动提取并存下关键信息。 事实、偏好、项目上下文——杂音不留。
+3. 下一次对话，AI 已经认识你了。 它知道你在做什么、你喜欢怎么处理、你之前聊过什么。
+
+记忆按 project（容器标签） 隔离，便于把工作和生活分开，也可以按客户、仓库或任何其它维度组织。
+
+ 已支持的客户端
+
+Claude Desktop · Cursor · Windsurf · VS Code · Claude Code · OpenCode · OpenClaw · Hermes
+
+MCP 服务器开源——查看源码。
+
+ 手动配置
+
+把下面这段加到你的 MCP 客户端配置里：
+
+json
+{
+  &quot;mcpServers&quot;: {
+    &quot;supermemory&quot;: {
+      &quot;url&quot;: &quot;https://mcp.supermemory.ai/mcp&quot;
+    }
+  }
+}
+
+
+---
+
+ 用 Supermemory API 构建
+
+如果你在做 AI agent 或应用，Supermemory 用一套 API 给你完整的上下文栈——记忆、RAG、用户画像、连接器、文件处理，全包。
+
+ 安装
+
+bash
+npm install supermemory     或者：pip install supermemory
+
+
+ 快速开始
+
+每个调用的第一个参数都是 namespace：每个终端用户一个（user_123）。第一次写入某个 namespace 时会自动创建它。
+
+typescript
+import Supermemory from &quot;supermemory&quot;;
+
+const client = new Supermemory(); // 读取 SUPERMEMORY_API_KEY
+
+// 存一段对话；复用同一个 id 会追加到同一个文档
+await client.add(&quot;user_123&quot;, {
+  content: &quot;User loves TypeScript and prefers functional patterns&quot;,
+  id: &quot;conv_1&quot;,
+});
+
+// 该用户持续维护的画像
+const { profile } = await client.profile(&quot;user_1</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1826"><span class="rp-item-num">#1826</span><span class="rp-item-title">supermemory-server (local, v0.0.8): unbounded memory growth → OOM every few hours; DB stuck on &#x27;cannot drop active portal&#x27; after restart</span><span class="rp-item-extra">6 comments · 2026-10-17</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/2025"><span class="rp-item-num">#2025</span><span class="rp-item-title">MCP guided save tells the model a document ID is a memory ID</span><span class="rp-item-extra">3 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1977"><span class="rp-item-num">#1977</span><span class="rp-item-title">Mastra (and VoltAgent) integration: namespace is fixed per agent instance, so a shared agent recalls and saves every user&#x27;s memories in one namespace</span><span class="rp-item-extra">3 comments · 2026-12-10</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1931"><span class="rp-item-num">#1931</span><span class="rp-item-title">Pydantic Ai integration request</span><span class="rp-item-extra">3 comments · 2026-11-26</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1890"><span class="rp-item-num">#1890</span><span class="rp-item-title">Self-hosted 0.0.9: default `dreaming: &quot;dynamic&quot;` silently stops sealing batches (memory agent never dispatched again) — `dreaming: &quot;instant&quot;` works on the same store and process</span><span class="rp-item-extra">3 comments · 2026-11-10</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1882"><span class="rp-item-num">#1882</span><span class="rp-item-title">Local 0.0.9: paused ingest leaves a doc &#x27;processing&#x27; and keeps the store dirty — full 897 MB snapshot every ~10 s (2.79 TB written in 2 days)</span><span class="rp-item-extra">3 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/2002"><span class="rp-item-num">#2002</span><span class="rp-item-title">OpenAI Python drops earlier assistant replies from memory uploads when history contains ChatCompletionMessage objects</span><span class="rp-item-extra">2 comments · 2026-12-13</span></a><a class="rp-item" href="https://github.com/supermemoryai/supermemory/issues/1971"><span class="rp-item-num">#1971</span><span class="rp-item-title">0.0.9: memory agent re-queues documents forever (0-memory runs and routing failures), no backoff or attempt cap</span><span class="rp-item-extra">2 comments · 2026-12-09</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/supermemoryai/supermemory/releases"><b>Supermemory Local 0.0.9</b> <span class="rp-rel-tag">server-v0.0.9</span> <span class="rp-item-extra">2026-10-12</span></a><pre class="rp-pre">- Added prebuilt Docker images for Linux amd64 and arm64.
+- Improved Local uploads, namespace operations, search scoping and CLI commands.
+- Added API v5 support. See the API v5 upgrade guide.
+
+Before upgrading, back up your store and keep your existing directory and API key. Localhost requests now require the key; WORKFLOW_ENGINE=direct is no longer supported.
+
+Before migrating an existing store, Local verifies a complete original backup. Existing cleanup can remove older duplicate documents and their source links.
+
+Native Windows remains on 0.0.8 for now.</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-20T18:05:20Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/supermemoryai__supermemory.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=73e459b6"></script>
+<script src="../assets/vendor/purify.min.js?v=73e459b6"></script>
+<script src="../assets/vendor/qrcode.min.js?v=73e459b6"></script>
+<script src="../assets/common.js?v=73e459b6"></script>
+<script src="../assets/repo.js?v=73e459b6"></script>
+</body>
+</html>
