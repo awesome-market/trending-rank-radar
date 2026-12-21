@@ -109,17 +109,17 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/jonathanmuller">jonathanmuller</a>
         <span class="rp-sep">/</span><span class="rp-name">NoModem</span>
       </h1>
-      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#108</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#5</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#4</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#69</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#38</b></a></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#91</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#12</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#9</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#31</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#18</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#167</b></a></div>
     </div>
     <p class="rp-desc">LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>8,332</b></span><span class="rp-stat" title="forks">⑂ <b>1,028</b></span><span class="rp-stat" title="watchers">👁 <b>39</b></span><span class="rp-stat" title="prs">⑃ <b>13</b></span><span class="rp-stat" title="issues">● <b>18</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,397</b></span><span class="rp-stat" title="forks">⑂ <b>1,182</b></span><span class="rp-stat" title="watchers">👁 <b>60</b></span><span class="rp-stat" title="prs">⑃ <b>26</b></span><span class="rp-stat" title="issues">● <b>23</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">C</span><span class="rp-meta-bit">AGPL-3.0</span><span class="rp-meta-bit">Created 2026-12-17</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/jonathanmuller/NoModem">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2,101</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">8,332</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,028</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">39</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1,065</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">9,397</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,182</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">60</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">NoModem: LTE on a $5 ESP32-S3
 
 No modem chip. No SIM card. A real mobile network and real data.
@@ -182,6 +182,9 @@ idf.py set-target esp32s3
 idf.py build flash monitor       the board&#x27;s native USB port, often marked &quot;USB&quot;
 
 
+Board with only a USB-UART port (a CH343 or CP2102 chip next to the USB socket, no native USB)? Build with
+idf.py -D CONSOLE_UART=1 set-target esp32s3: the lte prompt is then on that port (UART0, 115200 baud).
+
 2. Check the board (under half a minute, works anywhere: it uses built-in test signals):
 
 
@@ -189,22 +192,11 @@ lte selftest
 selftest: 30 cells, 0 wrong; noise only: 0 phantoms of 10; per burst: search 41 ms, identify 534 ms
 
 
-3. Scan one band (about 1.5 minutes; scan alone does every band it reaches, about 7 minutes):
+3. Scan one band (about 1.5 minutes; scan alone does every band it reaches, about 7 minutes. Until a
+cell has given the crystal value, the scan</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/32"><span class="rp-item-num">#32</span><span class="rp-item-title">ESP32-S31 port - want it?</span><span class="rp-item-extra">4 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/34"><span class="rp-item-num">#34</span><span class="rp-item-title">Base station mode (NoModem as the cell, not the phone)</span><span class="rp-item-extra">1 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/20"><span class="rp-item-num">#20</span><span class="rp-item-title">Board + scan report: ESP32-S3 rev v0.2, PCB antenna, crystal -21.9 ppm puts band 7 outside the wide PSS search</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/16"><span class="rp-item-num">#16</span><span class="rp-item-title">Testing on network emulator</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a></div></section>
 
 
-lte scan 1
-
-
-You get a table like the one above, and the board&#x27;s crystal is measured and stored for every firmware
-here. Then try lock 2140.0 for a live signal meter, xtal to see the crystal value.
-
- Tips
-
-
-A scanning setup: the board and a cheap flat wide-b</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/8"><span class="rp-item-num">#8</span><span class="rp-item-title">Use case: Adding MIBM</span><span class="rp-item-extra">4 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/10"><span class="rp-item-num">#10</span><span class="rp-item-title">[faq] What&#x27;s the process to obtain the SIM profile?</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/9"><span class="rp-item-num">#9</span><span class="rp-item-title">[docs] Support for ESP32-C6?</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/7"><span class="rp-item-num">#7</span><span class="rp-item-title">Use case: Broadcast LTE instead of client</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/27"><span class="rp-item-num">#27</span><span class="rp-item-title">Board report: Waveshare ESP32-S3-Touch-LCD-1.28 (CH343 to UART0, PCB antenna)</span><span class="rp-item-extra">0 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/26"><span class="rp-item-num">#26</span><span class="rp-item-title">no_tx check: match by prefix, and keep the transmit code out of receive-only builds</span><span class="rp-item-extra">0 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/20"><span class="rp-item-num">#20</span><span class="rp-item-title">Board + scan report: ESP32-S3 rev v0.2, PCB antenna, crystal -21.9 ppm puts band 7 outside the wide PSS search</span><span class="rp-item-extra">0 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/16"><span class="rp-item-num">#16</span><span class="rp-item-title">Testing on network emulator</span><span class="rp-item-extra">0 comments · 2026-12-19</span></a></div></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-21T08:42:15Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-21T21:55:22Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/jonathanmuller__NoModem.json">JSON</a></p></div>
 </main>
 

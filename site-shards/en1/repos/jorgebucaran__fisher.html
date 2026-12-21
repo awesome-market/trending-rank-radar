@@ -112,119 +112,131 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">A plugin manager for Fish</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,491</b></span><span class="rp-stat" title="forks">⑂ <b>279</b></span><span class="rp-stat" title="watchers">👁 <b>207</b></span><span class="rp-stat" title="prs">⑃ <b>168</b></span><span class="rp-stat" title="issues">● <b>615</b></span><span class="rp-stat" title="releases">▤ <b>65</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,490</b></span><span class="rp-stat" title="forks">⑂ <b>279</b></span><span class="rp-stat" title="watchers">👁 <b>206</b></span><span class="rp-stat" title="prs">⑃ <b>168</b></span><span class="rp-stat" title="issues">● <b>615</b></span><span class="rp-stat" title="releases">▤ <b>66</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/fish">fish</a><a class="rp-topic" href="https://github.com/topics/plugin-manager">plugin-manager</a><a class="rp-topic" href="https://github.com/topics/fish-plugin">fish-plugin</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Shell</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2015-09-24</span><a class="rp-meta-bit rp-home" href="https://git.io/fisher" rel="noopener">git.io/fisher</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/jorgebucaran/fisher">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">4.4.8</span><a class="rp-dl-a" href="https://github.com/jorgebucaran/fisher/releases/tag/4.4.8">4.4.8 ↓</a><span class="rp-dl-ver">4.4.8</span><span class="rp-dl-date">2026-01-25</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+6</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num up">+28</div><div class="rp-metric-label">Monthly</div></div><div class="rp-metric"><div class="rp-metric-num">9,491</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">279</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">207</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">168</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">615</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">65</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">5.0.0</span><a class="rp-dl-a" href="https://github.com/jorgebucaran/fisher/releases/tag/5.0.0">5.0.0 ↓</a><span class="rp-dl-ver">5.0.0</span><span class="rp-dl-date">2026-12-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+4</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num up">+24</div><div class="rp-metric-label">Monthly</div></div><div class="rp-metric"><div class="rp-metric-num">9,490</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">279</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">206</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">168</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">615</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">66</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Fisher
 
- A plugin manager for Fish—your friendly interactive shell. Snag fresh plugins!
+ A plugin manager for Fish, the friendly interactive shell.
 
-Take control of functions, completions, bindings, and snippets from the command line. Unleash your shell&#x27;s true potential, perfect your prompt, and craft repeatable configurations across different systems effortlessly. Fisher&#x27;s zero impact on shell startup keeps your shell zippy and responsive. No gimmicks, just smooth sailing!
+Fisher installs, updates and removes Fish plugins: functions, completions, key bindings, prompts and themes. It downloads plugins in parallel and installs them where Fish already looks for them. There&#x27;s nothing to configure and nothing added to your shell startup time. Fisher keeps your plugin list in a single file, so you can get Fish shipshape on a new machine with one command.
 
-- Fisher is 100% pure-Fish, making it easy to contribute or modify
-- Scorching fast concurrent plugin downloads that&#x27;ll make you question reality
-- Zero configuration needed—we&#x27;re not kidding!
-- Oh My Fish! plugins supported too
-
-  ☝️ Upgrading from Fisher 3.x or older? Strap in and read this!
-
- Installation
+ Bootstrap
 
 console
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source &amp;&amp; fisher install jorgebucaran/fisher
 
 
- Quickstart
-
-Fisher lets you install, update, and remove plugins like a boss. Revel in Fish&#x27;s tab completion and rich syntax highlighting while you&#x27;re at it.
+ Using Fisher
 
  Installing plugins
 
-To install plugins, use the install command and point it to the GitHub repository.
+Install a plugin from GitHub by its owner/repo.
 
 console
 fisher install jorgebucaran/nvm.fish
 
 
- Wanna install from GitLab? No problemo—just prepend gitlab.com/ to the plugin path.
+To install from GitLab, Codeberg, SourceHut, or any Gitea or Forgejo server, put the host first: gitlab.com/owner/repo, codeberg.org/owner/repo, git.sr.ht/~owner/repo.
 
-You can also snag a specific version of a plugin by adding an @ symbol after the plugin name, followed by a tag, branch, or commit.
+To install a plugin from a subdirectory of a repository, add // and the path.
+
+console
+fisher install owner/monorepo//fish
+
+
+You can install a plugin from a local directory too.
+
+console
+fisher install ~/dotfiles/fish
+
+
+To install from a private repository, use a personal access token.
+
+ Pinning a version
+
+Without a version, you get the latest commit on the default branch. To pin a plugin to a version, add @ and a tag, branch or committish after its name. In a subdirectory path, the version goes last: owner/monorepo//fish@version.
 
 console
 fisher install IlanCosman/tide@v6
 
 
-And hey, you can install plugins from a local directory too!
+You can have only one version of a plugin at a time. If you install another, it replaces the one you have.
 
 console
-fisher install ~/path/to/plugin
+fisher install IlanCosman/tide@v5
 
 
- Heads up! Fisher expands plugins into your Fish configuration directory by default, overwriting existing files. If that&#x27;s not your jam, set $fisher_path to your preferred location and put it in your function path (640).
+To unpin a plugin, install it without a version.
+
+console
+fisher install IlanCosman/tide
+
 
  Listing plugins
 
-Use the list command to see all your shiny installed plugins.
+list shows your installed plugins.
 
 console
 $ fisher list
 jorgebucaran/fisher
-ilancosman/tide@v5
 jorgebucaran/nvm.fish
-/home/jb/path/to/plugin
+owner/monorepo//fish
+~/dotfiles/fish
+IlanCosman/tide
 
 
-The list command also plays nice with regular expressions for filtering the output.
+You can filter the list with a regular expression.
 
 console
-$ fisher list \^/
-/home/jb/path/to/plugin
+$ fisher list tide
+IlanCosman/tide
 
 
  Updating plugins
 
-update command to the rescue! It updates one or more plugins to their latest and greatest version.
+update gets the latest version of a plugin and replaces the one you have unless it&#x27;s already up to date.
+
+console
+fisher update jorgebucaran/nvm.fish
+
+
+A pinned plugin stays on its version when you update it. If that version is a branch, or a tag that its author moves, you get its newest commit. To change versions, install the one you want.
+
+Fisher is a plugin too. To update it:
 
 console
 fisher update jorgebucaran/fisher
 
 
- Just type fisher update to update everything in one fell swoop.
+To update every plugin in your fish_plugins file, run fisher update with no arguments.
 
  Removing plugins
-
-Say goodbye to installed plugins with the remove command.
 
 console
 fisher remove jorgebucaran/nvm.fish
 
 
-Feeling destructive? Wipe out everything, including Fisher itself.
+uninstall is another name for remove. To remove everything, Fisher included, run fisher list | fisher remove.
+
+ The fish_plugins file
+
+fish_plugins lists the plugins you want. You&#x27;ll find it at ~/.config/fish/fish_plugins.
+
+Each line is a plugin as you would type it after fisher install, with its version if it has one. If you pin every plugin to a commit, fish_plugins works as a lock file, </pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/jorgebucaran/fisher/releases"><b>5.0.0</b> <span class="rp-rel-tag">5.0.0</span> <span class="rp-item-extra">2026-12-21</span></a><pre class="rp-pre">Fisher 4 came out in November 2020, and Fisher 5 is the first major release since. It&#x27;s still a single Fish function, but everything inside is pretty much new. In Fisher 4, fisher install reinstalled plugins you already had, and fisher update reinstalled every plugin whether it changed or not, printing every file along the way. Fisher 5 installs only what&#x27;s missing, reinstalls only the plugins that actually changed, and prints one line per plugin.
 
 console
-fisher list | fisher remove
+$ fisher update
+installed  PatrickF1/fzf.fish at 6a61369 (fzf_configure_bindings)
+updated    IlanCosman/tide@v6 from c4e3831 to 748a11</pre></section>
 
 
- Using your fish_plugins file
-
-Whenever you install or remove a plugin from the command line, Fisher jots down all the installed plugins in $__fish_config_dir/fish_plugins. Add this file to your dotfiles or version control to easily share your configuration across different systems.
-
-You can also edit this file and run fisher update to commit changes like a pro:
-
-console
-$EDITOR $__fish_config_dir/fish_plugins
-
-
-diff
-jorgebucaran/fi</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/742"><span class="rp-item-num">#742</span><span class="rp-item-title">fisher blocks GitHub Codespaces personalized dotfile setup</span><span class="rp-item-extra">14 comments · 2022-10-18</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/770"><span class="rp-item-num">#770</span><span class="rp-item-title">Feature request: option to force overwrite existing files</span><span class="rp-item-extra">9 comments · 2023-08-02</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/788"><span class="rp-item-num">#788</span><span class="rp-item-title">Get selected version in plugin event handlers</span><span class="rp-item-extra">7 comments · 2024-04-06</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/763"><span class="rp-item-num">#763</span><span class="rp-item-title">Feature request: add a command to only install packages that are missing</span><span class="rp-item-extra">4 comments · 2023-05-26</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/835"><span class="rp-item-num">#835</span><span class="rp-item-title">Unable to install a private plugin</span><span class="rp-item-extra">2 comments · 2026-07-31</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/833"><span class="rp-item-num">#833</span><span class="rp-item-title">FR: Add a --force-clobber (or similar) flag to fisher-install</span><span class="rp-item-extra">2 comments · 2026-05-14</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/838"><span class="rp-item-num">#838</span><span class="rp-item-title">Host unavailable during installtion</span><span class="rp-item-extra">1 comments · 2026-09-18</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/816"><span class="rp-item-num">#816</span><span class="rp-item-title">Symlinked home directory causes fisher to modify fish_plugins in non-portable way</span><span class="rp-item-extra">1 comments · 2025-12-05</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/jorgebucaran/fisher/releases"><b>4.4.8</b> <span class="rp-rel-tag">4.4.8</span> <span class="rp-item-extra">2026-01-25</span></a><pre class="rp-pre">- Add uninstall as an alias to remove by @technicalpickles (807).</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-20T18:05:20Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-21T21:55:22Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/jorgebucaran__fisher.json">JSON</a></p></div>
 </main>
 
