@@ -109,17 +109,17 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/xdr0p">xdr0p</a>
         <span class="rp-sep">/</span><span class="rp-name">stuttometer</span>
       </h1>
-      <div class="rp-head-chips"></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#143</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#1</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#15</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#157</b></a></div>
     </div>
     <p class="rp-desc">Real-time Windows ETW micro-stutter, frame pacing, and audio glitch diagnostic utility.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>299</b></span><span class="rp-stat" title="forks">⑂ <b>5</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>4</b></span><span class="rp-stat" title="releases">▤ <b>61</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>455</b></span><span class="rp-stat" title="forks">⑂ <b>9</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>5</b></span><span class="rp-stat" title="releases">▤ <b>62</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/cplusplus">cplusplus</a><a class="rp-topic" href="https://github.com/topics/diagnostic-tool">diagnostic-tool</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/directx12">directx12</a><a class="rp-topic" href="https://github.com/topics/etw">etw</a><a class="rp-topic" href="https://github.com/topics/frame-pacing">frame-pacing</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/gaming">gaming</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/performance-analysis">performance-analysis</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">C++</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-08-25</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/xdr0p/stuttometer">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Stuttometer v0.16.1 - Reliability, Safety &amp; Diagnostics Hardening</span><a class="rp-dl-a" href="https://github.com/xdr0p/stuttometer/releases/tag/v0.16.1">Stuttometer-0.16.1 ↓</a><span class="rp-dl-ver">0.16.1</span><span class="rp-dl-date">2026-12-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">61</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Stuttometer v0.16.2 - Kernel System Logger Migration, Degraded Diagnostics &amp; Unfocused Frame Isolation</span><a class="rp-dl-a" href="https://github.com/xdr0p/stuttometer/releases/tag/v0.16.2">Stuttometer-0.16.2 ↓</a><span class="rp-dl-ver">0.16.2</span><span class="rp-dl-date">2026-12-22</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+156</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">455</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">62</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Stuttometer
 
 Real-time micro-stutter, frame pacing, and audio-glitch diagnosis for Windows games and media apps via Event Tracing for Windows (ETW).
@@ -172,17 +172,17 @@ cmake --build build --config Release
  How It Works
 
 - Zero-Allocation Flight Recorder: Events stream into a pre-allocated lock-free ring buffer (262,144 slots × 64 bytes, one seqlock per slot). No heap allocations on the ETW hot path (FlightRecorder::push, FixedInFlightTable, FilteredEventRing, SessionBenchmark::ingest_frame). Report correlation and export occur off the hot path and may allocate.
-- Active ETW Flushing: A dedicated worker thread flushes the user-mode ETW session (ControlTraceW with EVENT_TRACE_CONTROL_FLUSH) every 100 ms (internally configurable via EtwSessionConfig::flush_interval_ms; not exposed through CLI or GUI) so presentation events reach the flight recorder with minimal delivery latency, while the kernel session batches pa</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/xdr0p/stuttometer/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">Not sure what it is</span><span class="rp-item-extra">4 comments · 2026-12-21</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/xdr0p/stuttometer/releases"><b>Stuttometer v0.16.1 - Reliability, Safety &amp; Diagnostics Hardening</b> <span class="rp-rel-tag">v0.16.1</span> <span class="rp-item-extra">2026-12-21</span></a><pre class="rp-pre">Highlights
+- Active ETW Flushing: A dedicated worker thread flushes the user-mode ETW session (ControlTraceW with EVENT_TRACE_CONTROL_FLUSH) every 100 ms (internally configurable via EtwSessionConfig::flush_interval_ms; not exposed through CLI or GUI) so presentation events reach the flight recorder with minimal delivery latency, while the kernel session batches pa</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/xdr0p/stuttometer/issues/5"><span class="rp-item-num">#5</span><span class="rp-item-title">Not sure what it is</span><span class="rp-item-extra">9 comments · 2026-12-21</span></a><a class="rp-item" href="https://github.com/xdr0p/stuttometer/issues/6"><span class="rp-item-num">#6</span><span class="rp-item-title">doesn&#x27;t work</span><span class="rp-item-extra">0 comments · 2026-12-22</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/xdr0p/stuttometer/releases"><b>Stuttometer v0.16.2 - Kernel System Logger Migration, Degraded Diagnostics &amp; Unfocused Frame Isolation</b> <span class="rp-rel-tag">v0.16.2</span> <span class="rp-item-extra">2026-12-22</span></a><pre class="rp-pre">Highlights
 
-Stuttometer v0.16.1 delivers a full codebase reliability, concurrency, safety, and visual polish pass across the ETW ingestion pipeline, trigger engine, correlator, GUI, privacy redaction, CI tooling, and test suite.
+Stuttometer 0.16.2 resolves GitHub Issue 5 by migrating kernel ETW tracing off the legacy singleton NT Kernel Logger onto dedicated named EVENT_TRACE_SYSTEM_LOGGER_MODE sessions, adding truthful degraded-mode diagnostics across correlation, CLI, GUI, and exported cards, isolating unfocused/alt-tab frames and triggers, and hardening concurrency and lifecycle paths discovered during adversarial code review.
 
- ETW Kernel Ingestion &amp; Session Lifecycle
-- Fixed PAGE_FAULT_GUID Data1 (0x3D6FA8D3) and added ISR-MSI (Opcode 50) kernel DPC/ISR handling.
-- Enabled EVENT_TRACE_FLAG_THREAD for disk/pagefault sessions with zero-allocation PID resolution (normalize_and_resolve_pid()).
-- Fixed paired DiskIo completion latency being dropped to 0 when the Init event had a sentinel PID or</pre></section>
+ What&#x27;s Changed
+
+ Named Kernel System Logger &amp; ETW Lifecycle Hardening
+- Migrated kernel ETW tracing from singleton NT Kernel Logger to dedicated per-process named system logger </pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-21T21:55:22Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-22T20:07:13Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/xdr0p__stuttometer.json">JSON</a></p></div>
 </main>
 
