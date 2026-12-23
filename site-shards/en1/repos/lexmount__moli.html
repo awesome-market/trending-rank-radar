@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>25,393</b></span><span class="rp-stat" title="forks">⑂ <b>755</b></span><span class="rp-stat" title="watchers">👁 <b>54</b></span><span class="rp-stat" title="prs">⑃ <b>5,377</b></span><span class="rp-stat" title="issues">● <b>207</b></span><span class="rp-stat" title="releases">▤ <b>45</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>25,443</b></span><span class="rp-stat" title="forks">⑂ <b>756</b></span><span class="rp-stat" title="watchers">👁 <b>54</b></span><span class="rp-stat" title="prs">⑃ <b>5,599</b></span><span class="rp-stat" title="issues">● <b>209</b></span><span class="rp-stat" title="releases">▤ <b>47</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/browser">browser</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/rust">rust</a><a class="rp-topic" href="https://github.com/topics/servo">servo</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/browser-automation">browser-automation</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/playwright">playwright</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-tools">ai-tools</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/cloud-browser">cloud-browser</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2026-08-10</span><a class="rp-meta-bit rp-home" href="https://browser.lexmount.com" rel="noopener">browser.lexmount.com</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/lexmount/moli">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Moli v1.1.33</span><a class="rp-dl-a" href="https://github.com/lexmount/moli/releases/tag/v1.1.33">Moli-1.1.33 ↓</a><span class="rp-dl-ver">1.1.33</span><span class="rp-dl-date">2026-12-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+47</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">25,393</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">755</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">54</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">5,377</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">207</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">45</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Moli v1.1.35</span><a class="rp-dl-a" href="https://github.com/lexmount/moli/releases/tag/v1.1.35">Moli-1.1.35 ↓</a><span class="rp-dl-ver">1.1.35</span><span class="rp-dl-date">2026-12-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+50</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">25,443</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">756</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">54</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">5,599</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">209</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">47</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Moli
 
 
@@ -246,19 +246,21 @@ moli fetch --layout --dump screenshot_full https://example.com  full-page.png
 moli fetch --layout --dump pdf https://example.com  page.pdf
 
 
-To export a page after an explicit interaction, combine --eval (or
---eval-file) with --dump. The expression runs after page readiness;
-promises are awaited, and any pending navigation is followed before export.
-Its return value is discarded without serialization. An exception fails the
-command without emitting a dump.
+Use --eval or --eval-file to run a script once after the page is ready.
+Moli awaits the returned promise and follows any pending navigation before
+writing output. Form submissions, including POST requests, can reach the
+server even when you omit --dump.
+
+Without --dump, Moli prints the expression&#x27;s value captured on the original
+page. Add --dump to skip serializing that value and export the resulting
+page, including the destination of a link click or form submission.
 
 bash
 moli fetch --eval &#x27;document.querySelector(&quot;button.show-details&quot;).click()&#x27; \
   --dump markdown https://example.com
 
 
-Only the supplied expression performs interactions. Without --dump,
---eval retains its expression-value output behavior.
+An exception or a rejected promise fails the command without emitting output.
 
 Run fetch --help for the complete option list, including output formats,
 page-load/response waits, profiles, proxy settings, resource policies, and
@@ -268,28 +270,21 @@ tracing options.
 
 bash
  Basic automation server for DOM-first workloads
-moli serve
+m</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lexmount/moli/issues/4118"><span class="rp-item-num">#4118</span><span class="rp-item-title">perf: --realtime uses ~1.8x Chromium CPU per result behind Playwright MCP on DOM-heavy listing pages (1.1.28)</span><span class="rp-item-extra">4 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2765"><span class="rp-item-num">#2765</span><span class="rp-item-title">Page.stopLoading neither cancels an in-flight navigation nor stops a streaming document</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2762"><span class="rp-item-num">#2762</span><span class="rp-item-title">Collapsed line-end space is counted in inline fragment width</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2069"><span class="rp-item-num">#2069</span><span class="rp-item-title">elementHandle.hover() hangs on real pages: sub-ops (boundingBox, scrollIntoView, mouse.move) all succeed</span><span class="rp-item-extra">4 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2792"><span class="rp-item-num">#2792</span><span class="rp-item-title">Network.enable ignores enableDurableMessages, maxTotalBufferSize and maxResourceBufferSize</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2780"><span class="rp-item-num">#2780</span><span class="rp-item-title">Schema.getDomains, Overlay.* / DOM.*highlight* and Browser.getBrowserCommandLine return Unknown instead of Chrome&#x27;s answers</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2777"><span class="rp-item-num">#2777</span><span class="rp-item-title">Browser.setWindowBounds is accepted but never resizes, moves or hides the page</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/807"><span class="rp-item-num">#807</span><span class="rp-item-title">paint recursion overflows stack on deep DOM</span><span class="rp-item-extra">3 comments · 2026-09-24</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lexmount/moli/discussions/4114"><span class="rp-item-num">#4114</span><span class="rp-item-title">CDP drop-in results vs headless Chromium, and three questions about CPU</span><span class="rp-item-extra">2 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/3465"><span class="rp-item-num">#3465</span><span class="rp-item-title">A 605 KB zero-Node Rust MCP server over moli --remote-debugging-pipe (9.72x less RAM &amp; 1.94x faster than Chrome MCP)</span><span class="rp-item-extra">7 comments · 2026-11-23</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/2598"><span class="rp-item-num">#2598</span><span class="rp-item-title">Moli Ranks First in Web Fetch with an 89.8% Pass Rate</span><span class="rp-item-extra">0 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/2597"><span class="rp-item-num">#2597</span><span class="rp-item-title">Moli: Redesigning the Browser for AI</span><span class="rp-item-extra">0 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/1693"><span class="rp-item-num">#1693</span><span class="rp-item-title">求求怎么下载muse吧 根本打不开</span><span class="rp-item-extra">0 comments · 2026-10-18</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/1079"><span class="rp-item-num">#1079</span><span class="rp-item-title">厉害</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/595"><span class="rp-item-num">#595</span><span class="rp-item-title">Steam with Moli: From request to decision</span><span class="rp-item-extra">0 comments · 2026-09-16</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/577"><span class="rp-item-num">#577</span><span class="rp-item-title"># Getting started with Moli — video tutorial</span><span class="rp-item-extra">0 comments · 2026-09-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/lexmount/moli/releases"><b>Moli v1.1.35</b> <span class="rp-rel-tag">v1.1.35</span> <span class="rp-item-extra">2026-12-23</span></a><pre class="rp-pre">What&#x27;s Changed
 
- Enable real geometry, coordinate input, and screenshot/screencast surfaces
-moli serve --layout
+ V8, WebIDL &amp; Native Bindings
 
- </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lexmount/moli/issues/4118"><span class="rp-item-num">#4118</span><span class="rp-item-title">perf: --realtime uses ~1.8x Chromium CPU per result behind Playwright MCP on DOM-heavy listing pages (1.1.28)</span><span class="rp-item-extra">4 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2765"><span class="rp-item-num">#2765</span><span class="rp-item-title">Page.stopLoading neither cancels an in-flight navigation nor stops a streaming document</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2762"><span class="rp-item-num">#2762</span><span class="rp-item-title">Collapsed line-end space is counted in inline fragment width</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2069"><span class="rp-item-num">#2069</span><span class="rp-item-title">elementHandle.hover() hangs on real pages: sub-ops (boundingBox, scrollIntoView, mouse.move) all succeed</span><span class="rp-item-extra">4 comments · 2026-10-27</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2792"><span class="rp-item-num">#2792</span><span class="rp-item-title">Network.enable ignores enableDurableMessages, maxTotalBufferSize and maxResourceBufferSize</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2780"><span class="rp-item-num">#2780</span><span class="rp-item-title">Schema.getDomains, Overlay.* / DOM.*highlight* and Browser.getBrowserCommandLine return Unknown instead of Chrome&#x27;s answers</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/2777"><span class="rp-item-num">#2777</span><span class="rp-item-title">Browser.setWindowBounds is accepted but never resizes, moves or hides the page</span><span class="rp-item-extra">3 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/lexmount/moli/issues/807"><span class="rp-item-num">#807</span><span class="rp-item-title">paint recursion overflows stack on deep DOM</span><span class="rp-item-extra">3 comments · 2026-09-24</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lexmount/moli/discussions/4114"><span class="rp-item-num">#4114</span><span class="rp-item-title">CDP drop-in results vs headless Chromium, and three questions about CPU</span><span class="rp-item-extra">2 comments · 2026-11-30</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/3465"><span class="rp-item-num">#3465</span><span class="rp-item-title">A 605 KB zero-Node Rust MCP server over moli --remote-debugging-pipe (9.72x less RAM &amp; 1.94x faster than Chrome MCP)</span><span class="rp-item-extra">7 comments · 2026-11-23</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/2598"><span class="rp-item-num">#2598</span><span class="rp-item-title">Moli Ranks First in Web Fetch with an 89.8% Pass Rate</span><span class="rp-item-extra">0 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/2597"><span class="rp-item-num">#2597</span><span class="rp-item-title">Moli: Redesigning the Browser for AI</span><span class="rp-item-extra">0 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/1693"><span class="rp-item-num">#1693</span><span class="rp-item-title">求求怎么下载muse吧 根本打不开</span><span class="rp-item-extra">0 comments · 2026-10-18</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/1079"><span class="rp-item-num">#1079</span><span class="rp-item-title">厉害</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/595"><span class="rp-item-num">#595</span><span class="rp-item-title">Steam with Moli: From request to decision</span><span class="rp-item-extra">0 comments · 2026-09-16</span></a><a class="rp-item" href="https://github.com/lexmount/moli/discussions/577"><span class="rp-item-num">#577</span><span class="rp-item-title"># Getting started with Moli — video tutorial</span><span class="rp-item-extra">0 comments · 2026-09-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/lexmount/moli/releases"><b>Moli v1.1.33</b> <span class="rp-rel-tag">v1.1.33</span> <span class="rp-item-extra">2026-12-21</span></a><pre class="rp-pre">What&#x27;s Changed
-
- Moli Headless, Android &amp; iOS
-
- feat(headless): expose cancellable JavaScript rendering through a versioned C ABI 4937
- feat(android): build Moli Headless shared libraries for arm64-v8a and x86_64 4943
- feat(ios): package Moli Headless for devices and Apple Silicon simulators 4938
- fix(v8): restore the iOS ARM64 Wasm interpreter build on V8 158 5236
- fix(v8): validate prebuilt archives and restore iOS SDK linking 5482
-
- Molio Desktop &amp; DevTools
-
- feat(molio): add context menus and save pages as Markdown or PDF 4969
- feat(molio): pass the window color scheme to Styl</pre></section>
+ perf(v8): prepare native type metadata once per node wrapper template 5821
+ perf(v8): skip native lookups during node wrapper cleanup 5828
+ perf(v8): lazily share node wrapper templates within an isolate 5840
+ perf(v8): construct node wrappers with their intrinsic prototype 5843
+ perf(webidl): generate static interface metadata and ancestry ranges 5844
+ perf(v8): store native node type IDs in dedicated wrapper fields 5864
+ perf(v8): build detached DOM prototypes on first use 5889
+ perf(v8): install HTMLScriptElement.supports on its con</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-22T20:07:13Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-23T19:46:13Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/lexmount__moli.json">JSON</a></p></div>
 </main>
 

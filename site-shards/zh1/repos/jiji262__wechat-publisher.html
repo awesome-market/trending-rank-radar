@@ -124,7 +124,6 @@ var _hmt = _hmt || [];
 
 微信公众号文章自动创作与发布工具:从选题搜索、撰写、AI 配图、排版到发布草稿箱,一条命令搞定。可作为 Claude Code / Codex / Cursor 的 Skill,也可独立命令行调用。
 
- 作者每天用 Claude Code 和 Codex 写代码，跑过的配置、账单和翻车现场都发在 X：@linghucong
 
  功能
 
@@ -230,10 +229,10 @@ python3 scripts/publish.py --input article.md --platform toutiao
 python3 scripts/publish.py --input article.md --platform wechat,toutiao
 
 
-publish.py 会从 wechat-publisher.yaml 读 author / theme,依次做发布预检(风格仅提示；配置里的禁用词、同形字、中文里残留的半角标点与出处缺口阻断，禁用词不受 -</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jiji262/wechat-publisher/issues/1"><span class="rp-item-num">#1</span><span class="rp-item-title">The OpenAI image generator falls back to retired gpt-image-1</span><span class="rp-item-extra">0 comments · 2026-12-20</span></a></div></section>
+publish.py 会从 wechat-publisher.yaml 读 author / theme,依次做发布预检(风格仅提示；配置里的禁用词、同形字、中文里残留的半角标点与出处缺口阻断，禁用词不受 --skip-ai-score 影响)→ 本地缺图检查(引用的本地图片不存在就在上传前中止)→ 图片处理 → HTML 转换 </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jiji262/wechat-publisher/issues/1"><span class="rp-item-num">#1</span><span class="rp-item-title">The OpenAI image generator falls back to retired gpt-image-1</span><span class="rp-item-extra">0 comments · 2026-12-20</span></a></div></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-22T20:07:13Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-23T19:46:13Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/jiji262__wechat-publisher.json">JSON</a></p></div>
 </main>
 

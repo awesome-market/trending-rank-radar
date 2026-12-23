@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">AVdb 更新及CSV仓库</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>395</b></span><span class="rp-stat" title="forks">⑂ <b>55</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>22</b></span><span class="rp-stat" title="releases">▤ <b>1</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>397</b></span><span class="rp-stat" title="forks">⑂ <b>55</b></span><span class="rp-stat" title="watchers">👁 <b>0</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>22</b></span><span class="rp-stat" title="releases">▤ <b>1</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Shell</span><span class="rp-meta-bit">Created 2026-03-21</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/li-peifeng/AVdb-Only">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">2026-11-03-14-00-44-library-1793710868784137567</span><a class="rp-dl-a" href="https://github.com/li-peifeng/AVdb-Only/releases/tag/2026-11-03-14-00-44-library-1793710868784137567">2026-11-03-14-00-44-library-1793710868784137567 ↓</a><span class="rp-dl-ver">1793710868784137567</span><span class="rp-dl-date">2026-11-03</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+10</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+84</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">395</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">55</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">2026-11-03-14-00-44-library-1793710868784137567</span><a class="rp-dl-a" href="https://github.com/li-peifeng/AVdb-Only/releases/tag/2026-11-03-14-00-44-library-1793710868784137567">2026-11-03-14-00-44-library-1793710868784137567 ↓</a><span class="rp-dl-ver">1793710868784137567</span><span class="rp-dl-date">2026-11-03</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+11</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+85</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">397</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">55</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Avdb
 
 Avdb 是面向个人影视资源管理的全流程自动化系统，覆盖「站点采集 → 规则筛选 → 下载入库 → Emby 联动 → 消息通知 → 可视化管理」。
@@ -154,12 +154,14 @@ docker compose up -d avdb
 
 此后，在「关于程序 → 系统更新」可安装 GitHub Latest 的 Go 正式版，标签为 go-YYYYMMDD-HHMM。程序与内置网页一起更新，无需挂载 Docker 套接字。
 
+Go 版 20261223-1500 支持用 AVBASE 发现作品，并按优先级匹配本地资源和 JavDB 网页磁力。升级前请先备份。新版已移除 X1080X，启动时会清理该站资源和下载记录，保留已经下载的文件。升级后检查站点与任务
+
  核心特色
 
- 双站点采集引擎
+ 资源采集与订阅
 
-- 内置色花堂 / X1080X 采集任务。
-- 支持按游标智能增量与全量回填。
+- 色花堂支持按游标增量采集与全量回填。LTX、LTXJAV 可从 Telegram 会话或资源包导入。
+- 在「设置 → 规则 → 订阅」选择 JavDB 或 AVBASE。使用 AVBASE 时，先在网络设置中配置 Trawl。
 - 支持版块过滤、并发控制、异常重试与采集后资源库导出。
 - 同帖多条资源链接可一次复制或下载，资源包中的 Telegram 原图会按需加载。
 
@@ -197,30 +199,27 @@ docker compose up -d avdb
 
  文档与指南
 
-Emby 插件 Magic Tools 2026.12.12.236 修复 Emby Web 打开影片较多的标签时页面可能长时间卡住的问题。插件支持在 Emby Web 多选视频后批量发送到 NGi 刮削。插件下载 · NGi 刮削联动 · STRM 截图和预览图
+Emby 插件 Magic Tools 2026.12.23.237 将刮削菜单和联动设置统一改名为 Yori。升级后原有设置会保留。多选视频后，在「更多」中点击「使用 Yori 刮削」即可批量提交。插件下载 · Yori 刮削联动 · STRM 截图和预览图
 
-详细配置、部署和维护文档均在 Wiki：
+如需沿用 Yori 中的演员显示名，请在 Avdb 创建独立访问令牌，再从 Yori 的自定义映射表选择「导出到 AVDB」。演员映射同步 · Yori 联动配置
 
 | 文档 | 内容 |
 | --- | --- |
 | Avdb 使用指南 | 全部页面、功能说明与使用路径。 |
-| 安装与部署指南 | Docker Compose、容器作用、端口、数据卷与部署检查。 |
-| 更新日志 | 版本更新历史。 |
+| 安装与部署指南 | Docker Compose、容器作用、端口</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/18"><span class="rp-item-num">#18</span><span class="rp-item-title">https://avfan.com/最近javdb疯狂封号问题，我并发1都被封了两个号，而且国内邮箱注册还收不到验证码。所以都没法用了。大佬可以用这个网站替换javdb，我感觉这个数据都是javdb上的，俩网站没啥区别。这个网站也没有权限限制。https://avfan.com/</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/14"><span class="rp-item-num">#14</span><span class="rp-item-title">订阅下载记录的来源只显示「资源库」,建议落库 website/section 或按站点区分</span><span class="rp-item-extra">2 comments · 2026-11-03</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/20"><span class="rp-item-num">#20</span><span class="rp-item-title">提个建议，能否在数据库里为每个ed2k文件添加一个sha1值列</span><span class="rp-item-extra">1 comments · 2026-11-26</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/17"><span class="rp-item-num">#17</span><span class="rp-item-title">我并列数设置的1都被封了两个号，javdb太恶心了，能不能绕过这个</span><span class="rp-item-extra">1 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/15"><span class="rp-item-num">#15</span><span class="rp-item-title">R18 数据库 导入报错</span><span class="rp-item-extra">1 comments · 2026-11-04</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Jellyfin</span><span class="rp-item-extra">1 comments · 2026-10-28</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/22"><span class="rp-item-num">#22</span><span class="rp-item-title">通知渠道增添ntfy</span><span class="rp-item-extra">0 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">tool插件，strm截图跟封面功能，可否增加单独库单独片的执行</span><span class="rp-item-extra">0 comments · 2026-12-09</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/li-peifeng/AVdb-Only/releases"><b>2026-11-03-14-00-44-library-1793710868784137567</b> <span class="rp-rel-tag">2026-11-03-14-00-44-library-1793710868784137567</span> <span class="rp-item-extra">2026-11-03</span></a><pre class="rp-pre">Avdb 自动上传生成的最新资源库版本。
+30D 文件分别包含色花堂、LTX 和 LTXJAV 最近 30 天的增量更新，All 文件包含对应站点的全部数据。
 
-AVDB by LeoLi · Telegram：@avdb_chat ☕️ 爱发电</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/18"><span class="rp-item-num">#18</span><span class="rp-item-title">https://avfan.com/最近javdb疯狂封号问题，我并发1都被封了两个号，而且国内邮箱注册还收不到验证码。所以都没法用了。大佬可以用这个网站替换javdb，我感觉这个数据都是javdb上的，俩网站没啥区别。这个网站也没有权限限制。https://avfan.com/</span><span class="rp-item-extra">4 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/14"><span class="rp-item-num">#14</span><span class="rp-item-title">订阅下载记录的来源只显示「资源库」,建议落库 website/section 或按站点区分</span><span class="rp-item-extra">2 comments · 2026-11-03</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/20"><span class="rp-item-num">#20</span><span class="rp-item-title">提个建议，能否在数据库里为每个ed2k文件添加一个sha1值列</span><span class="rp-item-extra">1 comments · 2026-11-26</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/17"><span class="rp-item-num">#17</span><span class="rp-item-title">我并列数设置的1都被封了两个号，javdb太恶心了，能不能绕过这个</span><span class="rp-item-extra">1 comments · 2026-11-12</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/15"><span class="rp-item-num">#15</span><span class="rp-item-title">R18 数据库 导入报错</span><span class="rp-item-extra">1 comments · 2026-11-04</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Jellyfin</span><span class="rp-item-extra">1 comments · 2026-10-28</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/22"><span class="rp-item-num">#22</span><span class="rp-item-title">通知渠道增添ntfy</span><span class="rp-item-extra">0 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/li-peifeng/AVdb-Only/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">tool插件，strm截图跟封面功能，可否增加单独库单独片的执行</span><span class="rp-item-extra">0 comments · 2026-12-09</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/li-peifeng/AVdb-Only/releases"><b>2026-11-03-14-00-44-library-1793710868784137567</b> <span class="rp-rel-tag">2026-11-03-14-00-44-library-1793710868784137567</span> <span class="rp-item-extra">2026-11-03</span></a><pre class="rp-pre">Avdb 自动上传生成的最新资源库版本。
-30D 文件分别包含色花堂、X1080X、LTX 和 LTXJAV 最近 30 天的增量更新，All 文件包含对应站点的全部数据。
-
-指纹验证: d6806c553f0e4d937f259448846b002f2d5cb93171df0d6a06aa955b2f2b9e84
+指纹验证: 7b120e88255553f1432a0417dae7252d52a8cdb2d3477e5a400e8dd38b90c739
 
 文件 SHA-256：
-- 30D_LTXJAV_2026-12-22-09-32-21.zip: b1baa6769ce9736ded516e02417d7ae088bbe41ad5e7eef7caf63e3273699d95
-- 30D_LTX_2026-12-22-09-31-21.zip: 2aaa83edb3094a6a0d212c9fff1a38edfd81b0e060879d7bc52ba47482085388
+- 30D_LTXJAV_2026-12-23-09-31-25.zip: 46ca77cfbf9138b7a10ad350cb1a2cd17f09a491d564ebbe2348b2780b4d793c
+- 30D_LTX_2026-12-23-09-30-25.zip: 61c8b9dd58f4e985f31cfc6e9d944b260423202263ce20a2f51d67ab5b937d61
 - 30D_X1080X_2026-12-22-15-28-05.zip: 3684e6b43cf45bec60554334154f19fe34a7ea06e3560eeebb4099cb0ca47094
-- 30D_sehuatang_2026-12-22-12-00-33.zip: 58357f2f0c87b404cfc682743f8b30b4d7b633244647c97dff19ce5570777da0
-- All_LTXJAV_101</pre></section>
+- 30D_sehuatang_2026-12-23-12-00-27.zip: 9298783123e5c3e3567092347b8dc73c9e16bc0781a0b6b6f5fe9b851aa47443
+- All_LTXJAV_10187_2026</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-22T20:07:13Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-23T19:46:13Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/li-peifeng__AVdb-Only.json">JSON</a></p></div>
 </main>
 
