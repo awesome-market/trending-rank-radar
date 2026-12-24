@@ -109,17 +109,17 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/jonathanmuller">jonathanmuller</a>
         <span class="rp-sep">/</span><span class="rp-name">NoModem</span>
       </h1>
-      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#70</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#66</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#55</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#23</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#12</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly">monthly <b>#162</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#91</b></a></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#73</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#157</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#119</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#24</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#13</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly">monthly <b>#156</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=monthly_rate">monthly_rate <b>#91</b></a></div>
     </div>
     <p class="rp-desc">LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>11,112</b></span><span class="rp-stat" title="forks">⑂ <b>1,477</b></span><span class="rp-stat" title="watchers">👁 <b>77</b></span><span class="rp-stat" title="prs">⑃ <b>37</b></span><span class="rp-stat" title="issues">● <b>25</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>11,253</b></span><span class="rp-stat" title="forks">⑂ <b>1,497</b></span><span class="rp-stat" title="watchers">👁 <b>80</b></span><span class="rp-stat" title="prs">⑃ <b>41</b></span><span class="rp-stat" title="issues">● <b>26</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">C</span><span class="rp-meta-bit">AGPL-3.0</span><span class="rp-meta-bit">Created 2026-12-17</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/jonathanmuller/NoModem">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+360</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">11,112</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,477</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">77</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">37</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+141</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">11,253</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,497</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">80</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">41</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">26</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">NoModem: LTE on a $5 ESP32-S3
 
 No modem chip. No SIM card. A real mobile network and real data.
@@ -137,66 +137,64 @@ ESP32-S3-WROOM-1U;its extra parts only helped debugging. Tried another board? Te
 
 
 
- In one minute
+ Progress
 
-An ESP32-S3 normally does Wi-Fi and Bluetooth. This project turns its radio into a 4G LTE phone:
+4G works in our lab, as a phone and as a small cell. 5G has started. 3G has not.
 
-1. The radio: the S3&#x27;s Wi-Fi radio is used as a software-defined radio (SDR), based on
-   esp-sdr: it reads the raw I/Q samples (the radio wave itself, as
-   numbers) and, added by this project, plays computed I/Q samples out of the transmitter.
-2. The phone stack: LTE signal processing and protocols written for the S3, using parts of
-   srsRAN, the open-source LTE software.
-3. The SIM: a SoftSIM, a profile file instead of a SIM card, run with
-   onomondo-uicc.
-4. The result: a normal ESP-IDF network interface. The board signs in to the mobile network, gets an IP
-   address and you use plain UDP and TCP sockets, like on Wi-Fi.
+Phone = the S3 joins a cell. Cell = phones join the S3.
 
- All you need: an ESP32-S3 and a SoftSIM
+✅ works · 🟡 partly · ❌ tried, very hard · ⬜ not tried yet · – not possible, or does not apply
 
-The chip itself does everything, so no special board is needed (a dev kit with a USB port is the easiest).
-A SoftSIM is a SIM profile as a file, for example from Monogoto (the
-one we test with) or Onomondo. No modem, no SIM card, no extra hardware.
-The board alone already runs the cell scanner, which only listens. Connecting transmits on licensed
-frequencies: test lab only (see below).
+| | 4G phone | 4G cell | 5G phone | 5G cell | 3G phone | 3G cell |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Done | 9 of 14 | 9 of 15 | 0 of 15 | 0 of 16 | 0 of 12 | 0 of 13 |
+| Find the cell / be found | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Read / send the cell&#x27;s settings | ✅ | ✅ | 🟡 | ⬜ | ⬜ | ⬜ |
+| Sign in with a SIM | ✅ | ✅ | ❌ | ⬜ | ⬜ | ⬜ |
+| Encryption | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| IP address | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Ping and DNS | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Internet (UDP, TCP) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| SMS | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Phone calls | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Comes back after a lost link | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Stable for 10 minutes | 🟡 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ |
+| 10 MHz wide | ✅ | ✅ | ⬜ | ⬜ | – | – |
+| 20 MHz wide | 🟡 | ⬜ | ⬜ | ⬜ | – | – |
+| 30 MHz wide | – | – | ⬜ | ⬜ | – | – |
+| S3 phone on S3 cell | 🟡 | 🟡 | ⬜ | ⬜ | ⬜ | ⬜ |
+| Several phones at once | – | 🟡 | – | ⬜ | – | ⬜ |
 
-
-lte scan 1
-   MHz   band  PCI  type  width   ports  signal (dB, relative)  SNR (dB)  details
-  2140.0    1   37  FDD   10 MHz      2                  -47.8       9.6  PLMN 001/01 TAC 4321 cell 26113
-  2145.0    1  211  FDD   10 MHz      2                  -55.2       4.1  no SIB1 (weak?)
-crystal: 9617 ppb (cell at 2140.0 MHz, PCI 37), stored
-
-The cell scanner (example values).
-
- Try it in 5 minutes
-
-Just the ESP32-S3 and a USB cable (no SoftSIM needed yet). The scanner has no transmit code
-at all (the build checks it). Receiving the broadcast part of LTE, what every phone reads before signing in, is
-allowed in most countries; check your local rules.
-
-1. Flash from your browser (Chrome or Edge, flash page, one click), or build it (the first build takes a while):
-
-sh
-cd apps/cell_scan
-idf.py set-target esp32s3
-idf.py build flash monitor       the board&#x27;s native USB port, often marked &quot;USB&quot;
+All green = done. Phone and cell transmit, so they are tested over cables in a shielded lab only (why).
 
 
-Board with only a USB-UART port (a CH343 or CP2102 chip next to the USB socket, no native USB)? Build with
-idf.py -D CONSOLE_UART=1 set-target esp32s3: the lte prompt is then on that port (UART0, 115200 baud).
+What is behind the 🟡, ❌ and – marks
 
-2. Check the board (under half a minute, works anywhere: it uses built-in test signals):
+- 5G, find and read (🟡): in the scanner only. It finds cells and reads the first basic block (MIB).
+- 5G, sign in (❌): worked out on paper and in timing measurements. The chip needs 6.5 ms, about 4.5 ms are allowed. Nothing was ever transmitted.
+- 4G phone, stable for 10 minutes (🟡): only with a special lab build of the cell.
+- 4G phone, 20 MHz (🟡): about 85 % of tries get a connection.
+- S3 phone on S3 cell (🟡): only with a special lab build.
+- Several phones (🟡): two tried in the lab, requests get lost. Not in the published code.
+- 4G cell: tested with one Android phone. The cell itself answers ping and DNS; it does not pass on internet traffic yet.
+- 4G phone, 10 MHz: some marks come from the first public version. Its new code has so far run only on our own test cell.
+- Widths (–): 4G has no 30 MHz cells. 3G cells are always 5 MHz wide.
 
 
-lte selftest
-selftest: 30 cells, 0 wrong; noise only: 0 phantoms of 10; per burst: search 41 ms, identify 534 ms
+
+ Bands
+
+The S3&#x27;s radio is made for 2.4 GHz Wi-Fi. It reaches about 1840 to 2780 MHz. The scanner only listens, so it needs one direction in that range. A phone or a cell needs both.
+
+| 4G band | Scanner | Phone | Cell | Why |
+|---|:---:|:---:|:---:|---|
+| 1 | ✅ | ✅ | ✅ | Both directions in reach |
+| 7 | ✅ | 🟡 | ⬜ | In reach. Phone: 20 MHz wide cells only |
+| 2, 23, 25, 30, 65 | ⬜ | ⬜ | ⬜ | In reach, not tried yet |
+| 33 to 41 | ⬜ | ⬜ | ⬜ | In reach, but both directions share one frequency (TDD)</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/32"><span class="rp-item-num">#32</span><span class="rp-item-title">ESP32-S31 port - want it?</span><span class="rp-item-extra">7 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/34"><span class="rp-item-num">#34</span><span class="rp-item-title">Base station mode (NoModem as the cell, not the phone)</span><span class="rp-item-extra">3 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/16"><span class="rp-item-num">#16</span><span class="rp-item-title">Testing on network emulator</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/67"><span class="rp-item-num">#67</span><span class="rp-item-title">get time from cell ?</span><span class="rp-item-extra">0 comments · 2026-12-24</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/61"><span class="rp-item-num">#61</span><span class="rp-item-title">A SIM with an IMSI shorter than 15 digits loads, then every sign-in ends with &quot;no SIM loaded&quot;</span><span class="rp-item-extra">0 comments · 2026-12-23</span></a></div></section>
 
 
-3. Scan one band (about 1.5 minutes; scan alone does every band it reaches, about 7 minutes. Until a
-cell has given the crystal value, the scan</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/32"><span class="rp-item-num">#32</span><span class="rp-item-title">ESP32-S31 port - want it?</span><span class="rp-item-extra">6 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/34"><span class="rp-item-num">#34</span><span class="rp-item-title">Base station mode (NoModem as the cell, not the phone)</span><span class="rp-item-extra">1 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/16"><span class="rp-item-num">#16</span><span class="rp-item-title">Testing on network emulator</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/jonathanmuller/NoModem/issues/61"><span class="rp-item-num">#61</span><span class="rp-item-title">A SIM with an IMSI shorter than 15 digits loads, then every sign-in ends with &quot;no SIM loaded&quot;</span><span class="rp-item-extra">0 comments · 2026-12-23</span></a></div></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-24T08:37:57Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-24T19:44:55Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/jonathanmuller__NoModem.json">JSON</a></p></div>
 </main>
 

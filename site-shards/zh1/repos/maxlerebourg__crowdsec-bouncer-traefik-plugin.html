@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Traefik plugin for Crowdsec - WAF and IP protection</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,007</b></span><span class="rp-stat" title="forks">⑂ <b>63</b></span><span class="rp-stat" title="watchers">👁 <b>7</b></span><span class="rp-stat" title="prs">⑃ <b>233</b></span><span class="rp-stat" title="issues">● <b>239</b></span><span class="rp-stat" title="releases">▤ <b>74</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>1,007</b></span><span class="rp-stat" title="forks">⑂ <b>63</b></span><span class="rp-stat" title="watchers">👁 <b>7</b></span><span class="rp-stat" title="prs">⑃ <b>234</b></span><span class="rp-stat" title="issues">● <b>239</b></span><span class="rp-stat" title="releases">▤ <b>75</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/crowdsec">crowdsec</a><a class="rp-topic" href="https://github.com/topics/crowdsec-bouncer">crowdsec-bouncer</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/traefik">traefik</a><a class="rp-topic" href="https://github.com/topics/traefik-middleware">traefik-middleware</a><a class="rp-topic" href="https://github.com/topics/traefik-plugin">traefik-plugin</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/waf">waf</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2022-09-27</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.8.5</span><a class="rp-dl-a" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/releases/tag/v1.8.5">v1.8.5 ↓</a><span class="rp-dl-ver">1.8.5</span><span class="rp-dl-date">2026-12-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+12</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,007</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">63</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">7</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">233</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">239</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">74</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.8.5</span><a class="rp-dl-a" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/releases/tag/v1.8.5">v1.8.5 ↓</a><span class="rp-dl-ver">1.8.5</span><span class="rp-dl-date">2026-12-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+9</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">1,007</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">63</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">7</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">234</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">239</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">75</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">!GitHub
 !GitHub go.mod Go version
 !GitHub tag (latest SemVer)
@@ -128,50 +128,86 @@ var _hmt = _hmt || [];
 
  Crowdsec Bouncer Traefik plugin
 
- New! This plugin now supports AppSec feature including virtual patching and capabilities support for your legacy ModSecurity rules.
+A Traefik middleware that enforces CrowdSec decisions on every request: it bans or challenges malicious IPs, and can stop attacks with the CrowdSec AppSec WAF before they reach your services.
 
-This plugin aims to implement a Crowdsec Bouncer in a Traefik plugin.
+ 📖 Documentation: maxlerebourg.github.io/crowdsec-bouncer-traefik-plugin has the guides, the examples and every configuration option.
 
- CrowdSec is an open-source and collaborative IPS (Intrusion Prevention System) and a security suite.
- We leverage local behavior analysis and crowd power to build the largest CTI network in the world.
 
-The purpose is to enable Traefik to authorize or block requests from IPs based on their reputation and behavior.
+  
+  
 
-The Crowdsec utility will provide the community blocklist which contains highly reported and validated IPs banned from the Crowdsec network.
 
-When used with Crowdsec it will leverage the local API which will analyze Traefik logs and take decisions on the requests made by users/bots. Malicious actors will be banned based on patterns used against your website.
+ Features
 
-Appsec feature is supported from plugin version 1.2.0 and Crowdsec 1.6.0.
+- Ban: requests from an IP with a ban decision get a 403, or your own ban page.
+- Captcha: IPs with a captcha decision solve an hCaptcha, reCAPTCHA, Turnstile or custom challenge.
+- AppSec (WAF): requests are checked by the CrowdSec AppSec component for virtual patching and ModSecurity rules, with optional bot detection.
+- Fast: in stream mode, decisions are cached in memory or in Redis and refreshed in the background.
+- Real client IP behind a proxy or CDN, and trusted IPs that are never filtered.
 
-Appsec bot detection is supported from plugin version 1.8.0 and Crowdsec 1.8.0.
+ Requirements
 
-With AppSec, use Traefik v3.7.13+ (or v2.11.57+): older versions do not apply readTimeout to HTTP/3 (GHSA-7ghq-v6jf-g56c) and forward request trailers that the plugin&#x27;s body read fills in (GHSA-v67p-phpq-fc8x).
+| Component | Version |
+| --- | --- |
+| Traefik | v2 or v3. With AppSec, use v3.7.13+ or v2.11.57+ |
+| CrowdSec | Any version with the LAPI. AppSec needs 1.6.0+, bot detection 1.8.0+ |
+| Plugin | AppSec from 1.2.0, bot detection from 1.8.0 |
 
-The AppSec Component offers:
+ Quick start
 
-- Low-effort virtual patching capabilities.
-- Support for your legacy ModSecurity rules.
-- Combining classic WAF benefits with advanced CrowdSec features for otherwise difficult advanced behavior detection.
+Generate a bouncer key on CrowdSec:
 
-More information on appsec in the Crowdsec Documentation.
+bash
+docker exec crowdsec cscli bouncers add crowdsecBouncer
 
-Remediation offered by Crowdsec and supported by the plugin can be either ban or captcha.  
-For the ban remediation the user will be blocked in Traefik (HTTP 403).  
-For the captcha remediation, the user will be redirected to a page to complete a captcha challenge.
 
-On successful completion, he will be cleaned for a specified period of time before a new resolution challenge is expected if Crowdsec still has a decision to verify the user behavior. See the example captcha for more information and configuration instructions.  
-The following captcha providers are supported now:
+Declare the plugin in the Traefik static configuration:
 
-- hcaptcha
-- recaptcha
-- turnstile
-- custom/wicketkeeper
+yaml
+experimental:
+  plugins:
+    bouncer:
+      moduleName: github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin
+      version: vX.Y.Z  To update
 
-There are 5 operating modes (CrowdsecMode) for this plugin:
 
-| Mode   | Description                                                                                                                                                                                                                                                                                           |
-| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| none   | If the client IP is on ban</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/94"><span class="rp-item-num">#94</span><span class="rp-item-title">[FEATURE] tcp middleware support</span><span class="rp-item-extra">10 comments · 2023-03-16</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/267"><span class="rp-item-num">#267</span><span class="rp-item-title">[Help] Captcha and CORS</span><span class="rp-item-extra">5 comments · 2025-09-05</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/308"><span class="rp-item-num">#308</span><span class="rp-item-title">[FEATURE] Ignore `captchaGracePeriodSeconds` when there is a ban</span><span class="rp-item-extra">4 comments · 2026-01-10</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/188"><span class="rp-item-num">#188</span><span class="rp-item-title">[Documentation] Inclusion within `crowdsec-docs`</span><span class="rp-item-extra">4 comments · 2024-09-23</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/358"><span class="rp-item-num">#358</span><span class="rp-item-title">[FEATURE] Implement built-in TraceID header generation</span><span class="rp-item-extra">3 comments · 2026-07-21</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/257"><span class="rp-item-num">#257</span><span class="rp-item-title">[FEATURE] Move to a maintained and scalable Redis Go library</span><span class="rp-item-extra">3 comments · 2025-07-23</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/394"><span class="rp-item-num">#394</span><span class="rp-item-title">[FEATURE] Remediation log level</span><span class="rp-item-extra">2 comments · 2026-09-14</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/353"><span class="rp-item-num">#353</span><span class="rp-item-title">[FEATURE] Linking solved CAPTCHAs to IP + cookie</span><span class="rp-item-extra">2 comments · 2026-07-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/releases"><b>v1.8.5</b> <span class="rp-rel-tag">v1.8.5</span> <span class="rp-item-extra">2026-12-17</span></a><pre class="rp-pre">What&#x27;s Changed
+Add the middleware to your routers in the dynamic configuration:
+
+yaml
+http:
+  middlewares:
+    crowdsec:
+      plugin:
+        bouncer:
+          enabled: true
+          crowdsecMode: stream
+          crowdsecLapiKey: privateKey-foo
+          crowdsecLapiHost: crowdsec:8080
+
+
+To try it end to end, make run starts the repository&#x27;s docker-compose.yml: follow the quick start to ban yourself and see the 403.
+
+The same middleware for the Docker, Kubernetes and Nomad providers is in configuration providers.
+
+ Operating modes
+
+| crowdsecMode | How decisions are fetched |
+| --- | --- |
+| live (default) | Asks the LAPI on the first request of an IP, then caches the answer |
+| stream (recommended) | Pulls all decisions every updateIntervalSeconds into the cache: no call to the LAPI on the request path |
+| none | Asks the LAPI on every request, without cache |
+| alone | Pulls the community blocklist from the Central API, without a local CrowdSec |
+| appsec | Only checks requests with AppSec, without LAPI decisions |
+
+Diagrams and failure behaviour for each mode: operating modes.
+
+ Documentation
+
+- Installation: plugin catalog, local plugin mode, OCI image, and how several middlewares share one cache.
+- Guides: LAPI keys and TLS, proxies, Redis, captcha, ban page, AppSec, standalone mode, secrets from files, logs and metrics.
+- Deployment: Docker Compose, Kubernetes, Nomad, binaries on a VM.
+- Configuration options and the full example.
+- Examples: ready</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/94"><span class="rp-item-num">#94</span><span class="rp-item-title">[FEATURE] tcp middleware support</span><span class="rp-item-extra">10 comments · 2023-03-16</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/267"><span class="rp-item-num">#267</span><span class="rp-item-title">[Help] Captcha and CORS</span><span class="rp-item-extra">5 comments · 2025-09-05</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/308"><span class="rp-item-num">#308</span><span class="rp-item-title">[FEATURE] Ignore `captchaGracePeriodSeconds` when there is a ban</span><span class="rp-item-extra">4 comments · 2026-01-10</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/188"><span class="rp-item-num">#188</span><span class="rp-item-title">[Documentation] Inclusion within `crowdsec-docs`</span><span class="rp-item-extra">4 comments · 2024-09-23</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/358"><span class="rp-item-num">#358</span><span class="rp-item-title">[FEATURE] Implement built-in TraceID header generation</span><span class="rp-item-extra">3 comments · 2026-07-21</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/257"><span class="rp-item-num">#257</span><span class="rp-item-title">[FEATURE] Move to a maintained and scalable Redis Go library</span><span class="rp-item-extra">3 comments · 2025-07-23</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/394"><span class="rp-item-num">#394</span><span class="rp-item-title">[FEATURE] Remediation log level</span><span class="rp-item-extra">2 comments · 2026-09-14</span></a><a class="rp-item" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/issues/353"><span class="rp-item-num">#353</span><span class="rp-item-title">[FEATURE] Linking solved CAPTCHAs to IP + cookie</span><span class="rp-item-extra">2 comments · 2026-07-15</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/releases"><b>v1.8.5</b> <span class="rp-rel-tag">v1.8.5</span> <span class="rp-item-extra">2026-12-17</span></a><pre class="rp-pre">What&#x27;s Changed
  🐛 forward the whole request body after the AppSec read by @mathieuHa in https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/pull/467
  🐛 key the cache by the canonical IP and skip stream values that are not IPs by @mathieuHa in https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/pull/454
  🔖 release v1.8.5 by @github-actions[bot] in https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/pull/469
@@ -180,7 +216,7 @@ There are 5 operating modes (CrowdsecMode) for this plugin:
 Full Changelog: https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/compare/v1.8.4...v1.8.5</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-23T19:46:13Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-24T19:44:55Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/maxlerebourg__crowdsec-bouncer-traefik-plugin.json">JSON</a></p></div>
 </main>
 
