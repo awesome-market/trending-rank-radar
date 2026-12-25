@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">📦 :octocat: GitHub Action for creating GitHub Releases</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,811</b></span><span class="rp-stat" title="forks">⑂ <b>647</b></span><span class="rp-stat" title="watchers">👁 <b>25</b></span><span class="rp-stat" title="prs">⑃ <b>514</b></span><span class="rp-stat" title="issues">● <b>390</b></span><span class="rp-stat" title="releases">▤ <b>48</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,811</b></span><span class="rp-stat" title="forks">⑂ <b>647</b></span><span class="rp-stat" title="watchers">👁 <b>25</b></span><span class="rp-stat" title="prs">⑃ <b>540</b></span><span class="rp-stat" title="issues">● <b>390</b></span><span class="rp-stat" title="releases">▤ <b>49</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/github-actions">github-actions</a><a class="rp-topic" href="https://github.com/topics/github-releases">github-releases</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2019-08-25</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/softprops/action-gh-release">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v3.1.0</span><a class="rp-dl-a" href="https://github.com/softprops/action-gh-release/releases/tag/v3.1.0">v3.1.0 ↓</a><span class="rp-dl-ver">3.1.0</span><span class="rp-dl-date">2026-12-19</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num up">+16</div><div class="rp-metric-label">Monthly</div></div><div class="rp-metric"><div class="rp-metric-num">5,811</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">647</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">514</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">390</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">48</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v3.1.1</span><a class="rp-dl-a" href="https://github.com/softprops/action-gh-release/releases/tag/v3.1.1">v3.1.1 ↓</a><span class="rp-dl-ver">3.1.1</span><span class="rp-dl-date">2026-12-25</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num up">+16</div><div class="rp-metric-label">Monthly</div></div><div class="rp-metric"><div class="rp-metric-num">5,811</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">647</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">25</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">540</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">390</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">49</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">📦 :octocat:
 
 
@@ -143,9 +143,16 @@ var _hmt = _hmt || [];
 
 
 - 🤸 Usage
+  - Workflows
+    - 1. Release when a tag is pushed
+    - 2. Build in parallel, publish from one job
+    - 3. Create a draft, publish it later
+    - 4. Publish to another repository
   - 🚥 Limit releases to pushes to tags
   - ⬆️ Uploading release assets
+  - Protect a published release
   - 📝 External release notes
+  - Rolling releases
   - 💅 Customizing
     - inputs
     - outputs
@@ -154,124 +161,104 @@ var _hmt = _hmt || [];
 
  🤸 Usage
 
- 🚥 Limit releases to pushes to tags
-
-Typically usage of this action involves adding a step to a build that
-is gated pushes to git tags. You may find step.if field helpful in accomplishing this
-as it maximizes the reuse value of your workflow for non-tag pushes.
+Copy the workflow that fits, replace its build step, then adjust it with the
+inputs. If a release already exists for the tag, the action updates it.
 
 v2.6.2 is the final v2 release and is no longer maintained or supported. It
 uses the Node 20 runtime deprecated by GitHub Actions.
 Upgrade to v3, which runs on Node 24. If a problem still reproduces on the
 latest v3, open a new issue with the exact action ref, workflow run URL,
-runner, and relevant logs.
+runner, and relevant logs. Report vulnerabilities as described in SECURITY.md.
 
-Below is a simple example of step.if tag gating
+ Workflows
 
-yaml
-name: Main
+ 1. Release when a tag is pushed
 
-on: push
+When: one job builds and publishes. The pushed tag becomes the release tag, and a new
+release is published only after its files are uploaded. A rerun replaces files with the same
+name and regenerates the notes.
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-      - name: Release
-        uses: softprops/action-gh-release@v3
-        if: github.ref_type == &#x27;tag&#x27;
-
-
-You can also use push config tag filter
+Permissions: contents: write.
 
 yaml
-name: Main
-
+name: Release
 on:
   push:
-    tags:
-      - &quot;v..&quot;
+    tags: [&quot;v..&quot;]
+permissions:
+  contents: write
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-      - name: Release
-        uses: softprops/action-gh-release@v3
+      - uses: actions/checkout@v7
+      - name: Build
+        run: mkdir -p dist &amp;&amp; echo &quot;$GITHUB_SHA&quot;  dist/Release.txt
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: dist/
+          fail_on_unmatched_files: true
+          generate_release_notes: true
 
 
- ⬆️ Uploading release assets
+ 2. Build in parallel, publish from one job
 
-You can configure a number of options for your
-GitHub release and all are optional.
+When: several jobs or runners build the files.
 
-A common case for GitHub releases is to upload your binary after its been validated and packaged.
-Use the with.files input to declare a newline-delimited list of glob expressions matching the files
-you wish to upload to GitHub releases. If you&#x27;d like you can just list the files by name directly.
-If a tag already has a GitHub release, the existing release will be updated with the release assets.
-
-Below is an example of uploading a single asset named Release.txt
+Permissions: contents: write for the publishing job only.
 
 yaml
-name: Main
-
-on: push
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v6
-      - name: Build
-        run: echo ${{ github.sha }}  Release.txt
-      - name: Test
-        run: cat Release.txt
-      - name: Release
-        uses: softprops/action-gh-release@v3
-        if: github.ref_type == &#x27;tag&#x27;
-        with:
-          files: Release.txt
-
-
-Below is an example of uploading more than one asset with a GitHub release
-
-yaml
-name: Main
-
-on: push
+name: Release
+on:
+  push:
+    tags: [&quot;v..&quot;]
+permissions:
+  contents: read
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Build
-        run: echo ${{ github.sha }}  Release.txt
-      - name: Test
-        run: cat Release.txt
-      - name: Release
-        uses: softprops/action-gh-release@v3
-        if: github.ref_type == &#x27;tag&#x27;
+        shell: bash
+        run: mkdir -p dist &amp;&amp; echo &quot;$GITHUB_SHA&quot;  &quot;dist/app-$RUNNER_OS.txt&quot;
+      - uses: actions/upload-artifact@v7
         with:
-          files: |
-            Release.txt
-            LICENSE
+          name: app-${{ matrix.os }}
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publish-release-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: dist/
+          fail_on_unmatched_files: true
 
 
- </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/20"><span class="rp-item-num">#20</span><span class="rp-item-title"> GitHub Releases requires a tag</span><span class="rp-item-extra">24 comments · 2019-09-19</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/79"><span class="rp-item-num">#79</span><span class="rp-item-title">Super confused by the glob</span><span class="rp-item-extra">18 comments · 2021-03-05</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/572"><span class="rp-item-num">#572</span><span class="rp-item-title">HELP: Action failing to publish release asset with: `Error: Resource not accessible by integration`</span><span class="rp-item-extra">11 comments · 2025-01-09</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/187"><span class="rp-item-num">#187</span><span class="rp-item-title">Please retry uploading when failed.</span><span class="rp-item-extra">11 comments · 2021-11-29</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/342"><span class="rp-item-num">#342</span><span class="rp-item-title">Artefacts not being uploaded to release</span><span class="rp-item-extra">10 comments · 2023-03-26</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/122"><span class="rp-item-num">#122</span><span class="rp-item-title">Support for Github Enterprise</span><span class="rp-item-extra">10 comments · 2021-07-21</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/171"><span class="rp-item-num">#171</span><span class="rp-item-title">Release time does not update</span><span class="rp-item-extra">9 comments · 2021-10-12</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/162"><span class="rp-item-num">#162</span><span class="rp-item-title">Add option to use annotated tag message as release notes</span><span class="rp-item-extra">9 comments · 2021-09-22</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/softprops/action-gh-release/releases"><b>v3.1.0</b> <span class="rp-rel-tag">v3.1.0</span> <span class="rp-item-extra">2026-12-19</span></a><pre class="rp-pre">v3.1.0 makes publishing safer: it checks every uploaded asset before a release goes live, never deletes an asset it cannot positively identify, and bounds how many existing assets are at risk while they are being replaced. It also adds three outputs for downstream steps. The Node 24 runtime and all input defaults are unchanged.
+Give every file a distinct name. Without merge-multiple: true, each of se</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/572"><span class="rp-item-num">#572</span><span class="rp-item-title">HELP: Action failing to publish release asset with: `Error: Resource not accessible by integration`</span><span class="rp-item-extra">11 comments · 2025-01-09</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/187"><span class="rp-item-num">#187</span><span class="rp-item-title">Please retry uploading when failed.</span><span class="rp-item-extra">11 comments · 2021-11-29</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/122"><span class="rp-item-num">#122</span><span class="rp-item-title">Support for Github Enterprise</span><span class="rp-item-extra">10 comments · 2021-07-21</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/231"><span class="rp-item-num">#231</span><span class="rp-item-title">updated: &#x27;softprops‘ is not a github verified creator</span><span class="rp-item-extra">6 comments · 2022-05-12</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/366"><span class="rp-item-num">#366</span><span class="rp-item-title">Getting 403 on this workflow</span><span class="rp-item-extra">4 comments · 2023-06-18</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/208"><span class="rp-item-num">#208</span><span class="rp-item-title">Support for multiple tags</span><span class="rp-item-extra">4 comments · 2022-02-13</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/74"><span class="rp-item-num">#74</span><span class="rp-item-title">Option to fail on existing tag</span><span class="rp-item-extra">4 comments · 2021-01-30</span></a><a class="rp-item" href="https://github.com/softprops/action-gh-release/issues/769"><span class="rp-item-num">#769</span><span class="rp-item-title">Enable immutable releases on this project</span><span class="rp-item-extra">3 comments · 2026-03-17</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/softprops/action-gh-release/releases"><b>v3.1.1</b> <span class="rp-rel-tag">v3.1.1</span> <span class="rp-item-extra">2026-12-25</span></a><pre class="rp-pre">This patch fixes regressions in 3.1.0. Reruns work again for files that GitHub renames, such as pkg_1.0~rc1.deb, app (1).zip or accented names, and an unclear response to the final publish request no longer fails a finished release.
 
- Before upgrading
+- Replace assets that GitHub renamed on upload, instead of failing with &quot;Ambiguous release asset&quot;. A label alone still never authorizes a deletion (923).
+- Fail before changing a release when two different files would get the same name on GitHub, for example app~1.zip and app.1.zip, or names that differ only in case. This includes a file already on the release, wh</pre></section>
 
-- Asset names must be unique. Two different local paths that would upload under the same release asset name (including after GitHub&#x27;s name normalization) now fail the step instead of letting the last upload win. Overlapping globs that select the same</pre></section>
 
-
-<p class="rp-meta">Snapshot: 2026-12-24T19:44:55Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/softprops__action-gh-release.json">JSON</a></p></div>
 </main>
 
