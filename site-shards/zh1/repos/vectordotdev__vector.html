@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vectordotdev/vector · GitHub Trending Rank Radar</title>
+<meta name="description" content="A high-performance observability data pipeline.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="vector, vectordotdev, vectordotdev/vector, github stars, github trending, star growth, star history, 开源项目, 星标增长, logs, metrics, observability, forwarder, events, stream-processing">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/vectordotdev__vector">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/vectordotdev__vector">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/vectordotdev__vector">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/vectordotdev__vector">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="vectordotdev/vector · GitHub Trending Rank Radar">
+<meta property="og:description" content="A high-performance observability data pipeline.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/vectordotdev__vector">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "vectordotdev/vector", "codeRepository": "https://github.com/vectordotdev/vector", "url": "https://zh1.zhuikan.com/repos/vectordotdev__vector", "description": "A high-performance observability data pipeline.", "author": {"@type": "Organization", "name": "vectordotdev", "url": "https://github.com/vectordotdev"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MPL-2.0.html", "programmingLanguage": "Rust", "dateCreated": "2018-08-27", "keywords": "logs,metrics,observability,forwarder,events,stream-processing,hacktoberfest,rust-lang,traces,pipelines"}</script>
+</head>
+<body data-repo="vectordotdev/vector" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">vectordotdev/vector</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="vectordotdev__vector"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/16866914?v=4&s=300" width="300" height="300" alt="vectordotdev avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">vector</div>
+      <a class="rp-side-owner" href="https://github.com/vectordotdev">vectordotdev</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/vectordotdev">vectordotdev</a>
+        <span class="rp-sep">/</span><span class="rp-name">vector</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">A high-performance observability data pipeline.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>23,213</b></span><span class="rp-stat" title="forks">⑂ <b>2,499</b></span><span class="rp-stat" title="watchers">👁 <b>197</b></span><span class="rp-stat" title="prs">⑃ <b>16,930</b></span><span class="rp-stat" title="issues">● <b>8,657</b></span><span class="rp-stat" title="releases">▤ <b>113</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/logs">logs</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/metrics">metrics</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/observability">observability</a><a class="rp-topic" href="https://github.com/topics/forwarder">forwarder</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/events">events</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/stream-processing">stream-processing</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/hacktoberfest">hacktoberfest</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/rust-lang">rust-lang</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">MPL-2.0</span><span class="rp-meta-bit">Created 2018-08-27</span><a class="rp-meta-bit rp-home" href="https://vector.dev" rel="noopener">vector.dev</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/vectordotdev/vector">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.64.0</span><a class="rp-dl-a" href="https://github.com/vectordotdev/vector/releases/tag/v0.64.0">v0.64.0 ↓</a><span class="rp-dl-ver">0.64.0</span><span class="rp-dl-date">2026-12-14</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+7</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">23,213</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">2,499</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">197</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">16,930</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">8,657</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">113</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Quickstart&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Docs&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Guides&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Integrations&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Chat&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Download&amp;nbsp;&amp;nbsp;&amp;bull;&amp;nbsp;&amp;nbsp;
+    Container Images
+  
+
+
+ What is Vector?
+
+Vector is a high-performance, end-to-end (agent &amp; aggregator) observability data
+pipeline that puts you in control of your observability data.
+[Collect][docs.sources], [transform][docs.transforms], and [route][docs.sinks]
+all your logs and metrics to any vendors you want today and any other
+vendors you may want tomorrow. Vector enables dramatic cost reduction, novel
+data enrichment, and data security where you need it, not where it is most
+convenient for your vendors. Vector is 100% open source. The complete source code
+and all features are publicly available.
+
+To get started, follow our [quickstart guide][docs.quickstart] or [install
+Vector][docs.installation].
+
+Vector is maintained by Datadog&#x27;s Community Open Source Engineering team.
+
+ Principles
+
+ Reliable - Built in [Rust][urls.rust], Vector&#x27;s primary design goal is reliability.
+ End-to-end - Deploys as an [agent][docs.rolesagent] or [aggregator][docs.rolesaggregator]. Vector is a complete platform.
+ Unified - Stable support for [logs][docs.data-model.log] and
+  [metrics][docs.data-model.metric] in one pipeline. Trace support is available
+  in selected components, including the [OpenTelemetry source][docs.sources.opentelemetry].
+  When building a trace pipeline, check each component&#x27;s supported event types and limitations.
+
+ Use cases
+
+ Reduce total observability costs.
+ Transition vendors without disrupting workflows.
+ Enhance data quality and improve insights.
+ Consolidate agents and eliminate agent fatigue.
+ Improve overall observability performance and reliability.
+
+ Community
+
+ Vector powers observability pipelines at [Atlassian][users.atlassian],
+  [Riot Games][users.riot_games], [Comcast][users.comcast],
+  [FanDuel][users.fanduel], [Zerodha][users.zerodha],
+  [Timescale][users.timescale], [Quad9][users.quad9],
+  [OpenAI][users.openai], [Anthropic][users.anthropic],
+  and [many more][urls.production_users].
+ [Contributors][urls.contributors]
+
+ Documentation
+
+All user documentation is available at vector.dev/docs.
+
+To build and verify a pipeline:
+
+1. [Develop a configuration][docs.quickstart] and transform events with [VRL][docs.reference.vrl].
+2. [Validate the configuration][docs.administration.validating] with vector validate.
+3. [Test transform behavior][docs.configuration.tests] with vector test.
+4. [Inspect a running pipeline][docs.guides.debugging] with vector top and vector tap.
+
+Other Resources:
+
+ [Vector Calendar][urls.vector_calendar]
+ Policies:
+   [Code of Conduct][urls.vector_code_of_conduct]
+   [Contributing][urls.vector_contributing_policy]
+   [Privacy][urls.vector_privacy_policy]
+   [Releases][urls.vector_releases_policy]
+   [Versioning][urls.vector_versioning_policy]
+   [Security][ur</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/12014"><span class="rp-item-num">#12014</span><span class="rp-item-title">Vector randomly stops shipping certain k8s logs</span><span class="rp-item-extra">73 comments · 2022-03-29</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/790"><span class="rp-item-num">#790</span><span class="rp-item-title">Who&#x27;s using Vector in production?</span><span class="rp-item-extra">55 comments · 2019-08-23</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/6863"><span class="rp-item-num">#6863</span><span class="rp-item-title">New `syslog` sink</span><span class="rp-item-extra">49 comments · 2021-03-23</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/21655"><span class="rp-item-num">#21655</span><span class="rp-item-title">Vector-agent hits OOM every hour</span><span class="rp-item-extra">40 comments · 2024-10-30</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/1772"><span class="rp-item-num">#1772</span><span class="rp-item-title">Support dead letter queue on sinks</span><span class="rp-item-extra">39 comments · 2020-02-11</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/4838"><span class="rp-item-num">#4838</span><span class="rp-item-title">Prepare a Grafana Dashboard for `internal_metrics` gathered via Prometheus</span><span class="rp-item-extra">28 comments · 2020-11-02</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/3014"><span class="rp-item-num">#3014</span><span class="rp-item-title">Officially list FreeBSD</span><span class="rp-item-extra">26 comments · 2020-07-10</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/issues/3567"><span class="rp-item-num">#3567</span><span class="rp-item-title">Should vector be maintaining open file handles to `ignore_older` files older than the cutoff?</span><span class="rp-item-extra">25 comments · 2020-08-25</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27607"><span class="rp-item-num">#27607</span><span class="rp-item-title">Proposal to simplify the complex overflow buffers API</span><span class="rp-item-extra">2 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27596"><span class="rp-item-num">#27596</span><span class="rp-item-title">Changes to Vector package hosting</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27261"><span class="rp-item-num">#27261</span><span class="rp-item-title">SSLKEYLOGFILE works for sinks but not sources?</span><span class="rp-item-extra">1 comments · 2026-11-18</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27220"><span class="rp-item-num">#27220</span><span class="rp-item-title">APT/YUM signing key changed (December 8)</span><span class="rp-item-extra">1 comments · 2026-11-16</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27202"><span class="rp-item-num">#27202</span><span class="rp-item-title">Contribution guidance for #26439: intended syslog max_length behavior across TCP and UDP</span><span class="rp-item-extra">1 comments · 2026-11-14</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/27004"><span class="rp-item-num">#27004</span><span class="rp-item-title">Vector seems to have memory leak</span><span class="rp-item-extra">2 comments · 2026-11-02</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/26919"><span class="rp-item-num">#26919</span><span class="rp-item-title">Vector &quot;hang&quot; consuming ALL memory and swap</span><span class="rp-item-extra">3 comments · 2026-10-28</span></a><a class="rp-item" href="https://github.com/vectordotdev/vector/discussions/26893"><span class="rp-item-num">#26893</span><span class="rp-item-title">How to alert on sources that never received events</span><span class="rp-item-extra">2 comments · 2026-10-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/vectordotdev/vector/releases"><b>v0.64.0</b> <span class="rp-rel-tag">v0.64.0</span> <span class="rp-item-extra">2026-12-14</span></a><pre class="rp-pre">The COSE team is happy to announce Vector 0.64.0! 🚀
+
+Vector is a lightweight, ultra-fast tool for building observability pipelines that puts you in control of your data.
+
+Thanks to the 23 contributors who made the 36 changes in this release:
+
+- 5 breaking changes
+- 3 new features
+- 5 enhancements
+- 5 performance improvements
+- 18 bug fixes
+
+Upgrading to 0.64? Read the upgrade guide.
+
+View the full release notes · See upcoming releases on the release calendar.</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/vectordotdev__vector.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jorgebucaran/fisher · GitHub Trending Rank Radar</title>
+<meta name="description" content="A plugin manager for Fish">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="fisher, jorgebucaran, jorgebucaran/fisher, github stars, github trending, star growth, star history, 开源项目, 星标增长, fish, plugin-manager, fish-plugin">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/jorgebucaran__fisher">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/jorgebucaran__fisher">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/jorgebucaran__fisher">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/jorgebucaran__fisher">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="jorgebucaran/fisher · GitHub Trending Rank Radar">
+<meta property="og:description" content="A plugin manager for Fish">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/jorgebucaran__fisher">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "jorgebucaran/fisher", "codeRepository": "https://github.com/jorgebucaran/fisher", "url": "https://zh1.zhuikan.com/repos/jorgebucaran__fisher", "description": "A plugin manager for Fish", "author": {"@type": "Organization", "name": "jorgebucaran", "url": "https://github.com/jorgebucaran"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "Shell", "dateCreated": "2015-09-24", "keywords": "fish,plugin-manager,fish-plugin"}</script>
+</head>
+<body data-repo="jorgebucaran/fisher" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">jorgebucaran/fisher</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="jorgebucaran__fisher"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/56996?u=e081b399e0403dd3fe569880d2370213ea84b33f&amp;v=4&s=300" width="300" height="300" alt="jorgebucaran avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">fisher</div>
+      <a class="rp-side-owner" href="https://github.com/jorgebucaran">jorgebucaran</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/jorgebucaran">jorgebucaran</a>
+        <span class="rp-sep">/</span><span class="rp-name">fisher</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">A plugin manager for Fish</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,490</b></span><span class="rp-stat" title="forks">⑂ <b>279</b></span><span class="rp-stat" title="watchers">👁 <b>205</b></span><span class="rp-stat" title="prs">⑃ <b>169</b></span><span class="rp-stat" title="issues">● <b>618</b></span><span class="rp-stat" title="releases">▤ <b>66</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/fish">fish</a><a class="rp-topic" href="https://github.com/topics/plugin-manager">plugin-manager</a><a class="rp-topic" href="https://github.com/topics/fish-plugin">fish-plugin</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Shell</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2015-09-24</span><a class="rp-meta-bit rp-home" href="https://git.io/fisher" rel="noopener">git.io/fisher</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/jorgebucaran/fisher">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">5.0.0</span><a class="rp-dl-a" href="https://github.com/jorgebucaran/fisher/releases/tag/5.0.0">5.0.0 ↓</a><span class="rp-dl-ver">5.0.0</span><span class="rp-dl-date">2026-12-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+19</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">9,490</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">279</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">205</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">169</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">618</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">66</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Fisher
+
+ A plugin manager for Fish, the friendly interactive shell.
+
+Fisher installs, updates and removes Fish plugins: functions, completions, key bindings, prompts and themes. It downloads plugins in parallel and installs them where Fish already looks for them. There&#x27;s nothing to configure and nothing added to your shell startup time. Fisher keeps your plugin list in a single file, so you can get Fish shipshape on a new machine with one command.
+
+ Bootstrap
+
+console
+curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source &amp;&amp; fisher install jorgebucaran/fisher
+
+
+ Using Fisher
+
+ Installing plugins
+
+Install a plugin from GitHub by its owner/repo.
+
+console
+fisher install jorgebucaran/nvm.fish
+
+
+To install from GitLab, Codeberg, SourceHut, or any Gitea or Forgejo server, put the host first: gitlab.com/owner/repo, codeberg.org/owner/repo, git.sr.ht/~owner/repo.
+
+To install a plugin from a subdirectory of a repository, add // and the path.
+
+console
+fisher install owner/monorepo//fish
+
+
+You can install a plugin from a local directory too.
+
+console
+fisher install ~/dotfiles/fish
+
+
+To install from a private repository, use a personal access token.
+
+ Pinning a version
+
+Without a version, you get the latest commit on the default branch. To pin a plugin to a version, add @ and a tag, branch or committish after its name. In a subdirectory path, the version goes last: owner/monorepo//fish@version.
+
+console
+fisher install IlanCosman/tide@v6
+
+
+You can have only one version of a plugin at a time. If you install another, it replaces the one you have.
+
+console
+fisher install IlanCosman/tide@v5
+
+
+To unpin a plugin, install it without a version.
+
+console
+fisher install IlanCosman/tide
+
+
+ Listing plugins
+
+list shows your installed plugins.
+
+console
+$ fisher list
+jorgebucaran/fisher
+jorgebucaran/nvm.fish
+owner/monorepo//fish
+~/dotfiles/fish
+IlanCosman/tide
+
+
+You can filter the list with a regular expression.
+
+console
+$ fisher list tide
+IlanCosman/tide
+
+
+ Updating plugins
+
+update gets the latest version of a plugin and replaces the one you have unless it&#x27;s already up to date.
+
+console
+fisher update jorgebucaran/nvm.fish
+
+
+A pinned plugin stays on its version when you update it. If that version is a branch, or a tag that its author moves, you get its newest commit. To change versions, install the one you want.
+
+Fisher is a plugin too. To update it:
+
+console
+fisher update jorgebucaran/fisher
+
+
+To update every plugin in your fish_plugins file, run fisher update with no arguments.
+
+ Removing plugins
+
+console
+fisher remove jorgebucaran/nvm.fish
+
+
+uninstall is another name for remove. To remove everything, Fisher included, run fisher list | fisher remove.
+
+ The fish_plugins file
+
+fish_plugins lists the plugins you want. You&#x27;ll find it at ~/.config/fish/fish_plugins.
+
+Each line is a plugin as you would type it after fisher install, with its version if it has one. If you pin every plugin to a commit, fish_plugins works as a lock file, </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/848"><span class="rp-item-num">#848</span><span class="rp-item-title">Use ETags to avoid downloading unchanged plugins on `fisher update`</span><span class="rp-item-extra">4 comments · 2026-12-22</span></a><a class="rp-item" href="https://github.com/jorgebucaran/fisher/issues/846"><span class="rp-item-num">#846</span><span class="rp-item-title">Fisher reports a successful install even when it cannot write `fisher_records`</span><span class="rp-item-extra">1 comments · 2026-12-22</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/jorgebucaran/fisher/releases"><b>5.0.0</b> <span class="rp-rel-tag">5.0.0</span> <span class="rp-item-extra">2026-12-21</span></a><pre class="rp-pre">Fisher 4 reinstalled plugins you already had, and updated plugins whether they changed or not, printing every file along the way. Fisher 5 installs only what&#x27;s missing, reinstalls only the plugins that actually changed, and prints one line per plugin, with the commit and any functions added or removed.
+
+console
+$ fisher update
+installed  PatrickF1/fzf.fish at 6a61369 (fzf_configure_bindings)
+updated    IlanCosman/tide@v6 from c4e3831 to 748a11d
+updated    jorgebucaran/autopair.fish from 20e5e3c to df53f48
+removed    owner/monorepo//fish at e86efb7 (mono)
+
+
+The other major difference </pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/jorgebucaran__fisher.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>

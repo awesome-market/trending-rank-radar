@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TypeScript · GitHub Trending Rank Radar</title>
+<meta name="description" content="TypeScript trending GitHub repos · Independent open-source GitHub trend radar — twice-daily snapshots, eleven boards, day/month/year replay, per-language and per-topic views.">
+<meta name="keywords" content="GitHub trending, GitHub ranking, GitHub 排行榜, 开源榜单, trending repos, star growth, star history, 星标增长, github stars, open data, github pages, github actions, 开源项目, open source rankings">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zhuikan.com/langs/typescript">
+<!-- bilingual content lives on ONE url — no per-lang alternates to declare -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="GitHub Trending Rank Radar" href="../feed.xml">
+<meta property="og:title" content="GitHub Trending Rank Radar">
+<meta property="og:description" content="GitHub 开源项目趋势榜单 · 每日双快照 · 十一榜单 · 历史回看 | Independent GitHub trend radar · twice-daily snapshots · 11 boards · bilingual">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhuikan.com/langs/typescript">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zhuikan.com/assets/og.png">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "GitHub Trending Rank Radar",
+      "alternateName": "GitHub 开源项目趋势榜单",
+      "url": "https://zhuikan.com/",
+      "description": "Independent open-source GitHub trend radar: daily/weekly/monthly star growth & rate boards, new-repo and all-time charts, browsable by day, month and year. 独立采集 GitHub 仓库数据的开源趋势榜单。",
+      "inLanguage": ["zh-CN", "en"],
+      "isAccessibleForFree": true,
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "publisher": {
+        "@type": "Organization",
+        "name": "awesome-market",
+        "url": "https://github.com/awesome-market"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "GitHub Trending Rankings Dataset",
+      "description": "Twice-daily snapshots of tracked GitHub repositories with stars, forks, watchers, issues, PRs and releases; precomputed daily/weekly/monthly/new/all-time leaderboard JSON.",
+      "url": "https://zhuikan.com/data/index.json",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-11-09/..",
+      "creator": {
+        "@type": "Organization",
+        "name": "awesome-market",
+        "url": "https://github.com/awesome-market"
+      },
+      "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://zhuikan.com/data/index.json"}
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6408076995478608"
+     crossorigin="anonymous"></script>
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/langs/typescript">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/langs/typescript">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/langs/typescript">
+</head>
+<body data-base="../" data-lang="typescript" data-lang-name="TypeScript">
+
+<a class="skip-link" href="#content" data-i18n="skip">Skip to rankings</a>
+
+<noscript>
+  <div style="max-width:760px;margin:64px auto;padding:0 24px;font-family:system-ui,sans-serif;line-height:1.7;color:#333">
+    <h1>GitHub Trending Rank Radar</h1>
+    <p>独立采集 GitHub 仓库数据的开源趋势榜单：新星榜、日 / 周 / 月飙升榜与增速榜、总榜，支持按日 / 月 / 年回看历史。每日两次快照（UTC 02:00 / 14:00），榜单由快照差值计算。</p>
+    <p>An independent open-source GitHub trending radar: new repos, daily / weekly / monthly star-growth and rate boards, an all-time chart, and day / month / year history — snapshots taken twice daily (UTC 02:00 &amp; 14:00).</p>
+    <p>Machine-readable open data:
+      <a href="https://api-site.zhuikan.com/data/index.json">api-site/data/index.json</a> ·
+      <a href="../llms.txt">llms.txt</a> ·
+      <a href="../sitemap.xml">sitemap.xml</a> ·
+      <a href="https://github.com/awesome-market/trending-rank-radar">Source on GitHub</a>
+    </p>
+    <p><strong>榜单交互需要启用 JavaScript。This site requires JavaScript for the interactive boards.</strong></p>
+  </div>
+</noscript>
+
+<!-- shared svg gradient defs for sparklines -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <a class="hero-brand brand-home" href="../">
+      <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+        <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+        <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+        <g class="radar-sweep">
+          <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+        </g>
+      </svg>
+      <div>
+        <h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1>
+        <p class="hero-sub" data-i18n="hero.sub">Independent GitHub trend rankings · twice-daily snapshots · 11 boards · day / month / year history</p>
+      </div>
+    </a>
+    <div class="hero-meta">
+      <div class="search-wrap" id="searchWrap">
+        <select id="searchScope" class="search-scope" data-i18n-aria="search.scope.aria" aria-label="Search scope">
+          <option value="repo" data-i18n="search.scope.repo">Repos</option>
+          <option value="news" data-i18n="search.scope.news">News</option>
+        </select>
+        <div class="search-box">
+          <svg class="search-ico" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"/></svg>
+          <input id="searchInput" class="search-input" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="search.ph.repo" placeholder="Search repos / authors / languages…" data-i18n-aria="search.ph.repo" aria-label="Search repos / authors / languages…" enterkeyhint="search">
+        </div>
+        <div class="search-drop" id="searchDrop" hidden></div>
+      </div>
+      <button id="langToggle" class="lang-btn" type="button" aria-label="切换到中文" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">中</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="Toggle dark/light theme" title="Toggle dark/light theme">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1 .75-.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06-1.06a.75.75 0 0 1 1.061 1.061l-1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.06l1.06-1.061a.75.75 0 0 1 1.061 1.061l-1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero-viz" id="heroViz" data-enter>
+    <div class="hv-copy">
+      <p class="hv-kicker" data-i18n="hv.kicker">Independent · Open Data</p>
+      <h2 class="hv-title" data-i18n="hv.title">Tracking every pulse of GitHub stars, independently</h2>
+      <p class="hv-sub" data-i18n="hv.sub">Two snapshots a day; growth computed from real diffs — not another mirror of the hot list.</p>
+      <a class="hv-cta" href="#boardTabs" data-i18n="hv.cta">Browse today\u2019s boards →</a>
+    </div>
+    <div class="hv-side">
+      <div class="hv-chart" id="hvChart" aria-hidden="true"></div>
+      <div class="hv-cap" id="hvCap"></div>
+    </div>
+  </section>
+
+  <div class="controls" id="controls">
+    <div class="ctrl-row">
+      <nav class="board-tabs" id="boardTabs" data-i18n-aria="boards.aria" aria-label="Boards"></nav>
+    </div>
+    <div class="ctrl-row ctrl-sub">
+      <div class="seg" id="periodSeg" role="tablist" data-i18n-aria="period.aria" aria-label="Time period">
+        <button data-period="day" class="seg-btn active" data-i18n="period.day">Day</button>
+        <button data-period="month" class="seg-btn" data-i18n="period.month">Month</button>
+        <button data-period="year" class="seg-btn" data-i18n="period.year">Year</button>
+      </div>
+      <label class="sf-label" for="selDate" data-i18n="date.label">Board date</label>
+      <select id="selDate" class="sel" data-i18n-aria="date.aria" aria-label="Date"></select>
+      <div class="star-filter" role="group" data-i18n-aria="star.range" aria-label="Star range">
+        <span class="sf-label" data-i18n="star.range">Star range</span>
+        <label class="sf-field"><span class="sf-in-label" data-i18n="min">Min</span>
+          <input id="minK" type="number" min="0" step="1" value="1" class="sf-input" data-i18n-aria="minK.aria" aria-label="Minimum stars (k)">
+        </label>
+        <span class="sf-sep">–</span>
+        <label class="sf-field"><span class="sf-in-label" data-i18n="max">Max</span>
+          <input id="maxK" type="number" min="0" step="1" value="500" class="sf-input" data-i18n-aria="maxK.aria" aria-label="Maximum stars (k)">
+        </label>
+        <span class="sf-unit">k</span>
+        <button id="applyFilter" class="sf-btn" data-i18n="apply">Apply</button>
+      </div>
+      <span class="window-info" id="windowInfo"></span>
+    </div>
+  </div>
+
+  <section id="content">
+    <div class="empty-state" id="emptyState" hidden>
+      <div class="empty-main">
+        <svg class="radar-big" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.4"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.3"/>
+          <g class="radar-sweep radar-sweep-lg">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <h2 data-i18n="empty.title">Rankings warming up</h2>
+        <p id="emptyText" data-i18n="empty.text">Snapshots are still accumulating; growth boards need at least 2 valid snapshot days.</p>
+        <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        <p class="progress-hint" id="progressHint"></p>
+        <div class="empty-actions" id="emptyActions"></div>
+      </div>
+      <div class="empty-preview" id="emptyPreview"></div>
+    </div>
+
+    <div id="podiumWrap"></div>
+    <div id="listWrap"><!--SSR--><p style="color:var(--muted,#8b949e);font-size:13px;margin:0 4px 10px">2026-12-26 · TypeScript · Daily Growth Top 50 · daily snapshot</p><div class="rank-list"><div class="rank-row" data-fn="stablyai/orca"><span class="row-rank top">1</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/stablyai__orca"><img src="https://avatars.githubusercontent.com/u/127256420?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/stablyai__orca"><span class="row-owner">stablyai</span><span class="row-sep">/</span><span class="row-repo">orca</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 214,090</span><span class="m" title="forks">⑂ 13,946</span><span class="m" title="watchers">👁 239</span><span class="m" title="issues">● 25,593</span><span class="m" title="prs">⑃ 56,824</span><span class="m" title="releases">▤ 1,093</span></div><div class="row-desc">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a><a class="row-tag" href="https://github.com/topics/ghostty">ghostty</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/terminal">terminal</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,936</div></div></div><div class="rank-row" data-fn="pingdotgg/t3code"><span class="row-rank top">2</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/pingdotgg__t3code"><img src="https://avatars.githubusercontent.com/u/89191727?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/pingdotgg__t3code"><span class="row-owner">pingdotgg</span><span class="row-sep">/</span><span class="row-repo">t3code</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 112,645</span><span class="m" title="forks">⑂ 18,543</span><span class="m" title="watchers">👁 160</span><span class="m" title="issues">● 15,289</span><span class="m" title="prs">⑃ 43,797</span><span class="m" title="releases">▤ 1,002</span></div><div class="row-desc">The best way to control Claude Code, Codex and more from any computer or phone</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-orchestration">agent-orchestration</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agents">agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/chatgpt">chatgpt</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,214</div></div></div><div class="rank-row" data-fn="VUILabsAI/Luna-Translator"><span class="row-rank top">3</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/VUILabsAI__Luna-Translator"><img src="https://avatars.githubusercontent.com/u/274213344?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/VUILabsAI__Luna-Translator"><span class="row-owner">VUILabsAI</span><span class="row-sep">/</span><span class="row-repo">Luna-Translator</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 8,147</span><span class="m" title="forks">⑂ 163</span><span class="m" title="watchers">👁 5</span><span class="m" title="issues">● 56</span><span class="m" title="prs">⑃ 150</span><span class="m" title="releases">▤ 13</span></div><div class="row-desc">The world&#x27;s fastest real-time speech-to-speech simultaneous interpreting product &amp; open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS &amp; Android (Luna API, OpenAI Realtime, Gemini Live).</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/live-captions">live-captions</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/live-translation">live-translation</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/real-time-translation">real-time-translation</a><a class="row-tag" href="https://github.com/topics/simultaneous-interpretation">simultaneous-interpretation</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,144</div></div></div><div class="rank-row" data-fn="future-agi/omega"><span class="row-rank">4</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/future-agi__omega"><img src="https://avatars.githubusercontent.com/u/147392366?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/future-agi__omega"><span class="row-owner">future-agi</span><span class="row-sep">/</span><span class="row-repo">omega</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 6,037</span><span class="m" title="forks">⑂ 133</span><span class="m" title="watchers">👁 4</span><span class="m" title="issues">● 30</span><span class="m" title="prs">⑃ 890</span><span class="m" title="releases">▤ 23</span></div><div class="row-desc">Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-framework">agent-framework</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/autonomous-agents">autonomous-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mcp">mcp</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,043</div></div></div><div class="rank-row" data-fn="thesysdev/openui"><span class="row-rank">5</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/thesysdev__openui"><img src="https://avatars.githubusercontent.com/u/155424887?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/thesysdev__openui"><span class="row-owner">thesysdev</span><span class="row-sep">/</span><span class="row-repo">openui</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 26,283</span><span class="m" title="forks">⑂ 1,726</span><span class="m" title="watchers">👁 75</span><span class="m" title="issues">● 276</span><span class="m" title="prs">⑃ 1,736</span><span class="m" title="releases">▤ 207</span></div><div class="row-desc">The Open Standard for Generative UI</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agents">agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/generative-ui">generative-ui</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,037</div></div></div><div class="rank-row" data-fn="morluto/rea"><span class="row-rank">6</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/morluto__rea"><img src="https://avatars.githubusercontent.com/u/76467478?u=8a96c1f808f07cd860147ae4b87750aec1437ee4&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/morluto__rea"><span class="row-owner">morluto</span><span class="row-sep">/</span><span class="row-repo">rea</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 510,700</span><span class="m" title="forks">⑂ 121,420</span><span class="m" title="watchers">👁 1,883</span><span class="m" title="issues">● 5,326</span><span class="m" title="prs">⑃ 18,766</span><span class="m" title="releases">▤ 45</span></div><div class="row-desc">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/cli">cli</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mcp">mcp</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/dsh-plugin">dsh-plugin</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+889</div></div></div><div class="rank-row" data-fn="Leonxlnx/cinetic"><span class="row-rank">7</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Leonxlnx__cinetic"><img src="https://avatars.githubusercontent.com/u/219127460?u=756c535309425d086d735cbbb410de4fd9013a63&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Leonxlnx__cinetic"><span class="row-owner">Leonxlnx</span><span class="row-sep">/</span><span class="row-repo">cinetic</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 13,223</span><span class="m" title="forks">⑂ 820</span><span class="m" title="watchers">👁 23</span><span class="m" title="issues">● 9</span><span class="m" title="prs">⑃ 71</span><span class="m" title="releases">▤ 12</span></div><div class="row-desc">Cinematic launch films and motion design from code, directed by your coding agent.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-skills">claude-skills</a><a class="row-tag" href="https://github.com/topics/launch-video">launch-video</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+676</div></div></div><div class="rank-row" data-fn="PopostAI/popost"><span class="row-rank">8</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/PopostAI__popost"><img src="https://avatars.githubusercontent.com/u/357261964?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/PopostAI__popost"><span class="row-owner">PopostAI</span><span class="row-sep">/</span><span class="row-repo">popost</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 11,357</span><span class="m" title="forks">⑂ 694</span><span class="m" title="watchers">👁 114</span><span class="m" title="issues">● 0</span><span class="m" title="prs">⑃ 55</span><span class="m" title="releases">▤ 1</span></div><div class="row-desc">Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-video">ai-video</a><a class="row-tag" href="https://github.com/topics/carousel-generator">carousel-generator</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+500</div></div></div><div class="rank-row" data-fn="deepseek-ai/deepseek-harness"><span class="row-rank">9</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/deepseek-ai__deepseek-harness"><img src="https://avatars.githubusercontent.com/u/148330874?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/deepseek-ai__deepseek-harness"><span class="row-owner">deepseek-ai</span><span class="row-sep">/</span><span class="row-repo">deepseek-harness</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 300,289</span><span class="m" title="forks">⑂ 37,856</span><span class="m" title="watchers">👁 1,224</span><span class="m" title="issues">● 0</span><span class="m" title="prs">⑃ 0</span><span class="m" title="releases">▤ 52</span></div><div class="row-desc">DeepSeek Harness: Everything is a Plugin.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/cordis">cordis</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/dsh">dsh</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/dsh-plugin">dsh-plugin</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+493</div></div></div><div class="rank-row" data-fn="heygen-com/hyperframes"><span class="row-rank">10</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/heygen-com__hyperframes"><img src="https://avatars.githubusercontent.com/u/65394575?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/heygen-com__hyperframes"><span class="row-owner">heygen-com</span><span class="row-sep">/</span><span class="row-repo">hyperframes</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 113,788</span><span class="m" title="forks">⑂ 10,773</span><span class="m" title="watchers">👁 253</span><span class="m" title="issues">● 881</span><span class="m" title="prs">⑃ 9,960</span><span class="m" title="releases">▤ 757</span></div><div class="row-desc">Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/animation">animation</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ffmpeg">ffmpeg</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gsap">gsap</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+430</div></div></div><div class="rank-row" data-fn="cheaper-inference/OmniRoute"><span class="row-rank">11</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/cheaper-inference__OmniRoute"><img src="https://avatars.githubusercontent.com/u/320819803?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/cheaper-inference__OmniRoute"><span class="row-owner">cheaper-inference</span><span class="row-sep">/</span><span class="row-repo">OmniRoute</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 96,517</span><span class="m" title="forks">⑂ 15,456</span><span class="m" title="watchers">👁 518</span><span class="m" title="issues">● 6,324</span><span class="m" title="prs">⑃ 17,007</span><span class="m" title="releases">▤ 286</span></div><div class="row-desc">~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/a2a">a2a</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-gateway">ai-gateway</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/anthropic">anthropic</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+395</div></div></div><div class="rank-row" data-fn="tashfeenahmed/freellmapi"><span class="row-rank">12</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/tashfeenahmed__freellmapi"><img src="https://avatars.githubusercontent.com/u/9307356?u=767af9ef0173d08641a20511cf920aa1fd9d7455&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/tashfeenahmed__freellmapi"><span class="row-owner">tashfeenahmed</span><span class="row-sep">/</span><span class="row-repo">freellmapi</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 68,973</span><span class="m" title="forks">⑂ 10,593</span><span class="m" title="watchers">👁 433</span><span class="m" title="issues">● 853</span><span class="m" title="prs">⑃ 1,708</span><span class="m" title="releases">▤ 137</span></div><div class="row-desc">10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+326</div></div></div><div class="rank-row" data-fn="meta/astryx"><span class="row-rank">13</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/meta__astryx"><img src="https://avatars.githubusercontent.com/u/69631?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/meta__astryx"><span class="row-owner">meta</span><span class="row-sep">/</span><span class="row-repo">astryx</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 37,584</span><span class="m" title="forks">⑂ 2,854</span><span class="m" title="watchers">👁 105</span><span class="m" title="issues">● 2,016</span><span class="m" title="prs">⑃ 13,555</span><span class="m" title="releases">▤ 72</span></div><div class="row-desc">An open source design system that&#x27;s fully customizable and agent ready</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+324</div></div></div><div class="rank-row" data-fn="ccch1mneyyy/dsh-TUI"><span class="row-rank">14</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/ccch1mneyyy__dsh-TUI"><img src="https://avatars.githubusercontent.com/u/268149062?u=6b8c7bba58214354b91e45e6cbbfae95ab85eabc&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/ccch1mneyyy__dsh-TUI"><span class="row-owner">ccch1mneyyy</span><span class="row-sep">/</span><span class="row-repo">dsh-TUI</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 9,757</span><span class="m" title="forks">⑂ 479</span><span class="m" title="watchers">👁 15</span><span class="m" title="issues">● 900</span><span class="m" title="prs">⑃ 1,241</span><span class="m" title="releases">▤ 46</span></div><div class="row-desc">DSH&#x27;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/coding-agent">coding-agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/deepseek">deepseek</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/deepseek-harness">deepseek-harness</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+321</div></div></div><div class="rank-row" data-fn="Ikaleio/dubias"><span class="row-rank">15</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Ikaleio__dubias"><img src="https://avatars.githubusercontent.com/u/48874489?u=57a71ec55652a7f0ab1661dd8bcfabc9b77b5908&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Ikaleio__dubias"><span class="row-owner">Ikaleio</span><span class="row-sep">/</span><span class="row-repo">dubias</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 7,584</span><span class="m" title="forks">⑂ 215</span><span class="m" title="watchers">👁 6</span><span class="m" title="issues">● 39</span><span class="m" title="prs">⑃ 42</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Model fingerprint detection with a shared Web and Bun CLI reference bank</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+268</div></div></div><div class="rank-row" data-fn="wide-trace/open-higgsfield"><span class="row-rank">16</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/wide-trace__open-higgsfield"><img src="https://avatars.githubusercontent.com/u/321257738?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/wide-trace__open-higgsfield"><span class="row-owner">wide-trace</span><span class="row-sep">/</span><span class="row-repo">open-higgsfield</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 13,009</span><span class="m" title="forks">⑂ 1,927</span><span class="m" title="watchers">👁 78</span><span class="m" title="issues">● 54</span><span class="m" title="prs">⑃ 16</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+251</div></div></div><div class="rank-row" data-fn="firecrawl/firecrawl"><span class="row-rank">17</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/firecrawl__firecrawl"><img src="https://avatars.githubusercontent.com/u/135057108?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/firecrawl__firecrawl"><span class="row-owner">firecrawl</span><span class="row-sep">/</span><span class="row-repo">firecrawl</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 223,967</span><span class="m" title="forks">⑂ 11,680</span><span class="m" title="watchers">👁 541</span><span class="m" title="issues">● 1,138</span><span class="m" title="prs">⑃ 5,302</span><span class="m" title="releases">▤ 35</span></div><div class="row-desc">Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/crawler">crawler</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/markdown">markdown</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/scraper">scraper</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+248</div></div></div><div class="rank-row" data-fn="diegosouzapw/OmniRoute"><span class="row-rank">18</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/diegosouzapw__OmniRoute"><img src="https://avatars.githubusercontent.com/u/320819803?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/diegosouzapw__OmniRoute"><span class="row-owner">diegosouzapw</span><span class="row-sep">/</span><span class="row-repo">OmniRoute</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 96,370</span><span class="m" title="forks">⑂ 15,435</span><span class="m" title="watchers">👁 518</span><span class="m" title="issues">● 6,324</span><span class="m" title="prs">⑃ 17,007</span><span class="m" title="releases">▤ 286</span></div><div class="row-desc">~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/a2a">a2a</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-gateway">ai-gateway</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/anthropic">anthropic</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+248</div></div></div><div class="rank-row" data-fn="facebook/astryx"><span class="row-rank">19</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/facebook__astryx"><img src="https://avatars.githubusercontent.com/u/69631?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/facebook__astryx"><span class="row-owner">facebook</span><span class="row-sep">/</span><span class="row-repo">astryx</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 37,497</span><span class="m" title="forks">⑂ 2,843</span><span class="m" title="watchers">👁 105</span><span class="m" title="issues">● 2,016</span><span class="m" title="prs">⑃ 13,555</span><span class="m" title="releases">▤ 72</span></div><div class="row-desc">An open source design system that&#x27;s fully customizable and agent ready</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+237</div></div></div><div class="rank-row" data-fn="paperclipai/paperclip"><span class="row-rank">20</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/paperclipai__paperclip"><img src="https://avatars.githubusercontent.com/u/264498616?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/paperclipai__paperclip"><span class="row-owner">paperclipai</span><span class="row-sep">/</span><span class="row-repo">paperclip</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 124,351</span><span class="m" title="forks">⑂ 20,759</span><span class="m" title="watchers">👁 547</span><span class="m" title="issues">● 6,263</span><span class="m" title="prs">⑃ 20,607</span><span class="m" title="releases">▤ 36</span></div><div class="row-desc">The open-source app everyone uses to manage agents at work</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-orchestration">agent-orchestration</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agentic-ai">agentic-ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/autonomous-agents">autonomous-agents</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+204</div></div></div><div class="rank-row" data-fn="immich-app/immich"><span class="row-rank">21</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/immich-app__immich"><img src="https://avatars.githubusercontent.com/u/109746326?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/immich-app__immich"><span class="row-owner">immich-app</span><span class="row-sep">/</span><span class="row-repo">immich</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 124,055</span><span class="m" title="forks">⑂ 8,088</span><span class="m" title="watchers">👁 421</span><span class="m" title="issues">● 10,032</span><span class="m" title="prs">⑃ 14,286</span><span class="m" title="releases">▤ 334</span></div><div class="row-desc">High performance self-hosted photo and video management solution.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://github.com/topics/backup-tool">backup-tool</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mobile-app">mobile-app</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/photo-gallery">photo-gallery</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/photos">photos</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+192</div></div></div><div class="rank-row" data-fn="arjun988/blender-skills"><span class="row-rank">22</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/arjun988__blender-skills"><img src="https://avatars.githubusercontent.com/u/95240136?u=32fb0e9ec5cd6f2e11d26c841be2457ad50b6a29&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/arjun988__blender-skills"><span class="row-owner">arjun988</span><span class="row-sep">/</span><span class="row-repo">blender-skills</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 9,586</span><span class="m" title="forks">⑂ 788</span><span class="m" title="watchers">👁 38</span><span class="m" title="issues">● 7</span><span class="m" title="prs">⑃ 9</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/3d-models">3d-models</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/blender">blender</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+189</div></div></div><div class="rank-row" data-fn="earendil-works/pi"><span class="row-rank">23</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/earendil-works__pi"><img src="https://avatars.githubusercontent.com/u/207902832?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/earendil-works__pi"><span class="row-owner">earendil-works</span><span class="row-sep">/</span><span class="row-repo">pi</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 129,751</span><span class="m" title="forks">⑂ 16,877</span><span class="m" title="watchers">👁 366</span><span class="m" title="issues">● 8,891</span><span class="m" title="prs">⑃ 4,279</span><span class="m" title="releases">▤ 287</span></div><div class="row-desc">AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+180</div></div></div><div class="rank-row" data-fn="cursor/plugins"><span class="row-rank">24</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/cursor__plugins"><img src="https://avatars.githubusercontent.com/u/126759922?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/cursor__plugins"><span class="row-owner">cursor</span><span class="row-sep">/</span><span class="row-repo">plugins</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 27,737</span><span class="m" title="forks">⑂ 3,045</span><span class="m" title="watchers">👁 119</span><span class="m" title="issues">● 815</span></div><div class="row-desc">Cursor plugin specification and official plugins</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+178</div></div></div><div class="rank-row" data-fn="nightly-labs/openbot"><span class="row-rank">25</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/nightly-labs__openbot"><img src="https://avatars.githubusercontent.com/u/367891429?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/nightly-labs__openbot"><span class="row-owner">nightly-labs</span><span class="row-sep">/</span><span class="row-repo">openbot</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 19,396</span><span class="m" title="forks">⑂ 1,924</span><span class="m" title="watchers">👁 44</span><span class="m" title="issues">● 28,772</span><span class="m" title="prs">⑃ 12,018</span><span class="m" title="releases">▤ 174</span></div><div class="row-desc">OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/bun">bun</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/electron">electron</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+173</div></div></div><div class="rank-row" data-fn="remotion-dev/remotion"><span class="row-rank">26</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/remotion-dev__remotion"><img src="https://avatars.githubusercontent.com/u/85344006?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/remotion-dev__remotion"><span class="row-owner">remotion-dev</span><span class="row-sep">/</span><span class="row-repo">remotion</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 81,501</span><span class="m" title="forks">⑂ 7,216</span><span class="m" title="watchers">👁 218</span><span class="m" title="issues">● 5,061</span><span class="m" title="prs">⑃ 9,534</span><span class="m" title="releases">▤ 710</span></div><div class="row-desc">🎥      Make videos programmatically with React</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/react">react</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/video">video</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/javascript">javascript</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+171</div></div></div><div class="rank-row" data-fn="anhao/ai-pose-gallery-zh"><span class="row-rank">27</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/anhao__ai-pose-gallery-zh"><img src="https://avatars.githubusercontent.com/u/9844218?u=aaa91e76bd688554ce105f4090216069ef0023c7&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/anhao__ai-pose-gallery-zh"><span class="row-owner">anhao</span><span class="row-sep">/</span><span class="row-repo">ai-pose-gallery-zh</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 11,214</span><span class="m" title="forks">⑂ 2,892</span><span class="m" title="watchers">👁 28</span><span class="m" title="issues">● 35</span><span class="m" title="prs">⑃ 47</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-art">ai-art</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/chinese">chinese</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cloudflare-pages">cloudflare-pages</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gallery">gallery</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+171</div></div></div><div class="rank-row" data-fn="ChromeDevTools/chrome-devtools-mcp"><span class="row-rank">28</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/ChromeDevTools__chrome-devtools-mcp"><img src="https://avatars.githubusercontent.com/u/11260967?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/ChromeDevTools__chrome-devtools-mcp"><span class="row-owner">ChromeDevTools</span><span class="row-sep">/</span><span class="row-repo">chrome-devtools-mcp</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 64,712</span><span class="m" title="forks">⑂ 4,592</span><span class="m" title="watchers">👁 251</span><span class="m" title="issues">● 762</span><span class="m" title="prs">⑃ 2,329</span><span class="m" title="releases">▤ 69</span></div><div class="row-desc">Chrome DevTools for coding agents</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/mcp-server">mcp-server</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/puppeteer">puppeteer</a><a class="row-tag" href="https://github.com/topics/chrome-devtools">chrome-devtools</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/browser">browser</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+150</div></div></div><div class="rank-row" data-fn="twobirdsfly/Hentai-Park"><span class="row-rank">29</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/twobirdsfly__Hentai-Park"><img src="https://avatars.githubusercontent.com/u/96719161?u=1a438dfe996e51a57c1fc820a145b8af79d084e5&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/twobirdsfly__Hentai-Park"><span class="row-owner">twobirdsfly</span><span class="row-sep">/</span><span class="row-repo">Hentai-Park</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 25,348</span><span class="m" title="forks">⑂ 2,444</span><span class="m" title="watchers">👁 65</span><span class="m" title="issues">● 170</span><span class="m" title="prs">⑃ 103</span><span class="m" title="releases">▤ 93</span></div><div class="row-desc">跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+148</div></div></div><div class="rank-row" data-fn="LodyAI/Lody"><span class="row-rank">30</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/LodyAI__Lody"><img src="https://avatars.githubusercontent.com/u/272439005?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/LodyAI__Lody"><span class="row-owner">LodyAI</span><span class="row-sep">/</span><span class="row-repo">Lody</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 2,156</span><span class="m" title="forks">⑂ 242</span><span class="m" title="watchers">👁 6</span><span class="m" title="issues">● 617</span><span class="m" title="prs">⑃ 4,603</span><span class="m" title="releases">▤ 69</span></div><div class="row-desc">Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity &amp; ACP coding agents on desktop &amp; mobile — parallel Git worktrees, local-first sync, and team session sharing.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agentic-workflow">agentic-workflow</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/coding-agent">coding-agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/collaboration">collaboration</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+145</div></div></div><div class="rank-row" data-fn="backnotprop/pstack"><span class="row-rank">31</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/backnotprop__pstack"><img src="https://avatars.githubusercontent.com/u/7244317?u=ca99a5717dd0ce83ad6e9f39a00489f84e501fbe&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/backnotprop__pstack"><span class="row-owner">backnotprop</span><span class="row-sep">/</span><span class="row-repo">pstack</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 9,276</span><span class="m" title="forks">⑂ 636</span><span class="m" title="watchers">👁 40</span><span class="m" title="issues">● 9</span><span class="m" title="prs">⑃ 25</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agentskills">agentskills</a><a class="row-tag" href="https://github.com/topics/pstack">pstack</a><a class="row-tag" href="https://github.com/topics/pstack-claude">pstack-claude</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/skills">skills</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+143</div></div></div><div class="rank-row" data-fn="PurpleDoubleD/locally-uncensored"><span class="row-rank">32</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/PurpleDoubleD__locally-uncensored"><img src="https://avatars.githubusercontent.com/u/224399100?u=fe3066836d6caed0375cdb2fe61a6f2499224af3&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/PurpleDoubleD__locally-uncensored"><span class="row-owner">PurpleDoubleD</span><span class="row-sep">/</span><span class="row-repo">locally-uncensored</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 10,385</span><span class="m" title="forks">⑂ 1,328</span><span class="m" title="watchers">👁 81</span><span class="m" title="issues">● 191</span><span class="m" title="prs">⑃ 120</span><span class="m" title="releases">▤ 81</span></div><div class="row-desc">The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-chat">ai-chat</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/image-generation">image-generation</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/llm">llm</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/local-ai">local-ai</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+138</div></div></div><div class="rank-row" data-fn="garrytan/gstack"><span class="row-rank">33</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/garrytan__gstack"><img src="https://avatars.githubusercontent.com/u/19957?u=d95c4a92ff27aea2b16949b1a31b434c61b64453&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/garrytan__gstack"><span class="row-owner">garrytan</span><span class="row-sep">/</span><span class="row-repo">gstack</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 145,787</span><span class="m" title="forks">⑂ 21,524</span><span class="m" title="watchers">👁 760</span><span class="m" title="issues">● 1,431</span><span class="m" title="prs">⑃ 4,397</span><span class="m" title="releases">▤ 45</span></div><div class="row-desc">Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/code-review">code-review</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+134</div></div></div><div class="rank-row" data-fn="apify/apify-mcp-server"><span class="row-rank">34</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/apify__apify-mcp-server"><img src="https://avatars.githubusercontent.com/u/24586296?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/apify__apify-mcp-server"><span class="row-owner">apify</span><span class="row-sep">/</span><span class="row-repo">apify-mcp-server</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 22,474</span><span class="m" title="forks">⑂ 575</span><span class="m" title="watchers">👁 53</span><span class="m" title="issues">● 850</span><span class="m" title="prs">⑃ 1,230</span><span class="m" title="releases">▤ 207</span></div><div class="row-desc">The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agents">agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mcp">mcp</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mcp-server">mcp-server</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+126</div></div></div><div class="rank-row" data-fn="netease-youdao/LobsterAI"><span class="row-rank">35</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/netease-youdao__LobsterAI"><img src="https://avatars.githubusercontent.com/u/3909232?u=7ce4aa36eb20b8f2076d25a98aead8932d76ef36&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/netease-youdao__LobsterAI"><span class="row-owner">netease-youdao</span><span class="row-sep">/</span><span class="row-repo">LobsterAI</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 7,003</span><span class="m" title="forks">⑂ 1,086</span><span class="m" title="watchers">👁 39</span><span class="m" title="issues">● 777</span><span class="m" title="prs">⑃ 2,775</span><span class="m" title="releases">▤ 91</span></div><div class="row-desc">Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser &amp; computer use, multi-agent, MCP, plugins &amp; scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram &amp; Discord.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-assistants">ai-assistants</a><a class="row-tag" href="https://github.com/topics/automations">automations</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/autonomous-agents">autonomous-agents-</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+124</div></div></div><div class="rank-row" data-fn="awslabs/aidlc-workflows"><span class="row-rank">36</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/awslabs__aidlc-workflows"><img src="https://avatars.githubusercontent.com/u/3299148?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/awslabs__aidlc-workflows"><span class="row-owner">awslabs</span><span class="row-sep">/</span><span class="row-repo">aidlc-workflows</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 7,470</span><span class="m" title="forks">⑂ 1,301</span><span class="m" title="watchers">👁 60</span><span class="m" title="issues">● 1,382</span><span class="m" title="prs">⑃ 3,300</span><span class="m" title="releases">▤ 115</span></div><div class="row-desc">AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+121</div></div></div><div class="rank-row" data-fn="colbymchenry/codegraph"><span class="row-rank">37</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/colbymchenry__codegraph"><img src="https://avatars.githubusercontent.com/u/18431132?u=bf50150e17a50c5163406b5bd0f93c006f9efe64&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/colbymchenry__codegraph"><span class="row-owner">colbymchenry</span><span class="row-sep">/</span><span class="row-repo">codegraph</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 81,160</span><span class="m" title="forks">⑂ 5,416</span><span class="m" title="watchers">👁 174</span><span class="m" title="issues">● 1,162</span><span class="m" title="prs">⑃ 2,677</span><span class="m" title="releases">▤ 38</span></div><div class="row-desc">Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+120</div></div></div><div class="rank-row" data-fn="a2ui-project/a2ui"><span class="row-rank">38</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/a2ui-project__a2ui"><img src="https://avatars.githubusercontent.com/u/265316950?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/a2ui-project__a2ui"><span class="row-owner">a2ui-project</span><span class="row-sep">/</span><span class="row-repo">a2ui</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 20,491</span><span class="m" title="forks">⑂ 1,625</span><span class="m" title="watchers">👁 94</span><span class="m" title="issues">● 1,484</span><span class="m" title="prs">⑃ 3,203</span><span class="m" title="releases">▤ 46</span></div><div class="row-desc">Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://github.com/topics/a2ui">a2ui</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/generative-ui">generative-ui</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/angular">angular</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+116</div></div></div><div class="rank-row" data-fn="THU-MAIC/OpenMAIC"><span class="row-rank">39</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/THU-MAIC__OpenMAIC"><img src="https://avatars.githubusercontent.com/u/163809488?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/THU-MAIC__OpenMAIC"><span class="row-owner">THU-MAIC</span><span class="row-sep">/</span><span class="row-repo">OpenMAIC</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 49,167</span><span class="m" title="forks">⑂ 7,510</span><span class="m" title="watchers">👁 203</span><span class="m" title="issues">● 867</span><span class="m" title="prs">⑃ 1,842</span><span class="m" title="releases">▤ 35</span></div><div class="row-desc">Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+114</div></div></div><div class="rank-row" data-fn="FxEmbed/FxEmbed"><span class="row-rank">40</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/FxEmbed__FxEmbed"><img src="https://avatars.githubusercontent.com/u/109865441?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/FxEmbed__FxEmbed"><span class="row-owner">FxEmbed</span><span class="row-sep">/</span><span class="row-repo">FxEmbed</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 6,721</span><span class="m" title="forks">⑂ 374</span><span class="m" title="watchers">👁 28</span><span class="m" title="issues">● 334</span><span class="m" title="prs">⑃ 2,561</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+109</div></div></div><div class="rank-row" data-fn="amosblomqvist/learnharness"><span class="row-rank">41</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/amosblomqvist__learnharness"><img src="https://avatars.githubusercontent.com/u/255718537?u=882e85275e3e401db8c3db83a48b1de204ea680c&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/amosblomqvist__learnharness"><span class="row-owner">amosblomqvist</span><span class="row-sep">/</span><span class="row-repo">learnharness</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 19,267</span><span class="m" title="forks">⑂ 2,241</span><span class="m" title="watchers">👁 49</span><span class="m" title="issues">● 609</span><span class="m" title="prs">⑃ 1,018</span><span class="m" title="releases">▤ 19</span></div><div class="row-desc">Agent harness for learning difficult things.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+107</div></div></div><div class="rank-row" data-fn="emilkowalski/sonner"><span class="row-rank">42</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/emilkowalski__sonner"><img src="https://avatars.githubusercontent.com/u/36730035?u=69c312e149b729bfdc20064326e7670730e599e4&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/emilkowalski__sonner"><span class="row-owner">emilkowalski</span><span class="row-sep">/</span><span class="row-repo">sonner</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 13,790</span><span class="m" title="forks">⑂ 542</span><span class="m" title="watchers">👁 19</span><span class="m" title="issues">● 451</span><span class="m" title="prs">⑃ 371</span><span class="m" title="releases">▤ 37</span></div><div class="row-desc">An opinionated toast component for React.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/react">react</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/toast">toast</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/notifications">notifications</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+106</div></div></div><div class="rank-row" data-fn="vercel-labs/skills"><span class="row-rank">43</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/vercel-labs__skills"><img src="https://avatars.githubusercontent.com/u/108547162?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/vercel-labs__skills"><span class="row-owner">vercel-labs</span><span class="row-sep">/</span><span class="row-repo">skills</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 45,062</span><span class="m" title="forks">⑂ 4,097</span><span class="m" title="watchers">👁 156</span><span class="m" title="issues">● 1,985</span><span class="m" title="prs">⑃ 1,318</span><span class="m" title="releases">▤ 62</span></div><div class="row-desc">The open agent skills tool - npx skills</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+105</div></div></div><div class="rank-row" data-fn="l0ng-ai/openidea"><span class="row-rank">44</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/l0ng-ai__openidea"><img src="https://avatars.githubusercontent.com/u/24760907?u=e3b20ae3fbdd1b369d53d06ed9c8de701e78b278&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/l0ng-ai__openidea"><span class="row-owner">l0ng-ai</span><span class="row-sep">/</span><span class="row-repo">openidea</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 17,215</span><span class="m" title="forks">⑂ 1,726</span><span class="m" title="watchers">👁 52</span><span class="m" title="issues">● 4,834</span><span class="m" title="prs">⑃ 9,074</span><span class="m" title="releases">▤ 75</span></div><div class="row-desc">Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/code-editor">code-editor</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cross-platform">cross-platform</a><a class="row-tag" href="https://github.com/topics/dap">dap</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/database-client">database-client</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+104</div></div></div><div class="rank-row" data-fn="nexu-io/open-design"><span class="row-rank">45</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/nexu-io__open-design"><img src="https://avatars.githubusercontent.com/u/263625318?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/nexu-io__open-design"><span class="row-owner">nexu-io</span><span class="row-sep">/</span><span class="row-repo">open-design</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 113,526</span><span class="m" title="forks">⑂ 12,692</span><span class="m" title="watchers">👁 313</span><span class="m" title="issues">● 2,492</span><span class="m" title="prs">⑃ 6,665</span><span class="m" title="releases">▤ 49</span></div><div class="row-desc">The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-design">ai-design</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/byok">byok</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/design-systems">design-systems</a><a class="row-tag" href="https://github.com/topics/claude-design">claude-design</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+102</div></div></div><div class="rank-row" data-fn="MiniMax-AI/minimax-code"><span class="row-rank">46</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/MiniMax-AI__minimax-code"><img src="https://avatars.githubusercontent.com/u/194880281?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/MiniMax-AI__minimax-code"><span class="row-owner">MiniMax-AI</span><span class="row-sep">/</span><span class="row-repo">minimax-code</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 4,139</span><span class="m" title="forks">⑂ 468</span><span class="m" title="watchers">👁 21</span><span class="m" title="issues">● 528</span><span class="m" title="prs">⑃ 213</span><span class="m" title="releases">▤ 18</span></div><div class="row-desc">MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/coding-agents">coding-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/harness">harness</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/minimax">minimax</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+101</div></div></div><div class="rank-row" data-fn="TauricResearch/TradingAgents"><span class="row-rank">47</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/TauricResearch__TradingAgents"><img src="https://avatars.githubusercontent.com/u/192884433?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/TauricResearch__TradingAgents"><span class="row-owner">TauricResearch</span><span class="row-sep">/</span><span class="row-repo">TradingAgents</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 127,354</span><span class="m" title="forks">⑂ 24,268</span><span class="m" title="watchers">👁 938</span><span class="m" title="issues">● 574</span><span class="m" title="prs">⑃ 1,155</span><span class="m" title="releases">▤ 20</span></div><div class="row-desc">TradingAgents: Towards Agentic Finance Research</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/finance">finance</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/llm">llm</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/multiagent">multiagent</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+99</div></div></div><div class="rank-row" data-fn="bilalgursen/liquid-glass"><span class="row-rank">48</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/bilalgursen__liquid-glass"><img src="https://avatars.githubusercontent.com/u/107859927?u=69acf2209863b97e300fc7bc3d37adb43daf312e&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/bilalgursen__liquid-glass"><span class="row-owner">bilalgursen</span><span class="row-sep">/</span><span class="row-repo">liquid-glass</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 8,119</span><span class="m" title="forks">⑂ 462</span><span class="m" title="watchers">👁 11</span><span class="m" title="issues">● 19</span><span class="m" title="prs">⑃ 169</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/liquid-glass">liquid-glass</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/react">react</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ui-components">ui-components</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/webgl">webgl</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+98</div></div></div><div class="rank-row" data-fn="margelo/nitro-ui"><span class="row-rank">49</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/margelo__nitro-ui"><img src="https://avatars.githubusercontent.com/u/91980534?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/margelo__nitro-ui"><span class="row-owner">margelo</span><span class="row-sep">/</span><span class="row-repo">nitro-ui</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 2,038</span><span class="m" title="forks">⑂ 81</span><span class="m" title="watchers">👁 2</span><span class="m" title="issues">● 330</span><span class="m" title="prs">⑃ 1,177</span><span class="m" title="releases">▤ 14</span></div><div class="row-desc">Build native iOS and Android apps with React and TypeScript.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/android">android</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ios">ios</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mobile">mobile</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/native">native</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+98</div></div></div><div class="rank-row" data-fn="Egonex-AI/Understand-Anything"><span class="row-rank">50</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Egonex-AI__Understand-Anything"><img src="https://avatars.githubusercontent.com/u/369397582?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Egonex-AI__Understand-Anything"><span class="row-owner">Egonex-AI</span><span class="row-sep">/</span><span class="row-repo">Understand-Anything</span></a></div><div class="row-meta"><span class="lang-tag">TypeScript</span><span class="m" title="stars">★ 97,644</span><span class="m" title="forks">⑂ 8,281</span><span class="m" title="watchers">👁 301</span><span class="m" title="issues">● 301</span><span class="m" title="prs">⑃ 543</span><span class="m" title="releases">▤ 12</span></div><div class="row-desc">Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-skills">claude-skills</a><a class="row-tag" href="https://github.com/topics/understandcode">understandcode</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+94</div></div></div></div><!--/SSR--></div>
+
+    <details class="month-detail" id="monthDetail">
+      <summary data-i18n="month.top10">Daily Top 10 summary this month</summary>
+      <div id="monthTop10"><!--SSRMT--><!--/SSRMT--></div>
+    </details>
+  </section>
+
+  <section id="yearWrap">
+    <h2 class="section-title" data-i18n="year.entry">Monthly boards</h2>
+    <div class="month-grid" id="monthGrid"><!--SSRMG--><!--/SSRMG--></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">Source: independently collected via the GitHub API · boards computed from snapshot diffs · for reference only</p>
+    <p class="footer-sub" data-i18n="foot.line2">New / All-Time boards rank within our tracked set · rate = growth ÷ star base at window start</p>
+    <p class="footer-tag" data-i18n="foot.tag">GitHub Trending Rank Radar — an independent open-source GitHub trending radar</p>
+    <p class="footer-copy" data-i18n="foot.copy">© GitHub Trending Rank Radar</p>
+  </div>
+</footer>
+
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/app.js?v=a619634f"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>henjicc/say-it · GitHub Trending Rank Radar</title>
+<meta name="description" content="开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant &amp; subtitles">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="say-it, henjicc, henjicc/say-it, github stars, github trending, star growth, star history, 开源项目, 星标增长, ai, dictation, local-llm, rust, speech-to-text, subtitles">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/henjicc__say-it">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/henjicc__say-it">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/henjicc__say-it">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/henjicc__say-it">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="henjicc/say-it · GitHub Trending Rank Radar">
+<meta property="og:description" content="开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant &amp; subtitles">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/henjicc__say-it">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "henjicc/say-it", "codeRepository": "https://github.com/henjicc/say-it", "url": "https://zh1.zhuikan.com/repos/henjicc__say-it", "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles", "author": {"@type": "Organization", "name": "henjicc", "url": "https://github.com/henjicc"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/GPL-3.0.html", "programmingLanguage": "Rust", "dateCreated": "2026-07-01", "keywords": "ai,dictation,local-llm,rust,speech-to-text,subtitles,tauri,voice-typing,asr,chinese"}</script>
+</head>
+<body data-repo="henjicc/say-it" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">henjicc/say-it</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="henjicc__say-it"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/84775360?u=77364c685f67ac2aa3bb38ddf112217eec9bd95b&amp;v=4&s=300" width="300" height="300" alt="henjicc avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">say-it</div>
+      <a class="rp-side-owner" href="https://github.com/henjicc">henjicc</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/henjicc">henjicc</a>
+        <span class="rp-sep">/</span><span class="rp-name">say-it</span>
+      </h1>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#104</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#96</b></a></div>
+    </div>
+    <p class="rp-desc">开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant &amp; subtitles</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>689</b></span><span class="rp-stat" title="forks">⑂ <b>39</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>12</b></span><span class="rp-stat" title="issues">● <b>58</b></span><span class="rp-stat" title="releases">▤ <b>22</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/dictation">dictation</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/local-llm">local-llm</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/rust">rust</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/speech-to-text">speech-to-text</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/subtitles">subtitles</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/tauri">tauri</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/voice-typing">voice-typing</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-07-01</span><a class="rp-meta-bit rp-home" href="https://henjicc.com/t/sayit/" rel="noopener">henjicc.com/t/sayit/</a></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/henjicc/say-it">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">说吧! v2.2.12</span><a class="rp-dl-a" href="https://github.com/henjicc/say-it/releases/tag/v2.2.12">说吧!-2.2.12 ↓</a><span class="rp-dl-ver">2.2.12</span><span class="rp-dl-date">2026-12-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+19</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">689</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">39</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">12</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">58</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">说吧!
+
+  开源免费的全能 AI 语音工具 · 说了，就写好了
+
+  
+    简体中文 | English
+  
+
+  
+    访问官网 ·
+    立即下载 ·
+    核心功能 ·
+    模型与插件 ·
+    更新日志 ·
+    问题反馈
+  
+
+  
+  
+  
+  
+  
+
+  
+    
+  
+
+
+
+---
+
+说吧！ 是一款免费开源的桌面端 AI 语音工具。
+
+把语音听写与智能润色、晃鼠悬浮球、选区改写、智能助手、音视频字幕生成校对、实时双语字幕与会议记录集于一身——既可以完全离线使用本地模型，也可以随时接入主流在线模型，关掉主窗口后自动在托盘里安静待命。
+
+---
+
+ ✨ 核心功能
+
+- 开口即成文，自动去口误顺句式：按快捷键开口说话，自动识别并剔除口头语、补全标点，结合当前屏幕内容纠错后直接上屏。
+- 全本地语音识别 + 独家微调润色：
+  - 内置多款离线语音识别模型（Cohere Transcribe 2、Qwen3-ASR、Fun-ASR-Nano、SenseVoice 等），断网也能高精度识别。
+  - 配套基于通义千问（Qwen）微调的 SayIt-Polish 听写润色模型（轻量 / 均衡 / 旗舰三档），忠实整理口述内容，不胡编、不跑题。
+- 边说边整理，比在线润色更快：使用本地润色模型时，语音识别与润色整理同步推进，日常短句松手瞬间就能出字（
+  
+  
+
+
+
+  
+  
+
+
+---
+
+ 📥 下载与安装
+
+点击下方链接即可直接下载最新正式版安装包（无需跳转 Releases 页面），也可前往 官网 或 GitHub Releases 查看历史版本与校验文件：
+
+| 平台 | 适用环境 | 安装包 | 下载地址 |
+| --- | --- | --- | --- |
+| Windows | Windows 10 / 11（64 位） | SayIt-x64-setup.exe | 国内加速直链 · GitHub 直链 |
+| macOS | Apple 芯片 Mac（macOS 15.5+） | SayIt-arm64.dmg | 国内加速直链 · GitHub 直链 |
+
+ 安装说明
+
+- Windows：下载 .exe 安装包按向导安装即可。首次启动会自动进入配置引导，按电脑配置选择本地离线模型或在线模型。如遇 WebView 提示，请安装 Microsoft Edge WebView2 Runtime。
+- macOS：将应用拖入「应用程序」文件夹。本项目为免费开源软件，采用开源免费 ad-hoc 签名（不含付费 Apple Developer 证书与公证）；首次打开如提示「无法验证开发者」，请前往「系统设置 → 隐私与安全性」底部点击「仍要打开」；如提示「已损坏，无法打开」或希望一步放行，请在终端执行：
+
+  bash
+  xattr -cr /Applications/说吧！.app
+  
+
+  随后按引导授予「辅助功能」「输入监控」「麦克风」以及（按需）「屏幕与系统音频录制」权限即可使用全部功能。
+
+---
+
+ 🧩 模型与插件扩展
+
+说吧！通过统一的 .sayit 扩展包格式同时承载离线本地模型包与 JavaScript 供应商插件：
+
+- 官方本地模型包：在专业模式「模型 → 本地模型」（或简易模式「设置 → 模型 → 本地模型」）一键下载（支持断点续传、暂停/取消与自动更新），下载后完全离线运行；完整模型清单与体积见 model-packs/RELEASE_NOTES.md。
+- JavaScript 供应商插件（API v5）：在专业模式「模型 → 插件」拖入或双击 .sayit 文件即可安装新的在线语音识别、翻译、OCR 或大模型供应商；所有插件均在 QuickJS 沙箱内运行，由 Rust 宿主强制校验清单、Ed25519 签名、主机白名单与凭据边界。
+- 用 AI Agent 自动适配新服务（推荐）：
+  - 直接下载完整插件开发 Skill 包（v1.1.0，含接口规范、连接器模板与一键校验签名脚本）：下载 adapt-sayit-provider-skill.zip
+  - 下载后发给你的 AI Agent（如 Antigravity、Codex、Claude Code 等），让它帮你安装 Skill 并自动适配想用的服务、产出可直接导入的 .sayit 文件。
+  - 仓库内已同步提供项目级 Skill（.agents/skills/、.codex/skills/、.claude/skills/）：SKILL.md · 插件接口规范
+
+---
+
+ 🚀 快速上手
+
+1. 首次引导：启动后按引导选择本地离线模型或配置常用在线服务，确认麦克风与听写快捷键。
+2. 听写与润色：在任意软件输入框按下快捷键（或晃动鼠标呼出悬浮球）直接开口说话，说完自动润色上屏。
+3. 选区改写与智能助手：框选一段文字说话即可原地改写/翻译；直接开口提问即可结合当前屏幕内容获得浮窗回答。
+4. 字幕校对与会议记录：简易模式下在「字幕工具」生成字幕、开启系统内录双语实时字幕或对照波形精修并导出 SRT / VTT，在「录音转写」录制会议并生成纪要；切换专业模式后还可在「字幕」「转写 → 会议 / 文件 / 识别」使用完整高级配置。
+
+---
+
+ 💻 系统要求
+
+| 项目 | 最低要求 | 推荐配置 |
+| --- | --- | --- |
+| 操作系统 | Windows 10 21H2+（64 位） / macOS 15.5+（Apple 芯片） | Windows 11 / macOS 15.5+（Apple 芯片） |
+| 内存 | 4 GB（仅在线模式） | 16 GB；本地润色模型建议 6 GB+ 独立显存或 16 GB 统一内存 |
+| 存储空间 | 300 MB（不含本地模型） | 2～6 GB（按需下载本地识别与润色模型） |
+| 硬件加速 | 普通麦克风 | 本地模型推理支持 Vulkan（Windows）与 Metal（macOS） |
+
+---
+
+ 🛠️ 开发与构建
+
+本项目基于 Tauri 2 + Rust + React 构建。
+
+ 环境要求
+
+- Node.js 22+（最低 18+）与 npm
+- Rust 稳定版工具链（2021 edition）
+- Windows 完整构建：安装 Vulkan SDK 并配置 VULKAN_SDK
+- macOS 完整构建：安装 Xcode Command Line Tools 与 brew install opus（构建 Apple 新语音引擎需 macOS 26 SDK）
+
+ 常用命令
+
+bash
+git clone https://github.com/henjicc/say-it.git
+cd say-it
+npm install
+
+ 桌面端开发与打包
+npm run tauri:dev       启动完整桌面应用（前端固定端口 5155）
+npm run ui:dev          仅启动主界面前端
+npm run tauri:build     构建安装包（输出至</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/henjicc/say-it/issues/42"><span class="rp-item-num">#42</span><span class="rp-item-title">[🐛问题 / Bug]: 意图识别功能，怎么使用呢？</span><span class="rp-item-extra">5 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/35"><span class="rp-item-num">#35</span><span class="rp-item-title">[🐛问题 / Bug]: 离线安装模型失败。</span><span class="rp-item-extra">4 comments · 2026-12-18</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/40"><span class="rp-item-num">#40</span><span class="rp-item-title">[🐛问题 / Bug]: 语音识别模型应该能使用自定义OpenAI接口</span><span class="rp-item-extra">3 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/31"><span class="rp-item-num">#31</span><span class="rp-item-title">[✨功能请求 / Feature Request]: 说话时，可以选择打开/关闭实时优化后的文字，感谢作者</span><span class="rp-item-extra">3 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/60"><span class="rp-item-num">#60</span><span class="rp-item-title">[✨功能请求 / Feature Request]: 没有看到标点符号，空格的规则</span><span class="rp-item-extra">2 comments · 2026-12-21</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/53"><span class="rp-item-num">#53</span><span class="rp-item-title">[✨功能请求 / Feature Request]: 希望能增加更多的可定制化快捷键功能。</span><span class="rp-item-extra">2 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/52"><span class="rp-item-num">#52</span><span class="rp-item-title">[✨功能请求 / Feature Request]:</span><span class="rp-item-extra">2 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/henjicc/say-it/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">[✨功能请求 / Feature Request]:</span><span class="rp-item-extra">2 comments · 2026-12-20</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/henjicc/say-it/releases"><b>说吧! v2.2.12</b> <span class="rp-rel-tag">v2.2.12</span> <span class="rp-item-extra">2026-12-21</span></a><pre class="rp-pre">立即下载
+
+| 平台 | 国内高速下载（CNB） | GitHub 下载 |
+| --- | --- | --- |
+| Windows（x64 安装包） | SayIt_2.2.12_x64-setup.exe | SayIt_2.2.12_x64-setup.exe |
+| macOS（Apple Silicon arm64） | SayIt_2.2.12_arm64.dmg | SayIt_2.2.12_arm64.dmg |
+
+ 提示：国内镜像保留最近两个正式版，历史旧版若失效请点击右侧 GitHub 下载。
+
+---
+
+ [2.2.12] - 2026-12-21
+
+ 听写预览、悬浮球与意图识别修复（含未上架的 v2.2.11 更新）
+
+- 新增听写实时预览位置与波形胶囊开关（专业模式「语音输入 → 基础 → 输出」，Windows 与 macOS 双端支持）：支持将预览框锚定在「屏幕底部」或「鼠标附近」（自动避让屏幕边缘、单次会话内锁定位置，并在 macOS 混合缩放多屏下按指针所属屏幕精准落屏），并可按需关闭底部音轨波形与处理中扫描胶囊、仅保留实时文字预览（55、57）。
+- 修复悬浮球语音输入频繁污染 Windows 剪贴板历史（Win+V）的问题：悬浮球确认目标窗口后改为与快捷键一致的剪贴板备份还原机制（逐字输入不再写入剪贴板），同时在粘贴无人读取兜底实体化时保留</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-26T08:29:29Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/henjicc__say-it.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>

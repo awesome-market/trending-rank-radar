@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>t8y2/motty · GitHub Trending Rank Radar</title>
+<meta name="description" content="SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="motty, t8y2, t8y2/motty, github stars, github trending, star growth, star history, 开源项目, 星标增长, golang, native, rdp, sftp, ssh, terminal">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/t8y2__motty">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/t8y2__motty">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/t8y2__motty">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/t8y2__motty">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="t8y2/motty · GitHub Trending Rank Radar">
+<meta property="og:description" content="SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/t8y2__motty">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "t8y2/motty", "codeRepository": "https://github.com/t8y2/motty", "url": "https://zh1.zhuikan.com/repos/t8y2__motty", "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.", "author": {"@type": "Organization", "name": "t8y2", "url": "https://github.com/t8y2"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/Apache-2.0.html", "programmingLanguage": "Go", "dateCreated": "2026-10-22", "keywords": "golang,native,rdp,sftp,ssh,terminal,vnc,ai-assistant,port-forwarding,ssh-client"}</script>
+</head>
+<body data-repo="t8y2/motty" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">t8y2/motty</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="t8y2__motty"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/77960507?u=8d7722cf86341f838611cfe5a3f6c65a48893035&amp;v=4&s=300" width="300" height="300" alt="t8y2 avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">motty</div>
+      <a class="rp-side-owner" href="https://github.com/t8y2">t8y2</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/t8y2">t8y2</a>
+        <span class="rp-sep">/</span><span class="rp-name">motty</span>
+      </h1>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#174</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#160</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#106</b></a></div>
+    </div>
+    <p class="rp-desc">SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,630</b></span><span class="rp-stat" title="forks">⑂ <b>532</b></span><span class="rp-stat" title="watchers">👁 <b>11</b></span><span class="rp-stat" title="prs">⑃ <b>1,338</b></span><span class="rp-stat" title="issues">● <b>2,804</b></span><span class="rp-stat" title="releases">▤ <b>140</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/golang">golang</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/native">native</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/rdp">rdp</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/sftp">sftp</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ssh">ssh</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/terminal">terminal</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/vnc">vnc</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-assistant">ai-assistant</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2026-10-22</span><a class="rp-meta-bit rp-home" href="https://motty.page" rel="noopener">motty.page</a></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">TA的项目</div><div class="rp-same-row"><a class="rp-same-link" href="https://zh1.zhuikan.com/repos/t8y2__dbx"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/77960507?u=8d7722cf86341f838611cfe5a3f6c65a48893035&amp;v=4" alt="" loading="lazy">dbx</a></div></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/t8y2/motty">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Motty v0.5.8</span><a class="rp-dl-a" href="https://github.com/t8y2/motty/releases/tag/v0.5.8">Motty-0.5.8 ↓</a><span class="rp-dl-ver">0.5.8</span><span class="rp-dl-date">2026-12-25</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+56</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+800</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">5,630</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">532</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">11</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1,338</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">2,804</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">140</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">English | 简体中文 | 日本語
+
+  
+    
+    
+    
+    
+    
+  
+
+  
+    
+    
+    
+  
+
+  
+    
+  
+  一次真实会话：文件面板、跟随部署日志的 shell，以及读着同一个终端的助手。
+
+
+Motty 是一个桌面 SSH 客户端。终端、SFTP 面板、端口转发、远程桌面和 AI 助手
+放在同一个窗口里，一次会话既不用另开文件工具，也不用开浏览器标签页看屏幕。
+浏览器版也可以跑在 Docker 镜像里，适合 NAS、无头服务器，或不想装桌面应用的机器。
+
+完整文档在 ；本文件讲项目本身、安装包和怎么构建。
+
+ 赞助商
+
+
+  
+    
+      
+    
+    
+      无限星河AI（Infistar）把 Claude、GPT、Gemini、Grok、DeepSeek 等 200 多个模型放在一个 Key 后面：
+      官方渠道、100% 官方纯血模型，低至官方 0.1 折；上千线路自动切换，100+ 顶级开源项目推荐。
+      Motty 用户通过这个链接注册直接送 ¥5，在「设置 → AI 助手 → 添加服务商」里选「无限星河AI（Infistar）」即可使用。
+      访问 Infistar
+    
+  
+
+
+ 截图
+
+
+  
+    
+      
+    
+    
+      
+    
+  
+  
+    
+      
+    
+    
+      
+    
+  
+  
+    
+      
+    
+    
+      
+    
+  
+  
+    
+      
+    
+    
+      
+    
+  
+
+
+ 为什么选择 Motty？
+
+
+  
+    
+      主机管理得住。分组、标签、颜色和图标，可以从 OpenSSH
+      config、PuTTY、MobaXterm 等十五种来源导入。密码进 AES-256-GCM 保险库，
+      密钥放在系统密钥存储里。
+    
+    
+      会话看得见。分屏之后，在占用 CPU 的那个 shell 旁边直接
+      读这台机器的 CPU、内存、磁盘和网络。
+    
+  
+  
+    
+      需要时也有画面。VNC 和 RDP 都能连，服务器只监听自己的
+      回环地址时，还可以借一台 SSH 主机穿过去。
+    
+    
+      隧道看得见。本地、远程、SOCKS5、HTTP CONNECT 和远程 SOCKS5 规则默认只绑定
+      回环地址（监听地址按设备单独设置），显式保存、显式启动；隧道随拥有它的 SSH 标签页一起停止。
+    
+  
+
+
+键盘优先。标签、分屏、SFTP、转发和助手都是命令面板里的命令，鼠标是可选项。
+对边界说实话：docs/remote-desktop.md 列出 VNC 和
+RDP 目前做不到什么，发布说明也会写清楚哪些平台在真实硬件上验证过。
+没有统计上报。桌面版默认会访问 dl.motty.page 检查更新。
+你可以在「设置  关于」中关闭「自动检查」。
+
+ 安装
+
+从 Releases 下载对应平台的包：
+
+| 平台 | 包 |
+| --- | --- |
+| macOS（arm64、amd64） | .dmg、.zip |
+| Windows（amd64、arm64） | 安装程序、便携版 zip（数据保存在 motty.exe 旁的 motty-data） |
+| Linux（amd64、arm64） | .deb、.rpm、.tar.gz、.AppImage |
+| Docker（amd64、arm64） | 浏览器版：t8y2/motty-web、ghcr.io/t8y2/motty（见 Docker） |
+
+Windows 安装包需要 Windows 8 或 Windows Server 2012 及更高版本；本地终端需要 Windows 10 1809 及更高版本。
+
+macOS 包在发布带证书时签名并公证，Windows 包在配置证书时签名；Linux 包不签名。
+AUR 暂不提供。
+
+ Docker
+
+浏览器版可以运行在容器里，由容器在 8090 端口提供页面，适合 NAS、无头服务器，
+或不想装桌面应用的机器。镜像同时发布 linux/amd64 和 linux/arm64：Docker Hub
+上是 t8y2/motty-web，GitHub Container Registry 上是 ghcr.io/t8y2/motty。
+
+sh
+docker run -d --name motty \
+  -p 8090:8090 \
+  -e MOTTY_PASSWORD=&#x27;change-me&#x27; \
+  -v motty-data:/data \
+  t8y2/motty-web:latest
+
+
+打开 http://localhost:8090，登录后即可在浏览器中使用工作台。容器保存的
+所有数据都在 /data 卷里。对外提供前请在前面加 TLS，并设置
+MOTTY_SECURE_COOKIES=1。Docker Compose 示例、参数和限制见
+Docker。
+
+用 Docker Compose 时，password要写成映射形式；列表写法
+- MOTTY_PASSWORD=&#x27;change-me&#x27; 里的引号会算进值里。把宿主机目录挂到
+/data 时，目录属主需为镜像运行使用的 uid 1000（chown -R 1000:1000）。
+
+ 包管理器
+
+sh
+brew install --cask motty
+
+
+powershell
+scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket
+scoop install t8y2/motty
+
+
+cask 安装的是已公证的磁盘映像，并标记为自行更新，安装后的副本会原地升级。自行解压的
+Windows 便携版在有签名更新时也可原地升级，并保留 motty-data。旧版便携版需要先手动
+替换一次 ZIP 中的 motty.exe 才能使用应用内更新。Scoop 安装的也是便携版，但其版本
+目录由 Scoop 管理：motty-data 会在版本间保留，升级走 scoop update motty。
+
+ 快速开始
+
+1. 打开 Hosts，选择 New host。
+2. 填写名称、地址和账号。
+3. 选择认证方式：运行中的 agent、私钥文件或密码。
+4. 连接，核对服务器的主机密钥指纹；可以只信任本次或保存。
+5. 标签页打开登录 shell。服务器要求一次性验证码时会自动多出一个字段。
+
+命令面板在 macOS 上是 Command+Shift+P，其他系统是
+Control+Shift+P。默认快捷键 macOS 用 Command，Windows/Linux 用 Control，
+全部可以在设置里修改。
+
+Windows 下可在 设置 → 终端 → 本地 Shell（“行内建议”</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/t8y2/motty/issues/3488"><span class="rp-item-num">#3488</span><span class="rp-item-title">使用奇安信堡垒机如何自动输入令牌</span><span class="rp-item-extra">22 comments · 2026-12-18</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/2053"><span class="rp-item-num">#2053</span><span class="rp-item-title">基于堡垒机  SFTP 文件无法上传</span><span class="rp-item-extra">22 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/3648"><span class="rp-item-num">#3648</span><span class="rp-item-title">[Feature] 在 SSH 主机里统一配置动态验证码和堡垒机登录步骤</span><span class="rp-item-extra">13 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/467"><span class="rp-item-num">#467</span><span class="rp-item-title">打开多个窗口，显示的标签没办法直观显示出来</span><span class="rp-item-extra">9 comments · 2026-11-04</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/3764"><span class="rp-item-num">#3764</span><span class="rp-item-title">[RPD]v0.4.99RDP还有一些不明显的浅紫色色块, 整个画面显的很脏 0.4.90修复后又出现</span><span class="rp-item-extra">7 comments · 2026-12-21</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/1793"><span class="rp-item-num">#1793</span><span class="rp-item-title">AI助手 中，滚动条点不到</span><span class="rp-item-extra">7 comments · 2026-11-28</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/2739"><span class="rp-item-num">#2739</span><span class="rp-item-title">使用docker logs查看实时日志，运行一段时间后程序崩溃卡死</span><span class="rp-item-extra">6 comments · 2026-12-10</span></a><a class="rp-item" href="https://github.com/t8y2/motty/issues/2536"><span class="rp-item-num">#2536</span><span class="rp-item-title">[Feature] tmux的多窗口系统集成到motty中的原生窗口操作逻辑（windterm有类似功能，特别好用）</span><span class="rp-item-extra">6 comments · 2026-12-07</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/t8y2/motty/releases"><b>Motty v0.5.8</b> <span class="rp-rel-tag">v0.5.8</span> <span class="rp-item-extra">2026-12-25</span></a><pre class="rp-pre">新功能
+
+- AI 助手支持编辑已发送的问题后重新发送；发送修改会替换原回复并移除之后的对话，取消则恢复原输入。
+- AI 助手支持将已发送的问题回退到输入框重新编辑后发送；服务端已经执行的更改不会回滚。
+- 新建主机时直接进入主机表单，在左侧协议侧栏分组选择连接类型，并可按名称、别名或端口筛选；窄窗口下改为顶部下拉选择。
+- 检查更新时可在 Motty 内直接下载更新包；无法自行替换的副本会将安装包保存到你选择的目录并显示保存位置，下载失败可重试或打开发布页。
+- 跳板路由支持以网页链接为目标，经跳板打开的网页在独立 SSH 浏览器窗口中访问；路由停止后恢复为系统浏览器打开。
+
+ 改进
+
+- 未由安装程序安装的副本在检查更新时会明确提示通过原安装方式升级。
+
+ 修复
+
+- 修复复制终端会话后，原主机配置被编辑时复制出的终端丢失原账号授权的问题。
+- 修复 Ollama 模型关闭思考后仍继续思考的问题，并识别 Qwen3 系列推理模型。
+- 修复 AI 助手在 Ask 模式下调用被拦住的工具时没有提示切换到 Agent 模式的问题，改为给出切换请求并附上想执行的命令。
+- 修复 Windows 等设备在没有可用硬件 H.264 解码器时连接 RDP 远程桌面出现浅紫色块的问题，改用软件 H.264 解码；仍不可用时回退到无损位图编码。
+- 修复旧式终端输入模式下 Ctrl+Shif</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-26T08:29:29Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/t8y2__motty.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>

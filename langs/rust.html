@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rust · GitHub Trending Rank Radar</title>
+<meta name="description" content="Rust trending GitHub repos · Independent open-source GitHub trend radar — twice-daily snapshots, eleven boards, day/month/year replay, per-language and per-topic views.">
+<meta name="keywords" content="GitHub trending, GitHub ranking, GitHub 排行榜, 开源榜单, trending repos, star growth, star history, 星标增长, github stars, open data, github pages, github actions, 开源项目, open source rankings">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zhuikan.com/langs/rust">
+<!-- bilingual content lives on ONE url — no per-lang alternates to declare -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="GitHub Trending Rank Radar" href="../feed.xml">
+<meta property="og:title" content="GitHub Trending Rank Radar">
+<meta property="og:description" content="GitHub 开源项目趋势榜单 · 每日双快照 · 十一榜单 · 历史回看 | Independent GitHub trend radar · twice-daily snapshots · 11 boards · bilingual">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zhuikan.com/langs/rust">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://zhuikan.com/assets/og.png">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "GitHub Trending Rank Radar",
+      "alternateName": "GitHub 开源项目趋势榜单",
+      "url": "https://zhuikan.com/",
+      "description": "Independent open-source GitHub trend radar: daily/weekly/monthly star growth & rate boards, new-repo and all-time charts, browsable by day, month and year. 独立采集 GitHub 仓库数据的开源趋势榜单。",
+      "inLanguage": ["zh-CN", "en"],
+      "isAccessibleForFree": true,
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "publisher": {
+        "@type": "Organization",
+        "name": "awesome-market",
+        "url": "https://github.com/awesome-market"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "GitHub Trending Rankings Dataset",
+      "description": "Twice-daily snapshots of tracked GitHub repositories with stars, forks, watchers, issues, PRs and releases; precomputed daily/weekly/monthly/new/all-time leaderboard JSON.",
+      "url": "https://zhuikan.com/data/index.json",
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-11-09/..",
+      "creator": {
+        "@type": "Organization",
+        "name": "awesome-market",
+        "url": "https://github.com/awesome-market"
+      },
+      "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://zhuikan.com/data/index.json"}
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6408076995478608"
+     crossorigin="anonymous"></script>
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/">
+
+    <link rel="alternate" hreflang="en" href="https://zhuikan.com/langs/rust">
+    <link rel="alternate" hreflang="zh-CN" href="https://zhuikan.com/zh/langs/rust">
+    <link rel="alternate" hreflang="x-default" href="https://zhuikan.com/langs/rust">
+</head>
+<body data-base="../" data-lang="rust" data-lang-name="Rust">
+
+<a class="skip-link" href="#content" data-i18n="skip">Skip to rankings</a>
+
+<noscript>
+  <div style="max-width:760px;margin:64px auto;padding:0 24px;font-family:system-ui,sans-serif;line-height:1.7;color:#333">
+    <h1>GitHub Trending Rank Radar</h1>
+    <p>独立采集 GitHub 仓库数据的开源趋势榜单：新星榜、日 / 周 / 月飙升榜与增速榜、总榜，支持按日 / 月 / 年回看历史。每日两次快照（UTC 02:00 / 14:00），榜单由快照差值计算。</p>
+    <p>An independent open-source GitHub trending radar: new repos, daily / weekly / monthly star-growth and rate boards, an all-time chart, and day / month / year history — snapshots taken twice daily (UTC 02:00 &amp; 14:00).</p>
+    <p>Machine-readable open data:
+      <a href="https://api-site.zhuikan.com/data/index.json">api-site/data/index.json</a> ·
+      <a href="../llms.txt">llms.txt</a> ·
+      <a href="../sitemap.xml">sitemap.xml</a> ·
+      <a href="https://github.com/awesome-market/trending-rank-radar">Source on GitHub</a>
+    </p>
+    <p><strong>榜单交互需要启用 JavaScript。This site requires JavaScript for the interactive boards.</strong></p>
+  </div>
+</noscript>
+
+<!-- shared svg gradient defs for sparklines -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <a class="hero-brand brand-home" href="../">
+      <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+        <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+        <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+        <g class="radar-sweep">
+          <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+        </g>
+      </svg>
+      <div>
+        <h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1>
+        <p class="hero-sub" data-i18n="hero.sub">Independent GitHub trend rankings · twice-daily snapshots · 11 boards · day / month / year history</p>
+      </div>
+    </a>
+    <div class="hero-meta">
+      <div class="search-wrap" id="searchWrap">
+        <select id="searchScope" class="search-scope" data-i18n-aria="search.scope.aria" aria-label="Search scope">
+          <option value="repo" data-i18n="search.scope.repo">Repos</option>
+          <option value="news" data-i18n="search.scope.news">News</option>
+        </select>
+        <div class="search-box">
+          <svg class="search-ico" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"/></svg>
+          <input id="searchInput" class="search-input" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="search.ph.repo" placeholder="Search repos / authors / languages…" data-i18n-aria="search.ph.repo" aria-label="Search repos / authors / languages…" enterkeyhint="search">
+        </div>
+        <div class="search-drop" id="searchDrop" hidden></div>
+      </div>
+      <button id="langToggle" class="lang-btn" type="button" aria-label="切换到中文" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">中</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="Toggle dark/light theme" title="Toggle dark/light theme">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1 .75-.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06-1.06a.75.75 0 0 1 1.061 1.061l-1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.06l1.06-1.061a.75.75 0 0 1 1.061 1.061l-1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero-viz" id="heroViz" data-enter>
+    <div class="hv-copy">
+      <p class="hv-kicker" data-i18n="hv.kicker">Independent · Open Data</p>
+      <h2 class="hv-title" data-i18n="hv.title">Tracking every pulse of GitHub stars, independently</h2>
+      <p class="hv-sub" data-i18n="hv.sub">Two snapshots a day; growth computed from real diffs — not another mirror of the hot list.</p>
+      <a class="hv-cta" href="#boardTabs" data-i18n="hv.cta">Browse today\u2019s boards →</a>
+    </div>
+    <div class="hv-side">
+      <div class="hv-chart" id="hvChart" aria-hidden="true"></div>
+      <div class="hv-cap" id="hvCap"></div>
+    </div>
+  </section>
+
+  <div class="controls" id="controls">
+    <div class="ctrl-row">
+      <nav class="board-tabs" id="boardTabs" data-i18n-aria="boards.aria" aria-label="Boards"></nav>
+    </div>
+    <div class="ctrl-row ctrl-sub">
+      <div class="seg" id="periodSeg" role="tablist" data-i18n-aria="period.aria" aria-label="Time period">
+        <button data-period="day" class="seg-btn active" data-i18n="period.day">Day</button>
+        <button data-period="month" class="seg-btn" data-i18n="period.month">Month</button>
+        <button data-period="year" class="seg-btn" data-i18n="period.year">Year</button>
+      </div>
+      <label class="sf-label" for="selDate" data-i18n="date.label">Board date</label>
+      <select id="selDate" class="sel" data-i18n-aria="date.aria" aria-label="Date"></select>
+      <div class="star-filter" role="group" data-i18n-aria="star.range" aria-label="Star range">
+        <span class="sf-label" data-i18n="star.range">Star range</span>
+        <label class="sf-field"><span class="sf-in-label" data-i18n="min">Min</span>
+          <input id="minK" type="number" min="0" step="1" value="1" class="sf-input" data-i18n-aria="minK.aria" aria-label="Minimum stars (k)">
+        </label>
+        <span class="sf-sep">–</span>
+        <label class="sf-field"><span class="sf-in-label" data-i18n="max">Max</span>
+          <input id="maxK" type="number" min="0" step="1" value="500" class="sf-input" data-i18n-aria="maxK.aria" aria-label="Maximum stars (k)">
+        </label>
+        <span class="sf-unit">k</span>
+        <button id="applyFilter" class="sf-btn" data-i18n="apply">Apply</button>
+      </div>
+      <span class="window-info" id="windowInfo"></span>
+    </div>
+  </div>
+
+  <section id="content">
+    <div class="empty-state" id="emptyState" hidden>
+      <div class="empty-main">
+        <svg class="radar-big" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.4"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.3"/>
+          <g class="radar-sweep radar-sweep-lg">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <h2 data-i18n="empty.title">Rankings warming up</h2>
+        <p id="emptyText" data-i18n="empty.text">Snapshots are still accumulating; growth boards need at least 2 valid snapshot days.</p>
+        <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        <p class="progress-hint" id="progressHint"></p>
+        <div class="empty-actions" id="emptyActions"></div>
+      </div>
+      <div class="empty-preview" id="emptyPreview"></div>
+    </div>
+
+    <div id="podiumWrap"></div>
+    <div id="listWrap"><!--SSR--><p style="color:var(--muted,#8b949e);font-size:13px;margin:0 4px 10px">2026-12-26 · Rust · Daily Growth Top 50 · daily snapshot</p><div class="rank-list"><div class="rank-row" data-fn="Lemxy/WinRust"><span class="row-rank top">1</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Lemxy__WinRust"><img src="https://avatars.githubusercontent.com/u/371480720?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Lemxy__WinRust"><span class="row-owner">Lemxy</span><span class="row-sep">/</span><span class="row-repo">WinRust</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 14,584</span><span class="m" title="forks">⑂ 854</span><span class="m" title="watchers">👁 74</span><span class="m" title="issues">● 1,149</span><span class="m" title="prs">⑃ 1,734</span><span class="m" title="releases">▤ 29</span></div><div class="row-desc">Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,569</div></div></div><div class="rank-row" data-fn="The-Rustceeans/WinRust"><span class="row-rank top">2</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/The-Rustceeans__WinRust"><img src="https://avatars.githubusercontent.com/u/371480720?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/The-Rustceeans__WinRust"><span class="row-owner">The-Rustceeans</span><span class="row-sep">/</span><span class="row-repo">WinRust</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 14,584</span><span class="m" title="forks">⑂ 854</span><span class="m" title="watchers">👁 74</span><span class="m" title="issues">● 1,149</span><span class="m" title="prs">⑃ 1,734</span><span class="m" title="releases">▤ 29</span></div><div class="row-desc">Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,569</div></div></div><div class="rank-row" data-fn="HuhDept/WinRust"><span class="row-rank top">3</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/HuhDept__WinRust"><img src="https://avatars.githubusercontent.com/u/371480720?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/HuhDept__WinRust"><span class="row-owner">HuhDept</span><span class="row-sep">/</span><span class="row-repo">WinRust</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 15,285</span><span class="m" title="forks">⑂ 894</span><span class="m" title="watchers">👁 74</span><span class="m" title="issues">● 1,149</span><span class="m" title="prs">⑃ 1,734</span><span class="m" title="releases">▤ 29</span></div><div class="row-desc">Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,539</div></div></div><div class="rank-row" data-fn="Ray-lea/Argus"><span class="row-rank">4</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Ray-lea__Argus"><img src="https://avatars.githubusercontent.com/u/101520596?u=59d3ab753ddfdde6b5803daf8020181b18297c69&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Ray-lea__Argus"><span class="row-owner">Ray-lea</span><span class="row-sep">/</span><span class="row-repo">Argus</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 37,799</span><span class="m" title="forks">⑂ 1,234</span><span class="m" title="watchers">👁 63</span><span class="m" title="issues">● 646</span><span class="m" title="prs">⑃ 183</span><span class="m" title="releases">▤ 15</span></div><div class="row-desc">现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/process-manager">process-manager</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/system-monitor">system-monitor</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/task-manager">task-manager</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,165</div></div></div><div class="rank-row" data-fn="gelenmedya/rustyfiles"><span class="row-rank">5</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/gelenmedya__rustyfiles"><img src="https://avatars.githubusercontent.com/u/193025872?u=08902fa1419b90081074ff7d4ba299421f01d563&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/gelenmedya__rustyfiles"><span class="row-owner">gelenmedya</span><span class="row-sep">/</span><span class="row-repo">rustyfiles</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 22,370</span><span class="m" title="forks">⑂ 1,337</span><span class="m" title="watchers">👁 66</span><span class="m" title="issues">● 3,003</span><span class="m" title="prs">⑃ 2,017</span><span class="m" title="releases">▤ 75</span></div><div class="row-desc">A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://github.com/topics/archive-manager">archive-manager</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/desktop-app">desktop-app</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/dual-pane">dual-pane</a><a class="row-tag" href="https://github.com/topics/explorer-alternative">explorer-alternative</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+1,128</div></div></div><div class="rank-row" data-fn="wrong-nebula/sculta"><span class="row-rank">6</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/wrong-nebula__sculta"><img src="https://avatars.githubusercontent.com/u/263823322?u=adfbee984d0e6fd70691f426dfeae94606e37ff6&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/wrong-nebula__sculta"><span class="row-owner">wrong-nebula</span><span class="row-sep">/</span><span class="row-repo">sculta</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 38,823</span><span class="m" title="forks">⑂ 3,001</span><span class="m" title="watchers">👁 111</span><span class="m" title="issues">● 339</span><span class="m" title="prs">⑃ 0</span><span class="m" title="releases">▤ 10</span></div><div class="row-desc">A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/3d">3d</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/3mf">3mf</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cad">cad</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+967</div></div></div><div class="rank-row" data-fn="wrong-nebula/forma"><span class="row-rank">7</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/wrong-nebula__forma"><img src="https://avatars.githubusercontent.com/u/263823322?u=adfbee984d0e6fd70691f426dfeae94606e37ff6&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/wrong-nebula__forma"><span class="row-owner">wrong-nebula</span><span class="row-sep">/</span><span class="row-repo">forma</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 38,269</span><span class="m" title="forks">⑂ 2,937</span><span class="m" title="watchers">👁 111</span><span class="m" title="issues">● 339</span><span class="m" title="prs">⑃ 0</span><span class="m" title="releases">▤ 10</span></div><div class="row-desc">A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/3d">3d</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/3mf">3mf</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cad">cad</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+798</div></div></div><div class="rank-row" data-fn="Koimsurai/Arke"><span class="row-rank">8</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/Koimsurai__Arke"><img src="https://avatars.githubusercontent.com/u/132542914?u=5ecdd15a1acbd6b74f55b47f7e442af32b288e7d&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/Koimsurai__Arke"><span class="row-owner">Koimsurai</span><span class="row-sep">/</span><span class="row-repo">Arke</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 27,359</span><span class="m" title="forks">⑂ 1,089</span><span class="m" title="watchers">👁 71</span><span class="m" title="issues">● 2,485</span><span class="m" title="prs">⑃ 329</span><span class="m" title="releases">▤ 77</span></div><div class="row-desc">A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/file-explorer">file-explorer</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/file-manager">file-manager</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gpui">gpui</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+765</div></div></div><div class="rank-row" data-fn="clipy-recorder/clipy"><span class="row-rank">9</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/clipy-recorder__clipy"><img src="https://avatars.githubusercontent.com/u/350477596?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/clipy-recorder__clipy"><span class="row-owner">clipy-recorder</span><span class="row-sep">/</span><span class="row-repo">clipy</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 5,968</span><span class="m" title="forks">⑂ 5,233</span><span class="m" title="watchers">👁 7</span><span class="m" title="issues">● 316</span><span class="m" title="prs">⑃ 805</span><span class="m" title="releases">▤ 7</span></div><div class="row-desc">Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cursor">cursor</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+401</div></div></div><div class="rank-row" data-fn="DEEIX-AI/Winc"><span class="row-rank">10</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/DEEIX-AI__Winc"><img src="https://avatars.githubusercontent.com/u/282221413?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/DEEIX-AI__Winc"><span class="row-owner">DEEIX-AI</span><span class="row-sep">/</span><span class="row-repo">Winc</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 6,958</span><span class="m" title="forks">⑂ 588</span><span class="m" title="watchers">👁 16</span><span class="m" title="issues">● 1,857</span><span class="m" title="prs">⑃ 1,026</span><span class="m" title="releases">▤ 23</span></div><div class="row-desc">winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/editor">editor</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/git">git</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ide">ide</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+389</div></div></div><div class="rank-row" data-fn="pydantic/monty"><span class="row-rank">11</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/pydantic__monty"><img src="https://avatars.githubusercontent.com/u/110818415?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/pydantic__monty"><span class="row-owner">pydantic</span><span class="row-sep">/</span><span class="row-repo">monty</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 10,331</span><span class="m" title="forks">⑂ 616</span><span class="m" title="watchers">👁 43</span><span class="m" title="issues">● 282</span><span class="m" title="prs">⑃ 1,429</span><span class="m" title="releases">▤ 44</span></div><div class="row-desc">A secure Python sandbox, written in Rust, for code written by AI.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/python">python</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/sandbox">sandbox</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/sandboxing">sandboxing</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+348</div></div></div><div class="rank-row" data-fn="anomalyco/opencode"><span class="row-rank">12</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/anomalyco__opencode"><img src="https://avatars.githubusercontent.com/u/66570915?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/anomalyco__opencode"><span class="row-owner">anomalyco</span><span class="row-sep">/</span><span class="row-repo">opencode</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 236,284</span><span class="m" title="forks">⑂ 32,673</span><span class="m" title="watchers">👁 887</span><span class="m" title="issues">● 38,648</span><span class="m" title="prs">⑃ 36,609</span><span class="m" title="releases">▤ 927</span></div><div class="row-desc">The open source coding agent.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+318</div></div></div><div class="rank-row" data-fn="clash-verge-rev/clash-verge-rev"><span class="row-rank">13</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/clash-verge-rev__clash-verge-rev"><img src="https://avatars.githubusercontent.com/u/152534467?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/clash-verge-rev__clash-verge-rev"><span class="row-owner">clash-verge-rev</span><span class="row-sep">/</span><span class="row-repo">clash-verge-rev</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 167,593</span><span class="m" title="forks">⑂ 11,957</span><span class="m" title="watchers">👁 413</span><span class="m" title="issues">● 6,447</span><span class="m" title="prs">⑃ 1,906</span><span class="m" title="releases">▤ 77</span></div><div class="row-desc">A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/clash">clash</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/clash-meta">clash-meta</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/clash-verge">clash-verge</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/linux">linux</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+291</div></div></div><div class="rank-row" data-fn="storytold/craft-anything"><span class="row-rank">14</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/storytold__craft-anything"><img src="https://avatars.githubusercontent.com/u/76897702?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/storytold__craft-anything"><span class="row-owner">storytold</span><span class="row-sep">/</span><span class="row-repo">craft-anything</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 55,998</span><span class="m" title="forks">⑂ 10,941</span><span class="m" title="watchers">👁 255</span><span class="m" title="issues">● 958</span><span class="m" title="prs">⑃ 2,387</span><span class="m" title="releases">▤ 29</span></div><div class="row-desc">Craft Anything: understand how any software works, and craft your own.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+260</div></div></div><div class="rank-row" data-fn="anthropics/rattle"><span class="row-rank">15</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/anthropics__rattle"><img src="https://avatars.githubusercontent.com/u/76263028?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/anthropics__rattle"><span class="row-owner">anthropics</span><span class="row-sep">/</span><span class="row-repo">rattle</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 33,342</span><span class="m" title="forks">⑂ 2,825</span><span class="m" title="watchers">👁 244</span><span class="m" title="issues">● 446</span><span class="m" title="prs">⑃ 305</span><span class="m" title="releases">▤ 0</span></div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+252</div></div></div><div class="rank-row" data-fn="magnitudedev/magnitude"><span class="row-rank">16</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/magnitudedev__magnitude"><img src="https://avatars.githubusercontent.com/u/199500616?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/magnitudedev__magnitude"><span class="row-owner">magnitudedev</span><span class="row-sep">/</span><span class="row-repo">magnitude</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 25,187</span><span class="m" title="forks">⑂ 2,134</span><span class="m" title="watchers">👁 115</span><span class="m" title="issues">● 464</span><span class="m" title="prs">⑃ 393</span><span class="m" title="releases">▤ 147</span></div><div class="row-desc">Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+232</div></div></div><div class="rank-row" data-fn="rokartur/rscode"><span class="row-rank">17</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/rokartur__rscode"><img src="https://avatars.githubusercontent.com/u/79342641?u=df2e72201d5e390010759a1543517a1d3fc39f36&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/rokartur__rscode"><span class="row-owner">rokartur</span><span class="row-sep">/</span><span class="row-repo">rscode</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 16,220</span><span class="m" title="forks">⑂ 1,046</span><span class="m" title="watchers">👁 55</span><span class="m" title="issues">● 911</span><span class="m" title="prs">⑃ 920</span><span class="m" title="releases">▤ 13</span></div><div class="row-desc">Visual Studio Code, rebuilt in Rust</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+222</div></div></div><div class="rank-row" data-fn="lymvista/DeskDive"><span class="row-rank">18</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/lymvista__DeskDive"><img src="https://avatars.githubusercontent.com/u/198450792?u=0e7ef4ebd5c2d85e118591f3ec1a16dc32fa3c1e&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/lymvista__DeskDive"><span class="row-owner">lymvista</span><span class="row-sep">/</span><span class="row-repo">DeskDive</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 6,417</span><span class="m" title="forks">⑂ 732</span><span class="m" title="watchers">👁 26</span><span class="m" title="issues">● 98</span><span class="m" title="prs">⑃ 235</span><span class="m" title="releases">▤ 9</span></div><div class="row-desc">Native Rust alternative to OpenAI Skydive (&lt;= 21 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, any model + MCP.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/computer-use">computer-use</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/computer-use-agent">computer-use-agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/deepseek">deepseek</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+199</div></div></div><div class="rank-row" data-fn="FortoGraphy/prism-download-manager"><span class="row-rank">19</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/FortoGraphy__prism-download-manager"><img src="https://avatars.githubusercontent.com/u/102880056?u=ef51c8486719a3942d2851fe3af251d77a37ff93&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/FortoGraphy__prism-download-manager"><span class="row-owner">FortoGraphy</span><span class="row-sep">/</span><span class="row-repo">prism-download-manager</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 7,027</span><span class="m" title="forks">⑂ 379</span><span class="m" title="watchers">👁 24</span><span class="m" title="issues">● 338</span><span class="m" title="prs">⑃ 133</span><span class="m" title="releases">▤ 48</span></div><div class="row-desc">Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/bittorrent">bittorrent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/browser-extension">browser-extension</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cross-platform">cross-platform</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/download-manager">download-manager</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+194</div></div></div><div class="rank-row" data-fn="farion1231/cc-switch"><span class="row-rank">20</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/farion1231__cc-switch"><img src="https://avatars.githubusercontent.com/u/44939412?u=730e85639662b2f4e29a6b1b1c92c1b9461baa10&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/farion1231__cc-switch"><span class="row-owner">farion1231</span><span class="row-sep">/</span><span class="row-repo">cc-switch</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 164,141</span><span class="m" title="forks">⑂ 10,629</span><span class="m" title="watchers">👁 284</span><span class="m" title="issues">● 6,981</span><span class="m" title="prs">⑃ 3,575</span><span class="m" title="releases">▤ 118</span></div><div class="row-desc">A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-tools">ai-tools</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/desktop-app">desktop-app</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/open-source">open-source</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+193</div></div></div><div class="rank-row" data-fn="anomalyco/rune"><span class="row-rank">21</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/anomalyco__rune"><img src="https://avatars.githubusercontent.com/u/66570915?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/anomalyco__rune"><span class="row-owner">anomalyco</span><span class="row-sep">/</span><span class="row-repo">rune</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 14,737</span><span class="m" title="forks">⑂ 685</span><span class="m" title="watchers">👁 41</span><span class="m" title="issues">● 3,863</span><span class="m" title="prs">⑃ 8,183</span><span class="m" title="releases">▤ 0</span></div><div class="row-desc">Rune: Native UI framework</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+185</div></div></div><div class="rank-row" data-fn="anefzaoui/misterdownloadmanager"><span class="row-rank">22</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/anefzaoui__misterdownloadmanager"><img src="https://avatars.githubusercontent.com/u/1832078?u=80e4bd9873241148c9d8eb3d0ef0a2e042d2ec51&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/anefzaoui__misterdownloadmanager"><span class="row-owner">anefzaoui</span><span class="row-sep">/</span><span class="row-repo">misterdownloadmanager</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 27,258</span><span class="m" title="forks">⑂ 2,235</span><span class="m" title="watchers">👁 94</span><span class="m" title="issues">● 1,662</span><span class="m" title="prs">⑃ 1,851</span><span class="m" title="releases">▤ 10</span></div><div class="row-desc">misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/download-accelerator">download-accelerator</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/download-manager">download-manager</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/egui">egui</a><a class="row-tag" href="https://github.com/topics/idm-alternative">idm-alternative</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+182</div></div></div><div class="rank-row" data-fn="zheznanohana/nekodrop"><span class="row-rank">23</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/zheznanohana__nekodrop"><img src="https://avatars.githubusercontent.com/u/166991689?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/zheznanohana__nekodrop"><span class="row-owner">zheznanohana</span><span class="row-sep">/</span><span class="row-repo">nekodrop</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 5,441</span><span class="m" title="forks">⑂ 370</span><span class="m" title="watchers">👁 6</span><span class="m" title="issues">● 362</span><span class="m" title="prs">⑃ 400</span><span class="m" title="releases">▤ 23</span></div><div class="row-desc">One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/airdrop">airdrop</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/awdl">awdl</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/windows">windows</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cpp20">cpp20</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+180</div></div></div><div class="rank-row" data-fn="rustdesk/rustdesk"><span class="row-rank">24</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/rustdesk__rustdesk"><img src="https://avatars.githubusercontent.com/u/71636191?u=fcdfa5bbe724bd4ec02f6c3b2419ff25b7f5eb07&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/rustdesk__rustdesk"><span class="row-owner">rustdesk</span><span class="row-sep">/</span><span class="row-repo">rustdesk</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 137,565</span><span class="m" title="forks">⑂ 22,751</span><span class="m" title="watchers">👁 709</span><span class="m" title="issues">● 4,762</span><span class="m" title="prs">⑃ 6,400</span><span class="m" title="releases">▤ 44</span></div><div class="row-desc">An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/remote-control">remote-control</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/remote-desktop">remote-desktop</a><a class="row-tag" href="https://github.com/topics/teamviewer">teamviewer</a><a class="row-tag" href="https://github.com/topics/anydesk">anydesk</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+155</div></div></div><div class="rank-row" data-fn="alphaXiv/OpenResearch"><span class="row-rank">25</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/alphaXiv__OpenResearch"><img src="https://avatars.githubusercontent.com/u/153782766?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/alphaXiv__OpenResearch"><span class="row-owner">alphaXiv</span><span class="row-sep">/</span><span class="row-repo">OpenResearch</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 9,172</span><span class="m" title="forks">⑂ 673</span><span class="m" title="watchers">👁 24</span><span class="m" title="issues">● 246</span><span class="m" title="prs">⑃ 1,275</span><span class="m" title="releases">▤ 155</span></div><div class="row-desc">Turn your coding agents into research agents</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+153</div></div></div><div class="rank-row" data-fn="sai2fast/zword"><span class="row-rank">26</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/sai2fast__zword"><img src="https://avatars.githubusercontent.com/u/87082093?u=78cb2b5490a41caac07f27c97e6e1f267798537d&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/sai2fast__zword"><span class="row-owner">sai2fast</span><span class="row-sep">/</span><span class="row-repo">zword</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 6,619</span><span class="m" title="forks">⑂ 826</span><span class="m" title="watchers">👁 30</span><span class="m" title="issues">● 69</span><span class="m" title="prs">⑃ 105</span><span class="m" title="releases">▤ 5</span></div><div class="row-desc">The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+153</div></div></div><div class="rank-row" data-fn="google/magika"><span class="row-rank">27</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/google__magika"><img src="https://avatars.githubusercontent.com/u/1342004?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/google__magika"><span class="row-owner">google</span><span class="row-sep">/</span><span class="row-repo">magika</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 19,097</span><span class="m" title="forks">⑂ 1,211</span><span class="m" title="watchers">👁 69</span><span class="m" title="issues">● 681</span><span class="m" title="prs">⑃ 981</span><span class="m" title="releases">▤ 17</span></div><div class="row-desc">Fast and accurate AI powered file content types detection</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/deep-learning">deep-learning</a><a class="row-tag" href="https://github.com/topics/filetype">filetype</a><a class="row-tag" href="https://github.com/topics/keras-classification-models">keras-classification-models</a><a class="row-tag" href="https://github.com/topics/keras-models">keras-models</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+151</div></div></div><div class="rank-row" data-fn="QuixiAI/nvdriver"><span class="row-rank">28</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/QuixiAI__nvdriver"><img src="https://avatars.githubusercontent.com/u/364642596?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/QuixiAI__nvdriver"><span class="row-owner">QuixiAI</span><span class="row-sep">/</span><span class="row-repo">nvdriver</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 10,374</span><span class="m" title="forks">⑂ 1,313</span><span class="m" title="watchers">👁 85</span><span class="m" title="issues">● 466</span><span class="m" title="prs">⑃ 2,492</span><span class="m" title="releases">▤ 6</span></div><div class="row-desc">Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/cuda">cuda</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/drm">drm</a><a class="row-tag" href="https://github.com/topics/gpu-driver">gpu-driver</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/linux-kernel">linux-kernel</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+146</div></div></div><div class="rank-row" data-fn="grapedjuice/ytm-rs"><span class="row-rank">29</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/grapedjuice__ytm-rs"><img src="https://avatars.githubusercontent.com/u/82706397?u=339e77b5af26b113aa8a8d397c016f71e14038cc&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/grapedjuice__ytm-rs"><span class="row-owner">grapedjuice</span><span class="row-sep">/</span><span class="row-repo">ytm-rs</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 6,580</span><span class="m" title="forks">⑂ 584</span><span class="m" title="watchers">👁 25</span><span class="m" title="issues">● 494</span><span class="m" title="prs">⑃ 808</span><span class="m" title="releases">▤ 53</span></div><div class="row-desc">Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/desktop-app">desktop-app</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/egui">egui</a><a class="row-tag" href="https://github.com/topics/electron-alternative">electron-alternative</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/lyrics">lyrics</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+136</div></div></div><div class="rank-row" data-fn="pbakaus/impeccable"><span class="row-rank">30</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/pbakaus__impeccable"><img src="https://avatars.githubusercontent.com/u/43004?u=a2129579fad3fa98301c2d64da926bbb5fb6b129&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/pbakaus__impeccable"><span class="row-owner">pbakaus</span><span class="row-sep">/</span><span class="row-repo">impeccable</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 130,874</span><span class="m" title="forks">⑂ 8,004</span><span class="m" title="watchers">👁 218</span><span class="m" title="issues">● 653</span><span class="m" title="prs">⑃ 1,688</span><span class="m" title="releases">▤ 214</span></div><div class="row-desc">The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-skills">agent-skills</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/anti-slop">anti-slop</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/design">design</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+134</div></div></div><div class="rank-row" data-fn="storytold/photocraft"><span class="row-rank">31</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/storytold__photocraft"><img src="https://avatars.githubusercontent.com/u/76897702?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/storytold__photocraft"><span class="row-owner">storytold</span><span class="row-sep">/</span><span class="row-repo">photocraft</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 86,033</span><span class="m" title="forks">⑂ 14,865</span><span class="m" title="watchers">👁 338</span><span class="m" title="issues">● 16,971</span><span class="m" title="prs">⑃ 16,246</span><span class="m" title="releases">▤ 43</span></div><div class="row-desc">PhotoCraft: An open-source photo editor written from scratch in pure Rust</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/images">images</a><a class="row-tag" href="https://github.com/topics/photo-editing">photo-editing</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/art">art</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+134</div></div></div><div class="rank-row" data-fn="openai/codex"><span class="row-rank">32</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/openai__codex"><img src="https://avatars.githubusercontent.com/u/14957082?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/openai__codex"><span class="row-owner">openai</span><span class="row-sep">/</span><span class="row-repo">codex</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 140,045</span><span class="m" title="forks">⑂ 22,182</span><span class="m" title="watchers">👁 674</span><span class="m" title="issues">● 47,443</span><span class="m" title="prs">⑃ 21,217</span><span class="m" title="releases">▤ 1,490</span></div><div class="row-desc">Coding agent that runs in your terminal</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+130</div></div></div><div class="rank-row" data-fn="jub0t/Concat"><span class="row-rank">33</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/jub0t__Concat"><img src="https://avatars.githubusercontent.com/u/57962439?u=2c467a05644e12a02b5f546c9d92eb1a7b8f6ba6&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/jub0t__Concat"><span class="row-owner">jub0t</span><span class="row-sep">/</span><span class="row-repo">Concat</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 29,704</span><span class="m" title="forks">⑂ 3,621</span><span class="m" title="watchers">👁 131</span><span class="m" title="issues">● 776</span><span class="m" title="prs">⑃ 313</span><span class="m" title="releases">▤ 15</span></div><div class="row-desc">The open-source CapCut alternative (with MCP).</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://github.com/topics/free-video-editor">free-video-editor</a><a class="row-tag" href="https://github.com/topics/non-linear-editor">non-linear-editor</a><a class="row-tag" href="https://github.com/topics/open-source-video-editor">open-source-video-editor</a><a class="row-tag" href="https://github.com/topics/video-editing-software">video-editing-software</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+129</div></div></div><div class="rank-row" data-fn="herdrdev/herdr"><span class="row-rank">34</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/herdrdev__herdr"><img src="https://avatars.githubusercontent.com/u/309108654?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/herdrdev__herdr"><span class="row-owner">herdrdev</span><span class="row-sep">/</span><span class="row-repo">herdr</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 56,474</span><span class="m" title="forks">⑂ 4,541</span><span class="m" title="watchers">👁 117</span><span class="m" title="issues">● 3,209</span><span class="m" title="prs">⑃ 1,215</span><span class="m" title="releases">▤ 99</span></div><div class="row-desc">the runtime your coding agents live on</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-orchestration">agent-orchestration</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+127</div></div></div><div class="rank-row" data-fn="ogulcancelik/herdr"><span class="row-rank">35</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/ogulcancelik__herdr"><img src="https://avatars.githubusercontent.com/u/309108654?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/ogulcancelik__herdr"><span class="row-owner">ogulcancelik</span><span class="row-sep">/</span><span class="row-repo">herdr</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 56,474</span><span class="m" title="forks">⑂ 4,541</span><span class="m" title="watchers">👁 117</span><span class="m" title="issues">● 3,209</span><span class="m" title="prs">⑃ 1,215</span><span class="m" title="releases">▤ 99</span></div><div class="row-desc">the runtime your coding agents live on</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent">agent</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/agent-orchestration">agent-orchestration</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-agents">ai-agents</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+127</div></div></div><div class="rank-row" data-fn="tangency-labs/solidcraft"><span class="row-rank">36</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/tangency-labs__solidcraft"><img src="https://avatars.githubusercontent.com/u/343519248?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/tangency-labs__solidcraft"><span class="row-owner">tangency-labs</span><span class="row-sep">/</span><span class="row-repo">solidcraft</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 23,010</span><span class="m" title="forks">⑂ 3,380</span><span class="m" title="watchers">👁 134</span><span class="m" title="issues">● 19,202</span><span class="m" title="prs">⑃ 21,107</span><span class="m" title="releases">▤ 165</span></div><div class="row-desc">SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/3d-modeling">3d-modeling</a><a class="row-tag" href="https://github.com/topics/brep">brep</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cad">cad</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/egui">egui</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+108</div></div></div><div class="rank-row" data-fn="zed-industries/gpui"><span class="row-rank">37</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/zed-industries__gpui"><img src="https://avatars.githubusercontent.com/u/79345384?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/zed-industries__gpui"><span class="row-owner">zed-industries</span><span class="row-sep">/</span><span class="row-repo">gpui</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 8,842</span><span class="m" title="forks">⑂ 577</span><span class="m" title="watchers">👁 35</span><span class="m" title="issues">● 362</span><span class="m" title="prs">⑃ 612</span><span class="m" title="releases">▤ 6</span></div><div class="row-desc">A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/cross-platform">cross-platform</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/desktop">desktop</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gpu">gpu</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gpu-acceleration">gpu-acceleration</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+107</div></div></div><div class="rank-row" data-fn="nvdriver/nvdriver"><span class="row-rank">38</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/nvdriver__nvdriver"><img src="https://avatars.githubusercontent.com/u/364642596?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/nvdriver__nvdriver"><span class="row-owner">nvdriver</span><span class="row-sep">/</span><span class="row-repo">nvdriver</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 10,420</span><span class="m" title="forks">⑂ 1,319</span><span class="m" title="watchers">👁 85</span><span class="m" title="issues">● 466</span><span class="m" title="prs">⑃ 2,492</span><span class="m" title="releases">▤ 6</span></div><div class="row-desc">Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/cuda">cuda</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/drm">drm</a><a class="row-tag" href="https://github.com/topics/gpu-driver">gpu-driver</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/linux-kernel">linux-kernel</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+106</div></div></div><div class="rank-row" data-fn="rtk-ai/rtk"><span class="row-rank">39</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/rtk-ai__rtk"><img src="https://avatars.githubusercontent.com/u/258253854?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/rtk-ai__rtk"><span class="row-owner">rtk-ai</span><span class="row-sep">/</span><span class="row-repo">rtk</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 91,153</span><span class="m" title="forks">⑂ 5,925</span><span class="m" title="watchers">👁 209</span><span class="m" title="issues">● 2,135</span><span class="m" title="prs">⑃ 3,298</span><span class="m" title="releases">▤ 550</span></div><div class="row-desc">CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/agentic-coding">agentic-coding</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai-coding">ai-coding</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/anthropic">anthropic</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/claude-code">claude-code</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+101</div></div></div><div class="rank-row" data-fn="stalwartlabs/stalwart"><span class="row-rank">40</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/stalwartlabs__stalwart"><img src="https://avatars.githubusercontent.com/u/76623657?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/stalwartlabs__stalwart"><span class="row-owner">stalwartlabs</span><span class="row-sep">/</span><span class="row-repo">stalwart</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 17,230</span><span class="m" title="forks">⑂ 1,170</span><span class="m" title="watchers">👁 95</span><span class="m" title="issues">● 1,368</span><span class="m" title="prs">⑃ 327</span><span class="m" title="releases">▤ 111</span></div><div class="row-desc">All-in-one Mail &amp; Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/imap">imap</a><a class="row-tag" href="https://github.com/topics/jmap">jmap</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/mail">mail</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+100</div></div></div><div class="rank-row" data-fn="thisnick/agent-wechat"><span class="row-rank">41</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/thisnick__agent-wechat"><img src="https://avatars.githubusercontent.com/u/11659178?u=9f9b11e6087d0a35eec0e9ec3b48ab50ec3a80b6&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/thisnick__agent-wechat"><span class="row-owner">thisnick</span><span class="row-sep">/</span><span class="row-repo">agent-wechat</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 764</span><span class="m" title="forks">⑂ 317</span><span class="m" title="watchers">👁 1</span><span class="m" title="issues">● 219</span><span class="m" title="prs">⑃ 1,205</span><span class="m" title="releases">▤ 213</span></div><div class="row-desc">Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+96</div></div></div><div class="rank-row" data-fn="AprilNEA/OpenLogi"><span class="row-rank">42</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/AprilNEA__OpenLogi"><img src="https://avatars.githubusercontent.com/u/37977109?u=836ec23060f896e6f7d25beab1411934419c77a6&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/AprilNEA__OpenLogi"><span class="row-owner">AprilNEA</span><span class="row-sep">/</span><span class="row-repo">OpenLogi</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 27,660</span><span class="m" title="forks">⑂ 1,136</span><span class="m" title="watchers">👁 78</span><span class="m" title="issues">● 1,061</span><span class="m" title="prs">⑃ 1,738</span><span class="m" title="releases">▤ 73</span></div><div class="row-desc">⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/dpi">dpi</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/gpui">gpui</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/hid">hid</a><a class="row-tag" href="https://github.com/topics/hidpp">hidpp</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+93</div></div></div><div class="rank-row" data-fn="libracoder/kiri"><span class="row-rank">43</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/libracoder__kiri"><img src="https://avatars.githubusercontent.com/u/32944039?u=3a705732cc45c1758f2ae80c9f6515f1f79cafb1&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/libracoder__kiri"><span class="row-owner">libracoder</span><span class="row-sep">/</span><span class="row-repo">kiri</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 19,077</span><span class="m" title="forks">⑂ 958</span><span class="m" title="watchers">👁 47</span><span class="m" title="issues">● 557</span><span class="m" title="prs">⑃ 1,054</span><span class="m" title="releases">▤ 12</span></div><div class="row-desc">Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/containers">containers</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/docker">docker</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/kubernetes">kubernetes</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/linux">linux</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+93</div></div></div><div class="rank-row" data-fn="t8y2/dbx"><span class="row-rank">44</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/t8y2__dbx"><img src="https://avatars.githubusercontent.com/u/77960507?u=8d7722cf86341f838611cfe5a3f6c65a48893035&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/t8y2__dbx"><span class="row-owner">t8y2</span><span class="row-sep">/</span><span class="row-repo">dbx</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 34,606</span><span class="m" title="forks">⑂ 3,097</span><span class="m" title="watchers">👁 92</span><span class="m" title="issues">● 10,457</span><span class="m" title="prs">⑃ 7,197</span><span class="m" title="releases">▤ 508</span></div><div class="row-desc">lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/clickhouse">clickhouse</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/database">database</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/database-client">database-client</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/database-management">database-management</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+92</div></div></div><div class="rank-row" data-fn="fastrepl/anarlog"><span class="row-rank">45</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/fastrepl__anarlog"><img src="https://avatars.githubusercontent.com/u/142983232?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/fastrepl__anarlog"><span class="row-owner">fastrepl</span><span class="row-sep">/</span><span class="row-repo">anarlog</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 14,438</span><span class="m" title="forks">⑂ 1,060</span><span class="m" title="watchers">👁 44</span><span class="m" title="issues">● 975</span><span class="m" title="prs">⑃ 7,916</span><span class="m" title="releases">▤ 366</span></div><div class="row-desc">Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/local-first">local-first</a><a class="row-tag" href="https://github.com/topics/notetaking">notetaking</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/open-source">open-source</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+89</div></div></div><div class="rank-row" data-fn="cjpais/Handy"><span class="row-rank">46</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/cjpais__Handy"><img src="https://avatars.githubusercontent.com/u/1559480?u=2a1ffb822085da54a5150a85a6bc628cc35c3755&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/cjpais__Handy"><span class="row-owner">cjpais</span><span class="row-sep">/</span><span class="row-repo">Handy</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 43,857</span><span class="m" title="forks">⑂ 4,270</span><span class="m" title="watchers">👁 110</span><span class="m" title="issues">● 938</span><span class="m" title="prs">⑃ 1,132</span><span class="m" title="releases">▤ 70</span></div><div class="row-desc">A free, open source, and extensible speech-to-text application that works completely offline.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/speech-to-text">speech-to-text</a><a class="row-tag" href="https://github.com/topics/tauri-v2">tauri-v2</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/accessibility">accessibility</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/cross-platform">cross-platform</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+88</div></div></div><div class="rank-row" data-fn="jlcodes99/cockpit-tools"><span class="row-rank">47</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/jlcodes99__cockpit-tools"><img src="https://avatars.githubusercontent.com/u/224477852?u=d5c788a3f94f4dc12b0b967b41ba34513889a0b2&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/jlcodes99__cockpit-tools"><span class="row-owner">jlcodes99</span><span class="row-sep">/</span><span class="row-repo">cockpit-tools</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 22,707</span><span class="m" title="forks">⑂ 2,090</span><span class="m" title="watchers">👁 44</span><span class="m" title="issues">● 2,706</span><span class="m" title="prs">⑃ 1,273</span><span class="m" title="releases">▤ 288</span></div><div class="row-desc">🚀 通用 AI IDE 账号管理工具：支持 Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy，多账号切换、配额监控、自动唤醒与多开实例管理。 🚀 Universal AI IDE account manager for Antigravity / Codex / GitHub Copilot / Windsurf / Kiro / Cursor / Gemini-cli / CodeBuddy, with multi-account switching, quota monitoring, wake-up automation, and multi-insta</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/account-manager">account-manager</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/ai">ai</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/antigravity">antigravity</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/codex">codex</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+85</div></div></div><div class="rank-row" data-fn="storytold/pdfcraft"><span class="row-rank">48</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/storytold__pdfcraft"><img src="https://avatars.githubusercontent.com/u/76897702?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/storytold__pdfcraft"><span class="row-owner">storytold</span><span class="row-sep">/</span><span class="row-repo">pdfcraft</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 24,492</span><span class="m" title="forks">⑂ 8,213</span><span class="m" title="watchers">👁 90</span><span class="m" title="issues">● 4,934</span><span class="m" title="prs">⑃ 6,214</span><span class="m" title="releases">▤ 41</span></div><div class="row-desc">PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/document-processing">document-processing</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/documents">documents</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/pdf">pdf</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/pdf-generation">pdf-generation</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+83</div></div></div><div class="rank-row" data-fn="rust-lang/rust"><span class="row-rank">49</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/rust-lang__rust"><img src="https://avatars.githubusercontent.com/u/5430905?v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/rust-lang__rust"><span class="row-owner">rust-lang</span><span class="row-sep">/</span><span class="row-repo">rust</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 122,085</span><span class="m" title="forks">⑂ 16,225</span><span class="m" title="watchers">👁 1,610</span><span class="m" title="issues">● 65,214</span><span class="m" title="prs">⑃ 102,324</span><span class="m" title="releases">▤ 160</span></div><div class="row-desc">Empowering everyone to build reliable and efficient software.</div><div class="row-foot"><div class="row-soc"></div><div class="row-tags"><a class="row-tag" href="https://tag1.zhuikan.com/tags/rust">rust</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/compiler">compiler</a><a class="row-tag" href="https://tag1.zhuikan.com/tags/language">language</a></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+82</div></div></div><div class="rank-row" data-fn="elripalda/RecompLauncher"><span class="row-rank">50</span><a class="row-avatar" href="https://en1.zhuikan.com/repos/elripalda__RecompLauncher"><img src="https://avatars.githubusercontent.com/u/224081549?u=78a70a8ae12a2cbf0855f82ee0683dc7bd822493&amp;v=4" alt="" loading="lazy" width="48" height="48"></a><div class="row-body"><div class="row-name"><a class="row-link" href="https://en1.zhuikan.com/repos/elripalda__RecompLauncher"><span class="row-owner">elripalda</span><span class="row-sep">/</span><span class="row-repo">RecompLauncher</span></a></div><div class="row-meta"><span class="lang-tag">Rust</span><span class="m" title="stars">★ 7,059</span><span class="m" title="forks">⑂ 185</span><span class="m" title="watchers">👁 31</span><span class="m" title="issues">● 810</span><span class="m" title="prs">⑃ 1,033</span><span class="m" title="releases">▤ 88</span></div><div class="row-desc">PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.</div><div class="row-foot"><div class="row-soc"></div></div></div><div class="row-side"><div class="row-growth"><span class="up-tri">▲</span>+80</div></div></div></div><!--/SSR--></div>
+
+    <details class="month-detail" id="monthDetail">
+      <summary data-i18n="month.top10">Daily Top 10 summary this month</summary>
+      <div id="monthTop10"><!--SSRMT--><!--/SSRMT--></div>
+    </details>
+  </section>
+
+  <section id="yearWrap">
+    <h2 class="section-title" data-i18n="year.entry">Monthly boards</h2>
+    <div class="month-grid" id="monthGrid"><!--SSRMG--><!--/SSRMG--></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">Source: independently collected via the GitHub API · boards computed from snapshot diffs · for reference only</p>
+    <p class="footer-sub" data-i18n="foot.line2">New / All-Time boards rank within our tracked set · rate = growth ÷ star base at window start</p>
+    <p class="footer-tag" data-i18n="foot.tag">GitHub Trending Rank Radar — an independent open-source GitHub trending radar</p>
+    <p class="footer-copy" data-i18n="foot.copy">© GitHub Trending Rank Radar</p>
+  </div>
+</footer>
+
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/app.js?v=a619634f"></script>
+</body>
+</html>

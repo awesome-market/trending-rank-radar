@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>bugkeep/ai-draw · GitHub Trending Rank Radar</title>
+<meta name="description" content="Create and edit drawings through conversation.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="ai-draw, bugkeep, bugkeep/ai-draw, github stars, github trending, star growth, star history, 开源项目, 星标增长, ai-agent, ai-drawing, drawing-tools, excalidraw, generative-ai, natural-language">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/bugkeep__ai-draw">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/bugkeep__ai-draw">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/bugkeep__ai-draw">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/bugkeep__ai-draw">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="bugkeep/ai-draw · GitHub Trending Rank Radar">
+<meta property="og:description" content="Create and edit drawings through conversation.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/bugkeep__ai-draw">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "bugkeep/ai-draw", "codeRepository": "https://github.com/bugkeep/ai-draw", "url": "https://zh1.zhuikan.com/repos/bugkeep__ai-draw", "description": "Create and edit drawings through conversation.", "author": {"@type": "Organization", "name": "bugkeep", "url": "https://github.com/bugkeep"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/MIT.html", "programmingLanguage": "Python", "dateCreated": "2026-06-12", "keywords": "ai-agent,ai-drawing,drawing-tools,excalidraw,generative-ai,natural-language,self-hosted,sketching,text-to-diagram,vector-graphics"}</script>
+</head>
+<body data-repo="bugkeep/ai-draw" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">bugkeep/ai-draw</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="bugkeep__ai-draw"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/140229885?u=21726185fa9bf9d3afc9b180a74788ba88c936d2&amp;v=4&s=300" width="300" height="300" alt="bugkeep avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">ai-draw</div>
+      <a class="rp-side-owner" href="https://github.com/bugkeep">bugkeep</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/bugkeep">bugkeep</a>
+        <span class="rp-sep">/</span><span class="rp-name">ai-draw</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">Create and edit drawings through conversation.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>994</b></span><span class="rp-stat" title="forks">⑂ <b>145</b></span><span class="rp-stat" title="watchers">👁 <b>167</b></span><span class="rp-stat" title="prs">⑃ <b>39</b></span><span class="rp-stat" title="issues">● <b>8</b></span><span class="rp-stat" title="releases">▤ <b>1</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-agent">ai-agent</a><a class="rp-topic" href="https://github.com/topics/ai-drawing">ai-drawing</a><a class="rp-topic" href="https://github.com/topics/drawing-tools">drawing-tools</a><a class="rp-topic" href="https://github.com/topics/excalidraw">excalidraw</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/generative-ai">generative-ai</a><a class="rp-topic" href="https://github.com/topics/natural-language">natural-language</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/self-hosted">self-hosted</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/sketching">sketching</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-06-12</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/bugkeep/ai-draw">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.1.0 Preview</span><a class="rp-dl-a" href="https://github.com/bugkeep/ai-draw/releases/tag/v0.1.0-preview.1">v0.1.0-preview.1 ↓</a><span class="rp-dl-ver">1</span><span class="rp-dl-date">2026-10-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">994</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">145</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">167</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">39</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">✦ Draw Agent Studio
+  说出想画的内容，用对话修改，也能在同一张 Excalidraw 画布上动手调整。
+  
+    English ·
+    快速启动 ·
+    演示 ·
+    模型配置 ·
+    版本发布
+  
+  
+    
+    
+    
+  
+
+
+
+  
+  
+
+
+ai-draw 是一款可以自行部署的绘图应用。让 AI 画一张流程图，自己把方框拖到合适的位置，再请 AI 补上反馈循环。文字、箭头和画笔笔迹都能单独编辑，每张画布都有自己的对话和撤销记录。
+
+不用配置模型也能试试。 打开咖啡馆画稿，点击 GitHub 的 Download raw file 下载文件。用 Excalidraw 打开画稿，双击任意一处 CAFE 招牌，换成你喜欢的店名。查看原图
+
+ 演示
+
+展开下方标题观看演示，或通过各自的链接下载 MP4。视频已剪去等待时间，部分绘制过程经过加速。
+
+
+月夜灯塔 · 通过对话调整插画的配色和光线
+
+https://github.com/user-attachments/assets/7714f650-9fae-4703-bc8d-e0e7c9602668
+
+完整视频 · PNG 原图
+
+
+
+
+科研流程图 · 添加并行分支和反馈循环
+
+https://github.com/user-attachments/assets/d940e09e-315d-4c90-b445-78f5c335a306
+
+完整视频 · PNG 原图 · SVG 矢量图
+
+
+
+
+窗台上的向日葵 · 在 AI 草图上手动补画和上色
+
+https://github.com/user-attachments/assets/a49c6592-7d0c-42b2-9ead-c513bdab30bf
+
+完整视频 · PNG 原图
+
+
+
+ 快速启动
+
+准备 Python 3.11+、Node.js 20.19+ 和支持图片输入与工具调用的模型。Windows 还需要安装 Chrome。以下步骤适用于 main 分支。
+
+bash
+git clone https://github.com/bugkeep/ai-draw.git
+cd ai-draw
+
+
+ Windows
+
+双击 install.bat。安装程序会创建 Python 环境、构建前端并检查浏览器渲染。完成后双击 start.bat，以后直接使用 start.bat 启动。Windows 安装与常见问题
+
+ macOS / Linux
+
+bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+cd frontend-app
+npm ci
+npm run build
+npx playwright install --with-deps chromium
+cd ..
+python run.py
+
+
+以后在项目目录依次运行 source .venv/bin/activate 和 python run.py 即可启动。
+
+ 连接模型
+
+在浏览器中打开 。
+
+1. 点击右上角的设置，选择厂商，填写模型名称以及所需的地址和凭据。可以使用 OpenAI、Claude、Gemini、Ark，也可以连接 Ollama 或兼容 OpenAI 接口的服务。
+2. 点击测试连接。测试会发送图片并检查工具调用。使用付费服务时，连接测试和后续绘图都可能产生费用。
+3. 测试通过后点击保存配置，再点击返回画布。
+
+各厂商配置方法 · 部署与数据备份
+
+ 试着这样说
+
+任选一行，在同一张画布上依次发送两条指令。要换一幅画时，点击新建。
+
+| 主题 | 第一条指令 | 接着修改 |
+| --- | --- | --- |
+| 流程图 | 画一张科研流程图，分为准备文档、检索证据、生成答案三个阶段。 | 在生成答案之前加一个菱形判断框，写上“证据充足吗？”，让“否”这条分支回到检索阶段。 |
+| 灯塔 | 画一座月光下的灯塔，左边有一艘小帆船。 | 把海面改成深蓝绿色，让灯光更亮一些，保持帆船的位置不变。 |
+
+你可以用画笔、文字或选择工具继续修改，画布会自动保存。点击导出作品，选择 Excalidraw 可以保留可编辑的独立对象，选择 SVG 可以得到矢量图，也可以导出 PNG、JPG 或 WebP 图片。
+
+ 工作原理
+
+主 Agent 可以直接编辑形状、文字和连接线。遇到需要手绘的部分，它会分配给绘图子 Agent，每个子 Agent 都有独立的草稿。主 Agent 可以预览草稿放入共享画布后的效果，要求进一步修改，再把通过审阅的结果写入画布。手动修改与 Agent 操作都会更新同一份带有版本记录的文档。
+
+| 场景 | 对应实现 | 相关测试 |
+| --- | --- | --- |
+| 绘图子 Agent 恢复之前的作画进度 | 绘图记忆 | 记忆恢复测试 |
+| 拖动图形的同时收到其他修改 | 手动编辑 | 编辑冲突测试 |
+| 编辑器收到画布更新 | 画布增量更新 | 同步测试 |
+
+XERJ Corpus Hub 收录了 ai-draw 的一个完整仓库快照，供编程 Agent 检索代码。入选的提交 展示了绘图子 Agent 如何记录检查点和保存作画进度。
+
+ 反馈与参与
+
+我是 ai-draw 的创建者和维护者 @bugkeep。目前关注的两个问题是画面质量和绘图耗时，以及长时间绘图时画布更新是否稳定。
+
+欢迎分享作品或提交问题。反馈绘图问题时，请附上提示词、预期修改、实际结果、模型名称和任务状态，并移除 API Key 和私人画布数据。
+
+贡献指南 · 开发文档 · 架构说明 · MIT 许可证</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/bugkeep/ai-draw/issues/44"><span class="rp-item-num">#44</span><span class="rp-item-title">quality: verify consistent composition quality and end-to-end drawing latency</span><span class="rp-item-extra">48 comments · 2026-10-19</span></a><a class="rp-item" href="https://github.com/bugkeep/ai-draw/issues/46"><span class="rp-item-num">#46</span><span class="rp-item-title">harness: enforce child-only boundaries for bounded self-improvement</span><span class="rp-item-extra">4 comments · 2026-10-20</span></a><a class="rp-item" href="https://github.com/bugkeep/ai-draw/issues/45"><span class="rp-item-num">#45</span><span class="rp-item-title">fix: stabilize continuous drawing event delivery and reduce scene repetition</span><span class="rp-item-extra">3 comments · 2026-10-19</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/bugkeep/ai-draw/releases"><b>v0.1.0 Preview</b> <span class="rp-rel-tag">v0.1.0-preview.1</span> <span class="rp-rel-pre">Pre-release</span> <span class="rp-item-extra">2026-10-21</span></a><pre class="rp-pre">Draw Agent Studio&#x27;s first source preview.
+
+- Create and refine drawings and flowcharts through conversation.
+- Continue editing directly on the canvas with selection, pen, and text tools.
+- Save canvases and export PNG, JPG, WebP, SVG, or editable Excalidraw files.
+- Follow English or Chinese setup and contribution guides.
+
+ Install
+
+Download and extract the source archive below, or clone this tagged version:
+
+bash
+git clone --branch v0.1.0-preview.1 --depth 1 https://github.com/bugkeep/ai-draw.git
+cd ai-draw
+
+
+From the source directory, follow the installation guide, then configure a model wi</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/bugkeep__ai-draw.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>

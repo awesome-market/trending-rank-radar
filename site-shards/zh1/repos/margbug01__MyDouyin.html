@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>margbug01/MyDouyin · GitHub Trending Rank Radar</title>
+<meta name="description" content="开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="MyDouyin, margbug01, margbug01/MyDouyin, github stars, github trending, star growth, star history, 开源项目, 星标增长, avfoundation, danmaku, desktop-app, douyin, golang, macos">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://zh1.zhuikan.com/repos/margbug01__MyDouyin">
+<link rel="alternate" hreflang="en" href="https://en1.zhuikan.com/repos/margbug01__MyDouyin">
+<link rel="alternate" hreflang="zh-CN" href="https://zh1.zhuikan.com/repos/margbug01__MyDouyin">
+<link rel="alternate" hreflang="x-default" href="https://zh1.zhuikan.com/repos/margbug01__MyDouyin">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="margbug01/MyDouyin · GitHub Trending Rank Radar">
+<meta property="og:description" content="开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://zh1.zhuikan.com/repos/margbug01__MyDouyin">
+<meta property="og:image" content="https://zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=a619634f">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?7a861a4bae9569791917b4fc58c490be";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "margbug01/MyDouyin", "codeRepository": "https://github.com/margbug01/MyDouyin", "url": "https://zh1.zhuikan.com/repos/margbug01__MyDouyin", "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client", "author": {"@type": "Organization", "name": "margbug01", "url": "https://github.com/margbug01"}, "isAccessibleForFree": true, "license": "https://spdx.org/licenses/Apache-2.0.html", "programmingLanguage": "Go", "dateCreated": "2026-11-15", "keywords": "avfoundation,danmaku,desktop-app,douyin,golang,macos,mygo,native-app,video-player,windows"}</script>
+</head>
+<body data-repo="margbug01/MyDouyin" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#79c0ff"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="https://zhuikan.com/" class="brand-home" aria-label="GitHub Trending Rank Radar">
+        <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" stroke="url(#sparkStroke)" stroke-width="2" opacity="0.5"/>
+          <circle cx="24" cy="24" r="12" stroke="url(#sparkStroke)" stroke-width="1.5" opacity="0.35"/>
+          <circle cx="24" cy="24" r="4" fill="url(#sparkStroke)"/>
+          <g class="radar-sweep">
+            <line x1="24" y1="24" x2="38" y2="10" stroke="#58a6ff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="38" cy="10" r="2.5" fill="#79c0ff"/>
+          </g>
+        </svg>
+      </a>
+      <div>
+        <a href="https://zhuikan.com/" class="brand-home"><h1>GitHub Trending Rank <span class="grad-text">Radar</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="https://zhuikan.com/" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/trending-rank-radar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="https://zhuikan.com/">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">margbug01/MyDouyin</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="margbug01__MyDouyin"><img class="rp-side-av" src="https://avatars.githubusercontent.com/u/130819525?u=267d532a3e56715aaba4901f75bb4f6a56bab0cb&amp;v=4&s=300" width="300" height="300" alt="margbug01 avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">MyDouyin</div>
+      <a class="rp-side-owner" href="https://github.com/margbug01">margbug01</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/margbug01">margbug01</a>
+        <span class="rp-sep">/</span><span class="rp-name">MyDouyin</span>
+      </h1>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=new">new <b>#151</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#103</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#58</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly">weekly <b>#154</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#64</b></a></div>
+    </div>
+    <p class="rp-desc">开源原生抖音桌面客户端 &amp; 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin &amp; Hongguo Short Drama desktop client</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>6,524</b></span><span class="rp-stat" title="forks">⑂ <b>643</b></span><span class="rp-stat" title="watchers">👁 <b>19</b></span><span class="rp-stat" title="prs">⑃ <b>148</b></span><span class="rp-stat" title="issues">● <b>1,429</b></span><span class="rp-stat" title="releases">▤ <b>168</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/avfoundation">avfoundation</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/danmaku">danmaku</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/desktop-app">desktop-app</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/douyin">douyin</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/golang">golang</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/macos">macos</a><a class="rp-topic" href="https://github.com/topics/mygo">mygo</a><a class="rp-topic" href="https://github.com/topics/native-app">native-app</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2026-11-15</span><a class="rp-meta-bit rp-home" href="https://mydouyin.pages.dev/" rel="noopener">mydouyin.pages.dev/</a></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">TA的项目</div><div class="rp-same-row"><a class="rp-same-link" href="https://zh1.zhuikan.com/repos/margbug01__OpenBar"><img class="rp-same-av" src="https://avatars.githubusercontent.com/u/130819525?u=267d532a3e56715aaba4901f75bb4f6a56bab0cb&amp;v=4" alt="" loading="lazy">OpenBar</a></div></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/margbug01/MyDouyin">GitHub ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">MyDouyin v0.3.39</span><a class="rp-dl-a" href="https://github.com/margbug01/MyDouyin/releases/tag/v0.3.39">MyDouyin-0.3.39 ↓</a><span class="rp-dl-ver">0.3.39</span><span class="rp-dl-date">2026-12-25</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+214</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+1,242</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">6,524</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">643</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">19</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">148</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1,429</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">168</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">&amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+  &amp;nbsp;
+  
+
+
+ MyDouyin
+
+开源原生十合一视频、直播、小说与有声书多端客户端（macOS / Windows / Linux / Android / Android TV / iOS / Docker Web 与伴侣）
+
+简体中文 · English
+
+     !Go + MyGo 
+
+ 
+
+
+
+下载桌面端 · 下载 Android APK / iOS IPA · 官网加速下载 · 爱发电赞助
+端侧兼容矩阵 · 模式目录与详细文档 · 安装与部署 · 全局特性 · 性能实测 · 更新日志 · 路线图
+
+
+
+
+
+
+
+MyDouyin 基于 Go 与 MyGo 构建，在一个轻量原生窗口内集成 抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox 影视、番茄小说、四平台聚合直播、喜马拉雅 十种模式与按需扩展的 插件市场。无需 Electron、安卓模拟器、FFmpeg 或 Node / Deno / yt-dlp，视频直走系统硬件解码管线，国内平台直连与海外代理自动隔离。
+
+ [!IMPORTANT]
+ MyDouyin 是个人开源项目，与抖音、红果短剧、番茄小说、TikTok、字节跳动、哔哩哔哩、YouTube / Google、人人视频、虎牙直播、斗鱼直播及喜马拉雅没有任何官方关联。所有数据仅存于本地，零遥测收集；请仅使用个人账号并遵守对应平台条款。
+
+ MyTV 模式不内置、不提供也不推荐任何片源；MyFanqie 模式仅直读免费章节，不绕过任何付费鉴权。自定义书源、订阅源与第三方插件均由用户自行配置，请自行确认其合法性。
+
+---
+
+ 端侧与平台兼容矩阵
+
+| 端侧 / 平台 | 架构与系统要求 | 界面与解码管线 | 详细说明 |
+| --- | --- | --- | --- |
+| Windows 桌面端 | Windows 10 / 11（x64 / ARM64） | Media Foundation + D3D11 硬解（无 FFmpeg），支持 D3D11 软件兼容渲染模式与后台 0% GPU 省电 | 全局与诊断 |
+| macOS 桌面端 | macOS 13 Ventura 及以上（Apple Silicon / Intel） | AVFoundation 原生零写盘硬解（1080p 约 65 MB），支持应用内签名增量更新 | 全局与 FAQ |
+| Linux 桌面端 | x86_64 发行版包或源码编译（实验性） | MyGo（OpenGL）+ GStreamer（VA-API / NVDEC）+ WebKitGTK 4.1 | Linux 源码构建 |
+| Android 手机与平板 | Android 6.0+（arm64-v8a / armeabi-v7a / universal） | 触屏沉浸式透明状态栏全屏播放、手势切台、独立触屏排版与定时关闭 | Android 端指南 |
+| Android TV | 标准版 Android 6.0+ 与独立老电视版 Android 5.1（API 22+） | 遥控器 D-pad 界面、四栏设置与平台显隐管理、飞鼠进度条、定时关闭与自更新 | 下载 APK · Android TV 指南 |
+| iOS / iPadOS（侧载） | iOS / iPadOS 15.0+（arm64 未签名 .ipa） | 原生 UIKit + AVFoundation 硬件解码、共享 Go 内核、支持 TrollStore / SideStore / AltStore / Sideloadly 侧载 | 下载 IPA |
+| Docker Web 浏览器客户端 | linux/amd64 / linux/arm64（mydouyin-web） | 浏览器直接看片、读小说，多台设备共用登录与历史（8080） | Web 部署指南 |
+| 无头 Linux / Docker 伴侣 | linux/amd64 / linux/arm64（mydouyin-companion） | 零 GUI 静态 Go 服务 + 内置 JRE 21（TVBox T3 引擎）+ 独立鉴权暗色 WebUI（43221） | 伴侣与 Docker 指南 · NAS 部署 |
+
+---
+
+ 内置模式与插件导航目录
+
+桌面端将十种内置模式归并为六大分类组（⌘1–⌘6 或 Ctrl+1–Ctrl+6，同组再按切子模式），未进入的模式按需懒加载、零后台请求。点击右侧链接查看各模式完整功能、快捷键与排查指南：
+
+| 分组快捷键 | 模式 | 核心能力摘要 | 详细指南 |
+| --- | --- | --- | --- |
+| ⌘1 / Ctrl+1 | 抖音（MyDouyin） | 引力场首页、1080p 硬解、7 档画面缩放裁切、章节清单与预览、长简介展开、自定义侧栏、双击空格点赞、直播与带图评论 | 抖音 / TikTok 指南 |
+| ⌘1 / Ctrl+1 | TikTok（MyTikTok） | For You / 关注 / 直播、WebVTT 多语言字幕自动译中、文案翻译、Windows DPAPI 加密会话与海外代理隔离 | 抖音 / TikTok 指南 |
+| ⌘2 / Ctrl+2 | 红果短剧（MyHongguo） | 免登录看真人短剧与漫剧、双星引力场、流式 CENC 解密、播完自动连下一季、番茄原著与同原著改编清单、上新筛选 | 红果短剧指南 |
+| ⌘3 / Ctrl+3 | 哔哩哔哩（MyBili） | 个性化 App / 网页双推荐源、多账号借用大会员 4K 流、海外多 CDN DASH 加速、纯 Go 批量下载、收藏夹批量管理、分段弹幕与三标签登录 | 哔哩哔哩指南 |
+| ⌘3 / Ctrl+3 | YouTube（MyYouTube） | 纯 Go SABR 硬解（无 Node / yt-dlp）、多语言原声音轨切换、中英双语字幕、章节抽屉与 YouTube TV 一键 OAuth2 登录 | YouTube / 人人指南 |
+| ⌘4 / Ctrl+4 | 人人视频（MyRenren） | 美剧 / 韩剧 / 日剧 / 电影 / 动漫纯 Go 直连、阿里云 CDN 容灾、全部/精选弹幕跳转与短信 / 扫码 / 网页三方式登录 | YouTube / 人人指南 |
+| ⌘4 / Ctrl+4 | 影视（MyTV / TVBox） | TVBox 订阅（FongMi / 摸鱼源 / alist-tvbox）、OpenList / WebDAV 网盘、纯 Go MKV 多音轨与内嵌字幕、M3U 直播、DLNA 投屏与可选 T3 引擎 | MyTV 影视指南 |
+| ⌘5 / Ctrl+5 | 聚合直播（MyLive） | 虎牙 / 斗鱼 / B 站 / 抖音四平台纯 Go 直连、1x1 到 2x2 五</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1441"><span class="rp-item-num">#1441</span><span class="rp-item-title">[Bug] MyTV/Emby 内置播放器播放 HEVC 10-bit 长视频卡死：本地桥接发出近 1GB Range，续播点停滞 20s 无画面（外部播放器正常）</span><span class="rp-item-extra">13 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1423"><span class="rp-item-num">#1423</span><span class="rp-item-title">希望增加爱优腾芒等国内视频网站</span><span class="rp-item-extra">11 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1085"><span class="rp-item-num">#1085</span><span class="rp-item-title">windows客户端播放视频“音质”问题</span><span class="rp-item-extra">8 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1405"><span class="rp-item-num">#1405</span><span class="rp-item-title">[汇总] 插件市场新平台提案（17 个）</span><span class="rp-item-extra">7 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/443"><span class="rp-item-num">#443</span><span class="rp-item-title">应用图标与名称</span><span class="rp-item-extra">6 comments · 2026-12-09</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1562"><span class="rp-item-num">#1562</span><span class="rp-item-title">抖音一搜索登录就失效</span><span class="rp-item-extra">4 comments · 2026-12-25</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1115"><span class="rp-item-num">#1115</span><span class="rp-item-title">pc端和手机端可以把ins，X，微博，贴吧，nga等都整合进来吗</span><span class="rp-item-extra">4 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/margbug01/MyDouyin/issues/1564"><span class="rp-item-num">#1564</span><span class="rp-item-title">MyLive 抖音、虎牙直播发不出弹幕：抖音报「发送弹幕失败：直播间暂时无法载入」</span><span class="rp-item-extra">3 comments · 2026-12-25</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/margbug01/MyDouyin/releases"><b>MyDouyin v0.3.39</b> <span class="rp-rel-tag">v0.3.39</span> <span class="rp-item-extra">2026-12-25</span></a><pre class="rp-pre">[!TIP]
+ 下载 Android（手机 / 平板 / TV .apk）或 iOS（侧载 .ipa）？
+ 桌面端与移动端已拆分独立发版，本页仅包含桌面端（macOS / Windows / Linux）与 Linux 伴侣安装包。
+ 点此直达移动端最新版（mobile-latest）下载 APK / IPA · 官网全平台加速下载
+
+ Looking for Android APKs or iOS IPA? Mobile builds are published separately on mobile-latest.
+
+- 标签页后台播放与 YouTube 修复 标签页模式下，视频起播时切到同频道的另一个标签，不再丢流或一直转圈（YouTube、B 站、红果、人人视频、MyTV 和插件）；后台标签里的 YouTube、B 站断流后会从原位置自动重开，YouTube、人人视频、MyTV 和插件播完会接着放下一个（1572）。修复带 5.1 声道的 YouTube 视频无法播放，以及一次加载失败就让后续视频都降为 H.264 的问题。
+- 各频道启动页、抖音右侧栏自选与 B 站稍后再看 每个频道和插件都能单独设置启动页（1568）。抖音右侧功能栏可以自己挑按钮，并新增「下载」（1570）。B 站「稍后再看」新增「播完移出」开关（1567），旋转按钮在窄窗口和独立视频窗口里也能看到（</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-26T08:29:29Z · Data license Apache-2.0 ·
+<a href="https://api-site.zhuikan.com/data/repos/margbug01__MyDouyin.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=a619634f"></script>
+<script src="../assets/vendor/purify.min.js?v=a619634f"></script>
+<script src="../assets/vendor/qrcode.min.js?v=a619634f"></script>
+<script src="../assets/common.js?v=a619634f"></script>
+<script src="../assets/repo.js?v=a619634f"></script>
+</body>
+</html>
