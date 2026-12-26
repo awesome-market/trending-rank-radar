@@ -112,69 +112,68 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Rust-powered Svelte ecosystem</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>340</b></span><span class="rp-stat" title="forks">⑂ <b>20</b></span><span class="rp-stat" title="watchers">👁 <b>2</b></span><span class="rp-stat" title="prs">⑃ <b>4,075</b></span><span class="rp-stat" title="issues">● <b>1,569</b></span><span class="rp-stat" title="releases">▤ <b>644</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>340</b></span><span class="rp-stat" title="forks">⑂ <b>21</b></span><span class="rp-stat" title="watchers">👁 <b>2</b></span><span class="rp-stat" title="prs">⑃ <b>4,135</b></span><span class="rp-stat" title="issues">● <b>1,580</b></span><span class="rp-stat" title="releases">▤ <b>646</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/compiler">compiler</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/formatter">formatter</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/language-server">language-server</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/linter">linter</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/svelte">svelte</a><a class="rp-topic" href="https://github.com/topics/svelte3">svelte3</a><a class="rp-topic" href="https://github.com/topics/svelte5">svelte5</a><a class="rp-topic" href="https://github.com/topics/sveltejs">sveltejs</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-01-04</span><a class="rp-meta-bit rp-home" href="https://baseballyama.github.io/rsvelte/" rel="noopener">baseballyama.github.io/rsvelte/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/baseballyama/rsvelte">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.9.0</span><a class="rp-dl-a" href="https://github.com/baseballyama/rsvelte/releases/tag/v0.9.0">v0.9.0 ↓</a><span class="rp-dl-ver">0.9.0</span><span class="rp-dl-date">2026-12-22</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">340</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">20</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">4,075</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1,569</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">644</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.11.0</span><a class="rp-dl-a" href="https://github.com/baseballyama/rsvelte/releases/tag/v0.11.0">v0.11.0 ↓</a><span class="rp-dl-ver">0.11.0</span><span class="rp-dl-date">2026-12-26</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">340</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">21</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">4,135</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1,580</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">646</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">rsvelte (experimental)
 
-A native toolchain for Svelte 5 (and Vue), written in Rust: compile, lint, format
-and type check. It reads each file once and keeps immutable trees and a database of facts derived
-from them. A task computes only what it needs, one file per thread. The old port it replaced is
-only a diff oracle and a performance baseline.
+A native toolchain for Svelte 5, written in Rust: compile, lint, format and type check. It reads each
+file once and keeps immutable trees and a database of facts derived from them. A task computes
+only what it needs, one file per thread.
 
-!ESLint, then rsvelte lint with the same rules, on a large open-source Svelte project
+!ESLint on one thread, ESLint with --concurrency=auto and rsvelte lint, with the same rules on a large open-source Svelte project: 23.5 s, 6.7 s and 0.09 s
+
+All three lint shadcn-svelte. Each ran alone, and the video plays them in real time.
+ESLint uses one thread by default. The memory is the peak of all the processes that a command starts.
 
  Use
 
 sh
 npx @rsvelte/cli lint
 npx @rsvelte/cli format --check
-npx @rsvelte/cli typecheck
+npx @rsvelte/cli typecheck    needs a type checker: npm install --save-dev tsrs
 
 
-The package&#x27;s README is the user guide.
+| To                                                               | Use                                                                                              |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Lint, format and type check in a terminal                        | @rsvelte/cli                                                             |
+| Compile in Vite, SvelteKit or a browser (WebAssembly)            | @rsvelte/rsvelte, which also has each tool as a JavaScript function  |
+| See problems and get TypeScript&#x27;s features in Visual Studio Code | The extension; other editors can run its language server, rsvelte lsp |
+| Run ESLint after rsvelte lint without duplicates               | @rsvelte/eslint-plugin                                 |
+
+The site&#x27;s guide explains each one, and the
+playground runs rsvelte in your browser.
 
 rsvelte supports Svelte 5 components in runes mode only. It does not support Svelte 4 projects
 or components in legacy mode, such as those that use export let or $:. On them, typecheck
 gives wrong results. The compiler rejects legacy syntax, as the official compiler does with
-runes: true, and refuses  as unsupported. The user guide lists what each command does with
-legacy components. For Svelte 4, use the official tools.
+runes: true, and refuses  as unsupported. The
+README of @rsvelte/cli lists what each command does with legacy
+components. For Svelte 4, use the official tools.
 
  Layout
 
-| Directory                           | What it holds                                                                                                                                     |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| crates/       | The Rust toolchain                                                                                                                                |
-| examples/            | An example plugin; it builds and is tested with the workspace                                                                                     |
-| corpus/       | Real files from open-source projects, and the official tools&#x27; output for them                                                                     |
-| tools/         | TypeScript tools: the fixture runner, the performance gate, …                                                                                     |
-| apps/cli/   | The @rsvelte/cli npm package: its user guide, command and changelog                                                                             |
-| apps/rsvelte/    | The @rsvelte/rsvelte npm package: the JavaScript API, the rsvelte command, and the ESLint plugin that turns off the rules rsvelte lint runs |
-| apps/site/ | The project site, built with SvelteKit                                                                                                            |
+| Directory                               | What it holds                                                                                                                             |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| crates/           | The Rust toolchain. Its Vue tools run only in the development command, rsvelte-dev                                                      |
+| examples/                | An example plugin; it builds and is tested with the workspace                                                                             |
+| corpus/           | Real files from open-source projects, files written for this one, and the official tools&#x27; output for them    </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/4939"><span class="rp-item-num">#4939</span><span class="rp-item-title">Upstream bugs found while matching the official tools</span><span class="rp-item-extra">32 comments · 2026-11-15</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5019"><span class="rp-item-num">#5019</span><span class="rp-item-title">Track the patches in our oxc fork and upstream them</span><span class="rp-item-extra">7 comments · 2026-11-20</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/4973"><span class="rp-item-num">#4973</span><span class="rp-item-title">Lost on the new main: Vite plugin (`@rsvelte/vite-plugin-svelte`)</span><span class="rp-item-extra">3 comments · 2026-11-19</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5613"><span class="rp-item-num">#5613</span><span class="rp-item-title">[DRAFT]  Proposal: Introduce a target-agnostic IR to enable multiple backends from a single Svelte sourc</span><span class="rp-item-extra">2 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5523"><span class="rp-item-num">#5523</span><span class="rp-item-title">The oxc fork&#x27;s patches are behind the latest oxlint release</span><span class="rp-item-extra">2 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/1436"><span class="rp-item-num">#1436</span><span class="rp-item-title">Add  MDsveX support</span><span class="rp-item-extra">2 comments · 2026-07-11</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5683"><span class="rp-item-num">#5683</span><span class="rp-item-title">Decorators and accessors: ts.compile refuses what transpileModule emits, and a component&#x27;s script gives another error code</span><span class="rp-item-extra">1 comments · 2026-12-26</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5529"><span class="rp-item-num">#5529</span><span class="rp-item-title">Proposal: rustc-style UI tests for compiler regressions</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/baseballyama/rsvelte/releases"><b>v0.11.0</b> <span class="rp-rel-tag">v0.11.0</span> <span class="rp-item-extra">2026-12-26</span></a><pre class="rp-pre">Minor Changes
 
- How it works
+- 497b2c8: rsvelte lint, rsvelte lsp and lint() now run the JS plugins of jsPlugins with node, as oxlint does. Before, they ignored the option without a word. A plugin that does not load fails the run. So does a plugin named svelte, the name of the built-in rules: give it an alias.
 
-- The kernel knows no language. It holds sources and spans, a database of derived
-  artifacts (computed once per document and shared), and the scheduler that runs tasks.
-- Next to it, the plugin interface is how a host installs a plugin. The lint runner and the
-  document printer are parts that lint and format tasks may use; any other task needs neither.
-- A language&#x27;s syntax crate holds its trees and parser; its semantic crate analyses thos</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/4939"><span class="rp-item-num">#4939</span><span class="rp-item-title">Upstream bugs found while matching the official tools</span><span class="rp-item-extra">29 comments · 2026-11-15</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5019"><span class="rp-item-num">#5019</span><span class="rp-item-title">Track the patches in our oxc fork and upstream them</span><span class="rp-item-extra">6 comments · 2026-11-20</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5092"><span class="rp-item-num">#5092</span><span class="rp-item-title">Escaped or field-initializer await: oxc parses an await expression where acorn reads a name</span><span class="rp-item-extra">3 comments · 2026-11-21</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/4973"><span class="rp-item-num">#4973</span><span class="rp-item-title">Lost on the new main: Vite plugin (`@rsvelte/vite-plugin-svelte`)</span><span class="rp-item-extra">3 comments · 2026-11-19</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5613"><span class="rp-item-num">#5613</span><span class="rp-item-title">[DRAFT]  Proposal: Introduce a target-agnostic IR to enable multiple backends from a single Svelte sourc</span><span class="rp-item-extra">2 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5541"><span class="rp-item-num">#5541</span><span class="rp-item-title">compile: where the source map still differs from svelte&#x27;s</span><span class="rp-item-extra">2 comments · 2026-12-20</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5523"><span class="rp-item-num">#5523</span><span class="rp-item-title">The oxc fork&#x27;s patches are behind the latest oxlint release</span><span class="rp-item-extra">2 comments · 2026-12-07</span></a><a class="rp-item" href="https://github.com/baseballyama/rsvelte/issues/5347"><span class="rp-item-num">#5347</span><span class="rp-item-title">compile: a .svelte.ts module is refused for TypeScript errors that its emit erases</span><span class="rp-item-extra">2 comments · 2026-11-25</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/baseballyama/rsvelte/releases"><b>v0.9.0</b> <span class="rp-rel-tag">v0.9.0</span> <span class="rp-item-extra">2026-12-22</span></a><pre class="rp-pre">Minor Changes
-
-- 528c04a: The compiler takes dev: true for a component or a module, and hmr: true for a component, and writes what Svelte writes for them. The svelte.compile/client-dev, svelte.compile/server-dev, svelte.compile/client-hmr, svelte.compileModule/client-dev and svelte.compileModule/server-dev tasks write those builds.
-
-  An $inspect outside a statement of its own or a template tag is an error, inspect_invalid_placement, as in Svelte 5.62.
+  The rules of oxlint now read a  without an import or export as a module, as Svelte does.
 
  Patch Changes
 
-- 33d2cc5: rsvelte format formats Svelte files a little faster. It formats a template expression from the tree the component&#x27;s</pre></section>
+- 9ee9e26: compileModule now reads a .svelte.ts module with no import or export as module code, as Svelte does, so it rejects let await, let yield and delete x there. It also rejects a name tha</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/baseballyama__rsvelte.json">JSON</a></p></div>
 </main>
 

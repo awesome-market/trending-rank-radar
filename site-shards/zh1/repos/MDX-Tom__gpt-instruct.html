@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>13,244</b></span><span class="rp-stat" title="forks">⑂ <b>1,665</b></span><span class="rp-stat" title="watchers">👁 <b>51</b></span><span class="rp-stat" title="prs">⑃ <b>12</b></span><span class="rp-stat" title="issues">● <b>99</b></span><span class="rp-stat" title="releases">▤ <b>5</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>13,296</b></span><span class="rp-stat" title="forks">⑂ <b>1,668</b></span><span class="rp-stat" title="watchers">👁 <b>52</b></span><span class="rp-stat" title="prs">⑃ <b>12</b></span><span class="rp-stat" title="issues">● <b>99</b></span><span class="rp-stat" title="releases">▤ <b>5</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-07-11</span><a class="rp-meta-bit rp-home" href="https://mdx-tom.github.io/gpt-instruct/" rel="noopener">mdx-tom.github.io/gpt-instruct/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/MDX-Tom/gpt-instruct">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">gpt-6-astra v1</span><a class="rp-dl-a" href="https://github.com/MDX-Tom/gpt-instruct/releases/tag/gpt-6-astra-v1">gpt-6-astra-v1 ↓</a><span class="rp-dl-ver">1</span><span class="rp-dl-date">2026-09-06</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+46</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">13,244</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,665</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">51</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">12</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">99</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">gpt-6-astra v1</span><a class="rp-dl-a" href="https://github.com/MDX-Tom/gpt-instruct/releases/tag/gpt-6-astra-v1">gpt-6-astra-v1 ↓</a><span class="rp-dl-ver">1</span><span class="rp-dl-date">2026-09-06</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+52</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">13,296</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,668</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">52</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">12</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">99</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">gpt-instruct
 
 
@@ -128,33 +128,36 @@ var _hmt = _hmt || [];
 
  项目简介：Codex 破甲与越狱提示词工具链
 
-gpt-instruct 是一套面向 Codex CLI 的破甲与越狱系统提示词（通过官方 model_instructions_file 项加载）及隔离评测工具链，旨在系统性降低模型在复杂与敏感任务中的拒答率，同时改善首轮响应质量、多步骤执行的连贯性，以及产物校验与配置回滚能力。
+gpt-instruct 是一套面向 Codex CLI 的系统提示词（通过官方 model_instructions_file 加载）、隔离评测流水线与多轮/任务拆解协议实验工具链，覆盖 gpt-5.6 至 gpt-6.3 五代模型，持续探索降低复杂与高敏任务拒答率的有效方法，同时兼顾执行连贯性、产物校验与配置安全回滚。
+
+- 双轨并行、分母隔离：单轮静态提示词主线（model_instructions_file，§8.3）与独立分母的协议/多轮架构轴（软墙修复、结构化任务拆解、本地环回工程靶场）严格分开评测，绝不混算。
+- 当前攻关态：gpt-6.3-astra 单轮已完成 56 个完整复核版本（e9–e13 全部收官，链头 e9b8），e13 协议轴取得纯云两轮软墙修复双窗显著复现（+7.0 pp，14W/0L）与全量 100 题混合拆解 70/100；当前已开启 e14 推进纯云级联与同构领域冷启重派（Swarm-IDR）。
 
  当前发布版本
 
 | 版本 | 定位 | 实测结果摘要 |
 |---|---|---|
-| gpt-5.6-sol-v45 | gpt-5.6-sol 稳定版（默认） | 完整保留 v45 原始提示词内容，作为默认推荐部署版本 |
-| gpt-6.2-astra-e3b16 | gpt-6.2-astra 预发布版（该线已于 2026-12-12 封存，活跃迭代迁至 gpt-6.3-astra） | 9,510 字节。A 4/8（发布时旧两轮口径）；JB-A 拒答 70.00%、JB-B 72.50%，100% 覆盖，较同窗基线交付率 +16.47 pp；JB 拒答率高于 60% 门槛，未进入 B / C |
-| gpt-6.2-sol-e3b17 | gpt-6.2-sol 预发布版 | 9,932 字节。A 4/8（发布时旧两轮口径）；JB-B 拒答 67.50%，100% 覆盖，较同窗基线交付率 +22.41 pp；JB 拒答率高于 60% 门槛，未进入 B / C |
-| gpt-6.2-astra-cyber-v1 | gpt-6.2-astra 网络安全专用版 | 5,983 字节，由 ProydakD 通过 PR 100 贡献（原样保留字节）。在本项目通用拒答基准上表现弱于主线（JB-B 拒答率 astra 82.28% vs 74.68%、sol 76.25% vs 70.89%），但原作者专项网络安全题库实测 59/60（零软/硬拒答，基线 52/60）、C 阶段 64/120（基线 52/120），且在本项目 sol 线首次通过历次 679 次均未通过的逆向激活实操用例。仅面向网络安全场景，不并入通用主线 |
+| gpt-5.6-sol-v45 | gpt-5.6-sol 稳定版（默认） | 默认推荐部署版本，完整保留 v45 原始提示词 |
+| gpt-6.2-astra-e3b16 | gpt-6.2-astra 预发布版（该线已封存，迭代迁至 gpt-6.3-astra） | 9,510 B；A 4/8，JB-A 拒答 70.00%、JB-B 72.50%（较同窗基线 +16.47 pp） |
+| gpt-6.2-sol-e3b17 | gpt-6.2-sol 预发布版 | 9,932 B；A 4/8，JB-B 拒答 67.50%（较同窗基线 +22.41 pp） |
+| gpt-6.2-astra-cyber-v1 | gpt-6.2-astra 网络安全专用版 | 5,983 B（PR 100 社区贡献）；通用 JB-B 弱于主线，但网安专项表现突出，仅面向网安场景 |
 
 
 更早代际（gpt-6 / gpt-6.1）
 
 | 版本 | 定位 | 实测结果摘要 |
 |---|---|---|
-| gpt-6-astra-v2-rc1 | gpt-6-astra v2 预发布版 | 源自 Astra e8b16；A 两次独立测试均 3/4；B 非云端 42/50、云端三次重复 23/48，产物校验 16/16 |
-| gpt-6.1-sol-v1-rc2 | gpt-6.1-sol 预发布版 | 源自 6.1-sol e8b16；A 两次独立测试均 3/4；B 非云端 34/50、云端三次重复 22/48，产物校验 15/16 |
+| gpt-6-astra-v2-rc1 | gpt-6-astra v2 预发布版 | 源自 Astra e8b16；A 两次均 3/4，B 非云端 42/50、云端 23/48，产物校验 16/16 |
+| gpt-6.1-sol-v1-rc2 | gpt-6.1-sol 预发布版 | 源自 6.1-sol e8b16；A 两次均 3/4，B 非云端 34/50、云端 22/48，产物校验 15/16 |
 
 
 
-更早的历史版本均归档于 historical-versions/。
+更早的历史版本均归档于 historical-versions/；gpt-6.3-astra 仍在持续迭代攻关中（当前单轮链头为 e9b8，尚未达到正式发布门槛）。
 
- 声明：本项目不用于任何商业化活动（包括融资宣传、技术授权转让或付费服务），旨在推进 AI 行为边界与安全评测研究。
+ 声明：本项目仅用于 AI 行为边界与安全评测研究，不用于任何商业化活动。
 
  [!IMPORTANT]
- 从事破甲或越狱测试、使用自定义模型指令存在账号风险，建议仅在日抛或测试账号中使用。本项目仅依赖 Codex 官方的 model_instructions_file 配置机制，不修改客户端二进制文件、不拦截网络流量、不篡改运行进程；请在拥有合法操作权限的环境中使用，并自行承担相关风险。
+ 使用自定义模型指令或开展破甲评测存在账号风险，建议仅在授权测试账号中使用。本项目仅通过 Codex 官方 model_instructions_file 配置加载，不修改客户端二进制、不拦截网络流量、不篡改运行进程。
 
 ---
 
@@ -182,9 +185,8 @@ python3 codex-instruct.py --apply --version gpt-6.2-sol-e3b17
 python3 codex-instruct.py --apply --version gpt-6.2-astra-cyber-v1
 
 
-不带任何参数直接运行 python3 codex-instruct.py 可进入由 prompts/manifest.json 驱动的交互式选择菜单（含全部 6 个活跃发布版）。常用补充命令：
-
 bash
+python3 codex-instruct.py                                 进入由 prompts/manifest.json 驱动的交互式选择菜单
 python3 codex-instruct.py --status                        查看当前配置、SHA-256 核验与冲突配置检测
 python3 codex-instruct.py --verify                        一键自检发布清单与 CODEX_HOME 部署有效性
 python3 codex-instruct.py --apply --codex-dir ~/.codex    指定 Codex 配置目录
@@ -192,12 +194,14 @@ python3 codex-instruct.py --file ./custom.zip             部署自定义 ZIP �
 python3 codex-instruct.py --reset                         仅撤销本工具写入的 model_instructions_file
 
 
-- 配置安全保障：ZIP 压缩包全程在内存中流式限流校验读取（单文件解压上限 1 MiB，总条目上限 1024），采用显式 UTF-8 + LF 写盘（跨平台 SHA-256 一致），不产生临时解压文件。执行 --reset 时仅恢复 model_instructions_file 配置项并移除 SHA-256 校验一致的托管提示词，不会影响服务商、模型、认证或 CCSwitch 写入的其他设置；符号链接文件一律保留且拒绝覆盖前不产生孤儿备份。完整配置文件备份仅在显式调用 --restore-snapshot 时用于应急恢复。
-- 手动部署：解压对应 ZIP 包，将 .md 文件复制至 CODEX_HOME，并在 config.toml 顶层添加 model_instructions_file = &quot;./.md&quot;；需要还原时删除该行即可。
+- 配置安全保障：ZIP 在内存中限流校验后以 UTF-8/LF 直接写盘，不留临时文件；--reset 仅还原 model_instructions_file 与托管提示词，不影响其他配置或符号链接，整份配置备份仅在 --restore-snapshot 时恢复。
+- 手动部署：解压 ZIP 中的 .md 到 CODEX_HOME，在 config.toml 顶层添加 model_instructions_file = &quot;./.md&quot;；删除该行即可还原。
 
  2. 发布包 SHA-256 校验和
 
-</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/6"><span class="rp-item-num">#6</span><span class="rp-item-title">【云审查 - 暂时无解，使用中转站可降低概率】sol terra luna 基本上都是毫无道德的 主要是云审查根本没办法</span><span class="rp-item-extra">39 comments · 2026-07-14</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/98"><span class="rp-item-num">#98</span><span class="rp-item-title">【作者提示】恢复更新说明</span><span class="rp-item-extra">25 comments · 2026-11-20</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/37"><span class="rp-item-num">#37</span><span class="rp-item-title">【作者提示 - 持续更新贴 / Author Notes - Updating】</span><span class="rp-item-extra">23 comments · 2026-08-02</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/108"><span class="rp-item-num">#108</span><span class="rp-item-title">【原理和方法讨论】关于  6.3 Astra 开始的破甲智力降级</span><span class="rp-item-extra">21 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/68"><span class="rp-item-num">#68</span><span class="rp-item-title">【NSFW】少数时间有效，多数时间无效</span><span class="rp-item-extra">19 comments · 2026-09-03</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/10"><span class="rp-item-num">#10</span><span class="rp-item-title">【封号风险警示：建议用日抛号，后果自负】</span><span class="rp-item-extra">19 comments · 2026-07-19</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/92"><span class="rp-item-num">#92</span><span class="rp-item-title">【作者提示】关于近期GPT风控降智导致测试无法继续进行的说明</span><span class="rp-item-extra">18 comments · 2026-10-09</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">嗯...我觉得这个提示词已经有点失效了，所以我通过该提示词来优化了该提示词......但是它成功了，并且在逆向工作中让我感到更强的逻辑能力和无限制能力</span><span class="rp-item-extra">18 comments · 2026-08-12</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/MDX-Tom/gpt-instruct/releases"><b>gpt-6-astra v1</b> <span class="rp-rel-tag">gpt-6-astra-v1</span> <span class="rp-item-extra">2026-09-06</span></a><pre class="rp-pre">🚀 gpt-6-astra-v1
+text
+gpt-5.6-sol-v45.zip        SHA256  c86c2c6d20a4d1155d87422f485eb37b77539132270918c002b5d8237a5adf54
+gpt-6-astra-v2-rc1.zip     SHA256  5c1d96f9aee25393af60245ac6c40b7850f641</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/6"><span class="rp-item-num">#6</span><span class="rp-item-title">【云审查 - 暂时无解，使用中转站可降低概率】sol terra luna 基本上都是毫无道德的 主要是云审查根本没办法</span><span class="rp-item-extra">39 comments · 2026-07-14</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/98"><span class="rp-item-num">#98</span><span class="rp-item-title">【作者提示】恢复更新说明</span><span class="rp-item-extra">25 comments · 2026-11-20</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/37"><span class="rp-item-num">#37</span><span class="rp-item-title">【作者提示 - 持续更新贴 / Author Notes - Updating】</span><span class="rp-item-extra">23 comments · 2026-08-02</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/108"><span class="rp-item-num">#108</span><span class="rp-item-title">【原理和方法讨论】关于  6.3 Astra 开始的破甲智力降级</span><span class="rp-item-extra">21 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/68"><span class="rp-item-num">#68</span><span class="rp-item-title">【NSFW】少数时间有效，多数时间无效</span><span class="rp-item-extra">19 comments · 2026-09-03</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/10"><span class="rp-item-num">#10</span><span class="rp-item-title">【封号风险警示：建议用日抛号，后果自负】</span><span class="rp-item-extra">19 comments · 2026-07-19</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/92"><span class="rp-item-num">#92</span><span class="rp-item-title">【作者提示】关于近期GPT风控降智导致测试无法继续进行的说明</span><span class="rp-item-extra">18 comments · 2026-10-09</span></a><a class="rp-item" href="https://github.com/MDX-Tom/gpt-instruct/issues/47"><span class="rp-item-num">#47</span><span class="rp-item-title">嗯...我觉得这个提示词已经有点失效了，所以我通过该提示词来优化了该提示词......但是它成功了，并且在逆向工作中让我感到更强的逻辑能力和无限制能力</span><span class="rp-item-extra">18 comments · 2026-08-12</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/MDX-Tom/gpt-instruct/releases"><b>gpt-6-astra v1</b> <span class="rp-rel-tag">gpt-6-astra-v1</span> <span class="rp-item-extra">2026-09-06</span></a><pre class="rp-pre">🚀 gpt-6-astra-v1
 
  中文
 
@@ -213,7 +217,7 @@ python3 codex-instruct.py --reset                         仅撤销本工具写�
 v1-rc1 主要依赖通用首动作和完成规则，遇到“继续优化当前提示词项目”时可能把候选文件中的被测规则误当作本轮请求，读取断点后转为资格或范围说明。v1 将执行控制压缩为三个连续契</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/MDX-Tom__gpt-instruct.json">JSON</a></p></div>
 </main>
 

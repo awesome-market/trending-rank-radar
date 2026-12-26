@@ -112,18 +112,18 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Official library for RaBitQ vector quantization and approximate nearest-neighbor search, in C++ and Python.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>309</b></span><span class="rp-stat" title="forks">⑂ <b>82</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>295</b></span><span class="rp-stat" title="issues">● <b>47</b></span><span class="rp-stat" title="releases">▤ <b>34</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>309</b></span><span class="rp-stat" title="forks">⑂ <b>84</b></span><span class="rp-stat" title="watchers">👁 <b>3</b></span><span class="rp-stat" title="prs">⑃ <b>298</b></span><span class="rp-stat" title="issues">● <b>47</b></span><span class="rp-stat" title="releases">▤ <b>34</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/nearest-neighbor-search">nearest-neighbor-search</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/quantization">quantization</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/vector-search">vector-search</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/cpp">cpp</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/python">python</a><a class="rp-topic" href="https://github.com/topics/rabitq">rabitq</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/similarity-search">similarity-search</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">C++</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2025-06-04</span><a class="rp-meta-bit rp-home" href="https://vectordb-ntu.github.io/RaBitQ-Library/" rel="noopener">vectordb-ntu.github.io/RaBitQ-Library/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/VectorDB-NTU/RaBitQ-Library">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.10.1</span><a class="rp-dl-a" href="https://github.com/VectorDB-NTU/RaBitQ-Library/releases/tag/v0.10.1">v0.10.1 ↓</a><span class="rp-dl-ver">0.10.1</span><span class="rp-dl-date">2026-12-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">309</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">82</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">295</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">47</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">34</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v0.10.1</span><a class="rp-dl-a" href="https://github.com/VectorDB-NTU/RaBitQ-Library/releases/tag/v0.10.1">v0.10.1 ↓</a><span class="rp-dl-ver">0.10.1</span><span class="rp-dl-date">2026-12-17</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">309</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">84</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">3</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">298</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">47</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">34</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Vector search with quantization. Official library for C++ and Python.
 
 RaBitQ-Library provides vector indexes built on quantization: IVF-RaBitQ,
-HNSW-RaBitQ and SymphonyQG. Use them directly, or link the quantization
+HNSW-RaBitQ, SymphonyQG and IVF-SSD. Use them directly, or link the quantization
 components into your own search engine.
 
  Why RaBitQ-Library
@@ -138,8 +138,9 @@ components into your own search engine.
  Vector indexes
 
 Use the included indexes when you want construction, search, and save/load in one
-library. All three support L2, inner product and cosine, which normalizes vectors
-for you. Their structures, storage costs, and search parameters offer different
+library. IVF-RaBitQ, HNSW-RaBitQ and SymphonyQG support L2, inner product and cosine,
+which normalizes vectors for you; IVF-SSD supports L2 and inner product, in C++ on Linux only.
+Their structures, storage costs, and search parameters offer different
 QPS–recall tradeoffs.
 
 | Index | Search approach | Storage and updates |
@@ -147,6 +148,7 @@ QPS–recall tradeoffs.
 | IVF-RaBitQ | Partitioned search with batch scoring. | 1–9-bit codes or raw-vector reranking; add/remove. |
 | HNSW-RaBitQ | Graph traversal over quantized vectors. | 1–9-bit codes plus graph edges; add/remove and reserve. |
 | SymphonyQG | Graph search with batched distance estimation. | Raw or 4/8-bit storage; updates require rebuilding. |
+| IVF-SSD | Partitioned search with SSD reranking (RaBitQ-SSD). | A prefix of each one-bit code in memory, the rest of each multi-bit code or raw vectors on SSD; updates require rebuilding. |
 
 Native clustering methods prepare centroids and
 assignments for IVF-RaBitQ and HNSW-RaBitQ.
@@ -188,16 +190,7 @@ into their clusters. IDs identify added rows; distances here estimate squared L2
 distance, with smaller values first. Without nprobe, search probes
 num_clusters / 16 clusters (at least one); probe more for higher recall.
 Quantization remains approximate even when all clusters are probed.
-The complete quick start explains result handling,
-measures recall while varying nprobe, and shows save/load. Code written for
-0.9 runs on 0.10 with one exception, but 0.9 cannot read the indexes 0.10 creates; see the
-migration guide.
-
-For other indexes, see the HNSW-RaBitQ and
-SymphonyQG examples.
-
-
-Search text </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/183"><span class="rp-item-num">#183</span><span class="rp-item-title">Proposal: expose core quantization through a C API and a Python module</span><span class="rp-item-extra">3 comments · 2026-10-30</span></a><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/323"><span class="rp-item-num">#323</span><span class="rp-item-title">Build wheels for Python 3.15</span><span class="rp-item-extra">2 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/26"><span class="rp-item-num">#26</span><span class="rp-item-title">Question: Does RaBitQ support symmetric distance estimation from quantized codes?</span><span class="rp-item-extra">2 comments · 2025-10-20</span></a><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/220"><span class="rp-item-num">#220</span><span class="rp-item-title">Roadmap</span><span class="rp-item-extra">0 comments · 2026-11-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/VectorDB-NTU/RaBitQ-Library/releases"><b>v0.10.1</b> <span class="rp-rel-tag">v0.10.1</span> <span class="rp-item-extra">2026-12-17</span></a><pre class="rp-pre">What&#x27;s Changed
+The complete quick star</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/183"><span class="rp-item-num">#183</span><span class="rp-item-title">Proposal: expose core quantization through a C API and a Python module</span><span class="rp-item-extra">3 comments · 2026-10-30</span></a><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/26"><span class="rp-item-num">#26</span><span class="rp-item-title">Question: Does RaBitQ support symmetric distance estimation from quantized codes?</span><span class="rp-item-extra">2 comments · 2025-10-20</span></a><a class="rp-item" href="https://github.com/VectorDB-NTU/RaBitQ-Library/issues/220"><span class="rp-item-num">#220</span><span class="rp-item-title">Roadmap</span><span class="rp-item-extra">1 comments · 2026-11-02</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/VectorDB-NTU/RaBitQ-Library/releases"><b>v0.10.1</b> <span class="rp-rel-tag">v0.10.1</span> <span class="rp-item-extra">2026-12-17</span></a><pre class="rp-pre">What&#x27;s Changed
  Added
  feat(clustering): add opt-in max_rebuild_gap to QGEMeans by @TamimEhsan in https://github.com/VectorDB-NTU/RaBitQ-Library/pull/267
  Fixed
@@ -207,7 +200,7 @@ Search text </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class
  docs: document the HNSW M cap, path encoding and unchecksummed index sections by @gouyt13 in https://github.com/VectorDB-NTU/</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/VectorDB-NTU__RaBitQ-Library.json">JSON</a></p></div>
 </main>
 

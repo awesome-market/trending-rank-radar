@@ -112,17 +112,17 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Automate Docker container updates</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,030</b></span><span class="rp-stat" title="forks">⑂ <b>91</b></span><span class="rp-stat" title="watchers">👁 <b>10</b></span><span class="rp-stat" title="prs">⑃ <b>4,209</b></span><span class="rp-stat" title="issues">● <b>237</b></span><span class="rp-stat" title="releases">▤ <b>70</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>5,037</b></span><span class="rp-stat" title="forks">⑂ <b>91</b></span><span class="rp-stat" title="watchers">👁 <b>10</b></span><span class="rp-stat" title="prs">⑃ <b>4,218</b></span><span class="rp-stat" title="issues">● <b>238</b></span><span class="rp-stat" title="releases">▤ <b>70</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://github.com/topics/community-project">community-project</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/docker">docker</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/go">go</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/golang">golang</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Go</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2025-01-16</span><a class="rp-meta-bit rp-home" href="http://watchtower.nickfedor.com/" rel="noopener">watchtower.nickfedor.com/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/nicholas-fedor/watchtower">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.26.0</span><a class="rp-dl-a" href="https://github.com/nicholas-fedor/watchtower/releases/tag/v1.26.0">v1.26.0 ↓</a><span class="rp-dl-ver">1.26.0</span><span class="rp-dl-date">2026-12-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+27</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+137</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">5,030</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">91</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">10</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">4,209</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">237</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">70</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v1.26.0</span><a class="rp-dl-a" href="https://github.com/nicholas-fedor/watchtower/releases/tag/v1.26.0">v1.26.0 ↓</a><span class="rp-dl-ver">1.26.0</span><span class="rp-dl-date">2026-12-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+7</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+30</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+138</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">5,037</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">91</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">10</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">4,218</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">238</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">70</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Watchtower
 
-  Automate Docker container image updates
+  Automate Docker container updates
   
 
   
@@ -131,139 +131,44 @@ var _hmt = _hmt || [];
   
   
   
-  
 
 
 
- Quick Start
+Watchtower checks your running Docker containers for new images. When it finds one, it pulls the image and replaces the container with a new one that has the same options.
 
-With watchtower you can update the running version of your containerized app simply by pushing a new image to the Docker Hub or your own image registry.
+It suits homelabs, media centers, and local development environments. It isn&#x27;t a good fit for commercial or production environments.
 
-Watchtower will pull down your new image, gracefully shut down your existing container and restart it with the same options that were used when it was deployed initially. Run the watchtower container with the following command:
+ Requirements
 
-console
-$ docker run --detach \
+| Component     | Supported                                          |
+|:--------------|:---------------------------------------------------|
+| Docker        | 24.0 or later (Engine API 1.43)                    |
+| Architectures | amd64, i386, armhf, arm64v8, and riscv64 |
+
+ Quickstart
+
+bash
+docker run --detach \
     --name watchtower \
+    --restart unless-stopped \
     --volume /var/run/docker.sock:/var/run/docker.sock \
     nickfedor/watchtower
 
 
-Watchtower is intended to be used in homelabs, media centers, local dev environments, and similar. We do not recommend using Watchtower in a commercial or production environment.
-If that is you, you should be looking into using Kubernetes enabled with CI/CD, such as onedr0p&#x27;s Talos Linux with FluxCD setup here.
-
-⚠️ Note: It is recommended to use the latest version of Docker. You can check your host&#x27;s Docker version using the CLI command docker version.
-This version of Watchtower has been tested to support v1.43 and higher; however, don&#x27;t be surprised if you experience unexpected behavior when attempting to use newer features on older versions of Docker.
-This version autonegotiates the API version by default. If the Docker API Version configuration option is explicitly set, Watchtower validates the version and falls back to autonegotiation on failure.
-
- Supported Architectures
-
-Watchtower supports the following architectures for its Docker images:
-
-- amd64
-- i386
-- armhf
-- arm64v8
-- riscv64
+The quickstart page also covers Docker Compose.
 
  Documentation
 
-The full documentation is available at .
+The documentation is at .
 
+ Getting help and contributing
 
+- Ask questions in the discussions.
+- Report bugs and request features in the issues.
+- Read the contributing guide before you open a pull request.
+- Report vulnerabilities as the security policy describes.
 
- Star History
-
-
- 
-   
-   
-   
- 
-
-
- Contributors
-
-Thanks goes to these wonderful people (emoji key):
-
-
-
-
-
-  
-    
-      Nicholas Fedor💻 📖 🚧 👀
-      Dirk Kok💻
-      nils måsén💻 📖 🚧 👀
-      Simon Aronsson💻 📖 🚧 👀
-      James⚠️ 🤔
-      Florian👀 📖
-      Brian DeHamer💻 🚧
-    
-    
-      Ross Cadogan💻
-      stffabi💻 🚧
-      Austin📖
-      David Gardner👀 📖
-      Tanguy ⧓ Herrmann💻
-      Rodrigo Damazio Bovendorp💻 📖
-      Ryan Kuba🚇
-    
-    
-      cnrmck📖
-      Harry Walter💻
-      Robotex📖
-      Gerald Pape📖
-      fomk💻
-      Sven Gottwald🚇
-      techknowlogick💻
-    
-    
-      waja📖
-      Scott Albertson📖
-      Jason Huddleston📖
-      Napster💻
-      Maxim💻 📖
-      Max Schmitt📖
-      cron410📖
-    
-    
-      Paulo Henrique📖
-      Kaleb Elwert📖
-      Bill Butler📖
-      Mario Tacke💻
-      Mark Woodbridge💻
-      Ansem93📖
-      Luka Peschke💻 📖
-    
-    
-      Zois Pagoulatos💻 👀 🚧
-      Alexandre Menif💻
-      Andrey📖
-      Armando Lüscher📖
-      Ryan Budke📖
-      Kaloyan Raev💻 ⚠️
-      sixth📖
-    
-    
-      Gina Häußge💻
-      Max H.💻
-      Jungkook Park📖
-      Jan Kristof Nidzwetzki📖
-      lukas💻
-      Ameya Shenoy💻
-      Raymon de Looff💻
-    
-    
-      John Clayton💻
-      Germs2004📖
-      Lukas Willburger💻
-      Oliver Cervera📖
-      Victor Moura⚠️ 💻 📖
-      Maximilian Brandau💻 ⚠️
-      Andrew📖
-    
-    
- </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/issues/96"><span class="rp-item-num">#96</span><span class="rp-item-title">Dependency Dashboard</span><span class="rp-item-extra">0 comments · 2025-03-12</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3970"><span class="rp-item-num">#3970</span><span class="rp-item-title">How do I change the email subject?</span><span class="rp-item-extra">1 comments · 2026-11-19</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3717"><span class="rp-item-num">#3717</span><span class="rp-item-title">Per-container schedules and container events as two separate, opt-in capabilities</span><span class="rp-item-extra">2 comments · 2026-11-11</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3043"><span class="rp-item-num">#3043</span><span class="rp-item-title">&quot;latest&quot; a requirement, or should it work with a specific image tag specified?</span><span class="rp-item-extra">2 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2526"><span class="rp-item-num">#2526</span><span class="rp-item-title">Docker Compose Jobs and Watchtower</span><span class="rp-item-extra">0 comments · 2026-10-06</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2503"><span class="rp-item-num">#2503</span><span class="rp-item-title">Beautiful compact Notification Report Message - much more readable than the Default</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2405"><span class="rp-item-num">#2405</span><span class="rp-item-title">PR #2106 appears to be dead code: isEngineGeneratedMAC can never match a MAC decoded from the Docker API</span><span class="rp-item-extra">1 comments · 2026-09-18</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2373"><span class="rp-item-num">#2373</span><span class="rp-item-title">Notification not send when I use a custom template</span><span class="rp-item-extra">3 comments · 2026-09-11</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2259"><span class="rp-item-num">#2259</span><span class="rp-item-title">Rate limit</span><span class="rp-item-extra">1 comments · 2026-08-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/nicholas-fedor/watchtower/releases"><b>v1.26.0</b> <span class="rp-rel-tag">v1.26.0</span> <span class="rp-item-extra">2026-12-23</span></a><pre class="rp-pre">What&#x27;s Changed
+ Star history</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/issues/4534"><span class="rp-item-num">#4534</span><span class="rp-item-title">Notification retry</span><span class="rp-item-extra">1 comments · 2026-12-25</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/issues/96"><span class="rp-item-num">#96</span><span class="rp-item-title">Dependency Dashboard</span><span class="rp-item-extra">0 comments · 2025-03-12</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3970"><span class="rp-item-num">#3970</span><span class="rp-item-title">How do I change the email subject?</span><span class="rp-item-extra">1 comments · 2026-11-19</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3717"><span class="rp-item-num">#3717</span><span class="rp-item-title">Per-container schedules and container events as two separate, opt-in capabilities</span><span class="rp-item-extra">2 comments · 2026-11-11</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/3043"><span class="rp-item-num">#3043</span><span class="rp-item-title">&quot;latest&quot; a requirement, or should it work with a specific image tag specified?</span><span class="rp-item-extra">2 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2526"><span class="rp-item-num">#2526</span><span class="rp-item-title">Docker Compose Jobs and Watchtower</span><span class="rp-item-extra">0 comments · 2026-10-06</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2503"><span class="rp-item-num">#2503</span><span class="rp-item-title">Beautiful compact Notification Report Message - much more readable than the Default</span><span class="rp-item-extra">0 comments · 2026-10-02</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2405"><span class="rp-item-num">#2405</span><span class="rp-item-title">PR #2106 appears to be dead code: isEngineGeneratedMAC can never match a MAC decoded from the Docker API</span><span class="rp-item-extra">1 comments · 2026-09-18</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2373"><span class="rp-item-num">#2373</span><span class="rp-item-title">Notification not send when I use a custom template</span><span class="rp-item-extra">3 comments · 2026-09-11</span></a><a class="rp-item" href="https://github.com/nicholas-fedor/watchtower/discussions/2259"><span class="rp-item-num">#2259</span><span class="rp-item-title">Rate limit</span><span class="rp-item-extra">1 comments · 2026-08-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/nicholas-fedor/watchtower/releases"><b>v1.26.0</b> <span class="rp-rel-tag">v1.26.0</span> <span class="rp-item-extra">2026-12-23</span></a><pre class="rp-pre">What&#x27;s Changed
 
  [!IMPORTANT]
  This release changes some HTTP API responses, so check any script or client that reads them.
@@ -276,7 +181,7 @@ Thanks goes to these wonderful people (emoji key):
  Suc</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-25T19:30:44Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/nicholas-fedor__watchtower.json">JSON</a></p></div>
 </main>
 
