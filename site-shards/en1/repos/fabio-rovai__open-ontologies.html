@@ -112,24 +112,20 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>3,588</b></span><span class="rp-stat" title="forks">⑂ <b>407</b></span><span class="rp-stat" title="watchers">👁 <b>24</b></span><span class="rp-stat" title="prs">⑃ <b>342</b></span><span class="rp-stat" title="issues">● <b>192</b></span><span class="rp-stat" title="releases">▤ <b>17</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>3,599</b></span><span class="rp-stat" title="forks">⑂ <b>410</b></span><span class="rp-stat" title="watchers">👁 <b>24</b></span><span class="rp-stat" title="prs">⑃ <b>353</b></span><span class="rp-stat" title="issues">● <b>194</b></span><span class="rp-stat" title="releases">▤ <b>18</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ai-native">ai-native</a><a class="rp-topic" href="https://github.com/topics/description-logics">description-logics</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/knowledge-graph">knowledge-graph</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/mcp">mcp</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/mcp-server">mcp-server</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/ontology">ontology</a><a class="rp-topic" href="https://github.com/topics/owl">owl</a><a class="rp-topic" href="https://github.com/topics/owl2">owl2</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Rust</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-03-09</span><a class="rp-meta-bit rp-home" href="https://tesseractsemantics.com" rel="noopener">tesseractsemantics.com</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/fabio-rovai/open-ontologies">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v2.2.0</span><a class="rp-dl-a" href="https://github.com/fabio-rovai/open-ontologies/releases/tag/v2.2.0">v2.2.0 ↓</a><span class="rp-dl-ver">2.2.0</span><span class="rp-dl-date">2026-12-20</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+6</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">3,588</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">407</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">342</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">192</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v3.0.0</span><a class="rp-dl-a" href="https://github.com/fabio-rovai/open-ontologies/releases/tag/v3.0.0">v3.0.0 ↓</a><span class="rp-dl-ver">3.0.0</span><span class="rp-dl-date">2026-12-27</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+11</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">3,599</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">410</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">24</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">353</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">194</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">18</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Open Ontologies
 
 
-  Open Ontologies lets you plan a change to a production ontology and see every consequence before you apply it.
-  Then you can give the reviewer a proof they can check without having to trust you.
-  Open Ontologies is written in Rust and ships as a single binary.
-
-
-
-  tesseractsemantics.com
+  Open Ontologies reads your documents into a knowledge graph your AI agent can trust.
+  Every fact in the graph retains its sentence from the original document, and if there are two documents that disagree on a fact, you will see both.
+  It is a single binary in Rust, released under the MIT licence. You can use it from Claude Code, Claude Desktop, Cursor or the command line.
 
 
 
@@ -161,66 +157,63 @@ var _hmt = _hmt || [];
 
 ---
 
+ Install
 
-  
+This is a simple installation process. You will need to download a single file for your operating system (macOS, Linux or Windows), and that is it.
 
+bash
+ macOS (Apple silicon or Intel)
+curl -L -o open-ontologies &quot;https://github.com/fabio-rovai/open-ontologies/releases/latest/download/open-ontologies-$(uname -m | sed s/arm64/aarch64/)-apple-darwin&quot;
+chmod +x open-ontologies &amp;&amp; sudo mv open-ontologies /usr/local/bin/
 
- See the engine at work
-
-
-  
-
-
-In the demo, three triples go in, and three come out. A person asserts only that
-ex:Northwind is in a sanctioned jurisdiction. The engine derives that it
-needs enhanced due diligence. Someone else can check the derivation without
-having to trust you, this engine, or the model that wrote the ontology.
-
-In the last few seconds, someone forges one conclusion and leaves the two
-premises exactly as they were. The same checker rejects it and names the rule.
-Every line in that terminal is what oo-horn printed for the fixtures in
-tests/fixtures/horn/supplier/, and a test
-reruns it and fails if the animation and the checker ever disagree.
-
- With a proof and without one
-
-| | An ordinary reasoner | Open Ontologies |
-| --- | --- | --- |
-| The answer | Northwind needs enhanced due diligence | the same answer |
-| Why the answer holds | &quot;the reasoner says so&quot; | a certificate that names each rule and each premise |
-| Who can check the answer | another implementation might agree, and some reasoners explain their answers, but neither can go through a verified checker | anyone, using a checker that shares no code with the engine |
-| If the engine has a bug | a second implementation may disagree, which only tells you that one of the two is wrong | the checker rejects the answer, exit 1 |
-| If someone edits the output | there&#x27;s no way to spot the edit | the checker rejects it and names the line and the rule |
-| If you wrote one of the rules yourself | the report looks the same | the verdict changes, and a test checks that it does |
-| What an auditor gets | a screenshot | a file they can check again themselves |
-| Guarantee on an unsatisfiability answer | asserted | none, and the tool says so |
-
-Everything the tool measured is labelled as measured. A prover&#x27;s opinion is
-never labelled as if the checker had accepted it. See what the tool proves, and
-what it doesn&#x27;t.
-
- What the tool does
-
-| Capability | What you get |
-| --- | --- |
-| Reason over OWL and RDFS | Materialised inferences and a derivation certificate that a verified checker accepts |
-| Use your own rules | Your SWRL, RIF Core or Horn-table rules are evaluated, and the verdict records that they were yours |
-| Validate against SHACL | A report from an evaluator measured against the W3C test suite |
-| Ask if something is satisfiable | A finite model that has been replayed and checked, instead of a bare yes |
-| Ask if somet</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/523"><span class="rp-item-num">#523</span><span class="rp-item-title">Did we describe your Lean checker correctly?</span><span class="rp-item-extra">4 comments · 2026-12-22</span></a><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/501"><span class="rp-item-num">#501</span><span class="rp-item-title">Request a CVE ID for published advisory GHSA-4rr5-47cj-4j9c</span><span class="rp-item-extra">2 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/584"><span class="rp-item-num">#584</span><span class="rp-item-title">onto_extract_scaffold marks every property optional, so onto_extract_validate never reports a missing required field</span><span class="rp-item-extra">0 comments · 2026-12-26</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/fabio-rovai/open-ontologies/releases"><b>v2.2.0</b> <span class="rp-rel-tag">v2.2.0</span> <span class="rp-item-extra">2026-12-20</span></a><pre class="rp-pre">Added
-
-- onto_marketplace can search and install versioned releases from
-  ohi, and checks each file&#x27;s hash before loading it.
-  The curated catalogue and the community registry only store a URL, with no
-  version or hash, so the same id can load a different file next time without
-  anyone noticing. The new search action finds the latest ohi release of
-  each ontology matching query and returns its reference
-  (w3c/prov-o@2013) and release page. install accepts that reference as
-  id. ohi references always contain a / and curated and community ids
-  never do, so they can&#x27;t clash; a test checks</pre></section>
+ Linux (x86_64)
+curl -L -o open-ontologies https://github.com/fabio-rovai/open-ontologies/releases/latest/download/open-ontologies-x86_64-unknown-linux-gnu
+chmod +x open-ontologies &amp;&amp; sudo mv open-ontologies /usr/local/bin/
 
 
-<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
+In order to install Open Ontologies on Windows, download open-ontologies-x86_64-pc-windows-msvc.exe from the latest release (see docs/windows.md for details). Docker, building from source and the Python package are covered further down, in the section for ontology engineers.
+
+ Read your own documents
+
+This is a simple tool that you point at a folder of PDFs, Word files, web pages, Markdown or text. We keep a fact only when its sentence is really in the document, and we store that sentence with the fact.
+
+ From Claude Code, with no key
+
+You don&#x27;t need an API key in Claude Code because your own agent reads the information. To use the server, add it with the command below, then ask Claude to read a folder and list the contradictions.
+
+bash
+claude mcp add --transport stdio open-ontologies -- open-ontologies serve
+
+
+text
+Read the documents in ./docs with open-ontologies and list any contradictions.
+
+
+The agent reads the text and proposes the facts. The engine checks each quote against the document and saves only the fact that it can verify, and drops any fact whose quote it cannot find in the document. For Claude Desktop, Cursor and other clients, see docs/quickstart.md.
+
+ From the command line
+
+To use it from the command line, you will need a model to read with. You can use any OpenAI-compatible endpoint (like OpenAI, a local Ollama, or your own server). You set the address and the model name, then run read on a folder.
+
+bash
+export ONTO_LLM_BASE_URL=http://localhost:11434/v1    a local Ollama; leave it unset to use OPENAI_API_KEY
+export ONTO_LLM_MODEL=qwen2.5:14b                      any model your endpoint serves
+open-ontologies read ./docs
+
+
+The output below was print</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/523"><span class="rp-item-num">#523</span><span class="rp-item-title">Did we describe your Lean checker correctly?</span><span class="rp-item-extra">4 comments · 2026-12-22</span></a><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/501"><span class="rp-item-num">#501</span><span class="rp-item-title">Request a CVE ID for published advisory GHSA-4rr5-47cj-4j9c</span><span class="rp-item-extra">2 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/fabio-rovai/open-ontologies/issues/591"><span class="rp-item-num">#591</span><span class="rp-item-title">With idle_ttl_secs above 0, 68 tools use an evicted store without restoring it, so reads see no triples and writes are lost</span><span class="rp-item-extra">0 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/fabio-rovai/open-ontologies/releases"><b>v3.0.0</b> <span class="rp-rel-tag">v3.0.0</span> <span class="rp-item-extra">2026-12-27</span></a><pre class="rp-pre">Added
+
+- onto_justify now accepts profile owl-dl and uses the tableau as its
+  oracle. It explains four kinds of target: (1) a class that is unsatisfiable,
+  (2) a subclass relation between two named classes, (3) an individual&#x27;s type
+  and (4) the inconsistency of the whole ontology. It searches the locality
+  module of the target, and finds the first justification with QuickXplain and
+  the rest with Reiter&#x27;s hitting-set tree. The number of justifications, oracle
+  calls and time is limited by max_justifications, max_oracle_calls and
+  max_seconds respectively. It never reads a run that ran o</pre></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-27T18:40:19Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/fabio-rovai__open-ontologies.json">JSON</a></p></div>
 </main>
 

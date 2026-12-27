@@ -109,17 +109,17 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/chaonengluo1999-prog">chaonengluo1999-prog</a>
         <span class="rp-sep">/</span><span class="rp-name">mmrt</span>
       </h1>
-      <div class="rp-head-chips"></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=daily">daily <b>#4</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#3</b></a></div>
     </div>
     <p class="rp-desc">This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>3,443</b></span><span class="rp-stat" title="forks">⑂ <b>71</b></span><span class="rp-stat" title="watchers">👁 <b>33</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>1</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>4,893</b></span><span class="rp-stat" title="forks">⑂ <b>120</b></span><span class="rp-stat" title="watchers">👁 <b>33</b></span><span class="rp-stat" title="prs">⑃ <b>0</b></span><span class="rp-stat" title="issues">● <b>1</b></span><span class="rp-stat" title="releases">▤ <b>0</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">NOASSERTION</span><span class="rp-meta-bit">Created 2026-11-03</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/chaonengluo1999-prog/mmrt">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num down">-1,910</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">3,443</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">71</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">33</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1,450</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num down">-460</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">4,893</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">120</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">33</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">MMRT - Multi-Modal Recognition Transformer
 
 多模态手语识别翻译系统 | Sign Language Recognition &amp; Translation System
@@ -199,33 +199,6 @@ Gloss 序列 (Sign Language Glosses)
 
 ---
 
- 📊 视频模型评估结果（CSL-Daily）
-
-数据集: CSL-Daily (8:2 随机划分)  
-测试样本: 454  
-评估时间: 2026-04-19
-
- 核心指标
-
-| 指标 | 原评估记录 | 评估对象 |
-|---|---|---|
-| Gloss 准确率 | 90.05% | 视频识别输出的 Gloss 序列 |
-| Gloss WER | 9.95% | Gloss 序列的词错误率 |
-| BLEU-4 | 36.35% | 中文译文与参考译文的匹配程度 |
-| CPU 推理耗时 | 1.19 s/样本 | 视频模型单样本推理 |
-
-穿戴设备的融合识别、双向翻译和端到端响应需按各自的指标单独验证。接口示例中的 vocab_size 表示模型词表大小，项目语料库的词汇量与核心概念覆盖量需另行统计。
-
- 翻译策略分布
-
-- Tier 1 (精确匹配): 8.6% - 训练集中完全匹配的 gloss 序列
-- Tier 2 (模糊+LLM): 4.0% - 编辑距离 ≤1 的模糊匹配 + LLM 精修
-- Tier 3 (LLM翻译): 87.4% - 检索增强的 LLM 翻译
-
-详细评估报告: data/eval_results.json
-
----
-
  🚀 快速开始
 
  环境要求
@@ -287,10 +260,64 @@ bash
  1. 启动后端 API (端口 8000)
 python backend/main.py
 
- 2. 启动前端 (端口</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/chaonengluo1999-prog/mmrt/issues/2"><span class="rp-item-num">#2</span><span class="rp-item-title">User Feedback &amp; Suggestions</span><span class="rp-item-extra">3 comments · 2026-12-15</span></a></div></section>
+ 2. 启动前端 (端口 5173)
+cd frontend
+npm run dev
+
+ 3. 访问 http://localhost:5173
 
 
-<p class="rp-meta">Snapshot: 2026-12-26T18:34:39Z · Data license Apache-2.0 ·
+---
+
+ 📡 API 文档
+
+ POST /api/predict
+
+手语视频识别与翻译
+
+请求:
+bash
+curl -X POST http://localhost:8000/api/predict \
+  -F &quot;file=@video.mp4&quot;
+
+
+响应:
+json
+{
+  &quot;glosses&quot;: [&quot;今天&quot;, &quot;下雨&quot;, &quot;爷爷&quot;, &quot;钓&quot;, &quot;鱼&quot;, &quot;去&quot;, &quot;不&quot;],
+  &quot;text&quot;: &quot;今天下雨，爷爷不去钓鱼。&quot;,
+  &quot;confidence&quot;: 0.92,
+  &quot;tier&quot;: 3,
+  &quot;processing_time&quot;: 1.23
+}
+
+
+ POST /api/tts
+
+文本转语音 (多方言支持)
+
+请求:
+json
+{
+  &quot;text&quot;: &quot;今天下雨，爷爷不去钓鱼。&quot;,
+  &quot;voice&quot;: &quot;zh-CN-XiaoxiaoNeural&quot;
+}
+
+
+响应: MP3 音频流
+
+ GET /api/stats
+
+系统统计信息
+
+响应:
+json
+{
+  &quot;model&quot;: &quot;MMRT&quot;,
+  &quot;vocab_size&quot;: 2000</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/chaonengluo1999-prog/mmrt/issues/2"><span class="rp-item-num">#2</span><span class="rp-item-title">User Feedback &amp; Suggestions</span><span class="rp-item-extra">3 comments · 2026-12-15</span></a></div></section>
+
+
+<p class="rp-meta">Snapshot: 2026-12-27T18:40:19Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/chaonengluo1999-prog__mmrt.json">JSON</a></p></div>
 </main>
 
