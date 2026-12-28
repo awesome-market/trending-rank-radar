@@ -112,29 +112,49 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Self-evolving memory palace for AI agents — persistent memory with automatic learning, knowledge graph, and multi-agent support</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>299</b></span><span class="rp-stat" title="forks">⑂ <b>9</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>2</b></span><span class="rp-stat" title="issues">● <b>0</b></span><span class="rp-stat" title="releases">▤ <b>1</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>299</b></span><span class="rp-stat" title="forks">⑂ <b>9</b></span><span class="rp-stat" title="watchers">👁 <b>9</b></span><span class="rp-stat" title="prs">⑃ <b>6</b></span><span class="rp-stat" title="issues">● <b>0</b></span><span class="rp-stat" title="releases">▤ <b>4</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-05-26</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/a2328275243/mempalace-evolve">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">MemPalace Evolve v0.2.0 · Windows 离线安装版与免安装版</span><a class="rp-dl-a" href="https://github.com/a2328275243/mempalace-evolve/releases/tag/v0.2.0">MemPalace-0.2.0 ↓</a><span class="rp-dl-ver">0.2.0</span><span class="rp-dl-date">2026-12-26</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">MemPalace Evolve v0.5.0 · 中文语义检索、BM25 与深度重排</span><a class="rp-dl-a" href="https://github.com/a2328275243/mempalace-evolve/releases/tag/v0.5.0">MemPalace-0.5.0 ↓</a><span class="rp-dl-ver">0.5.0</span><span class="rp-dl-date">2026-12-28</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">9</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">6</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">---
 
  MemPalace Evolve
 
 Download for Windows x64 · 简体中文
 
+!Local Chinese retrieval with evidence and reranking, sample notes
+
+Version 0.5.0 combines local Chinese BGE vectors with BM25. The default
+hybrid mode also weighs phrases, model numbers and lifecycle status.
+Deep mode uses a multilingual cross-encoder on the first 12 candidates.
+Both Windows bundles include the models. The first Chinese query builds
+an in-memory index without modifying existing Chroma embeddings.
+
+Retrieval evaluation and reproduction · Chinese encoder · BM25 · Reranker
+
+!Windows desktop dashboard with sample data
+
 Choose Setup.exe for a per-user installation, or extract the full
 Portable.zip and open MemPalace.exe. Both include Python and the MiniLM
-model. Type a note, then enter /search followed by a few words from the note.
-Type /quit to exit. The two packages share %LOCALAPPDATA%\MemPalace Evolve\Data.
+model. Click 新建记忆 to write a note, choose a category, and select 保存记忆.
+The desktop interface is in Chinese. Drop documents into the library, explore
+graph relationships, review evolution proposals and restore edits or deleted
+notes. 备份与恢复 offers full ZIP snapshots and JSON note transfers.
+The two packages share %LOCALAPPDATA%\MemPalace Evolve\Data with previous Windows versions.
 Uninstalling preserves your notes.
 
-Run .\MemPalace.exe mcp-config from the application folder to print an MCP
-configuration with the correct executable path. See QuickStart.txt for
-backup instructions and the optional local HTTP service.
+Use AI 客户端 to preview and confirm local MCP configuration. Desktop, MCP
+and REST now share a local service. Close those clients before opening the same
+directory with a direct SDK instance or the legacy terminal, MemPalace-CLI.exe.
+See QuickStart.txt for details.
+
+!Interactive graph with sample data
+
+Library and revision history · File import and MCP clients · Shared service and full backups
 
 MemPalace Evolve is a local-first long-term memory layer for AI agents. It
 stores durable facts, retrieves relevant context, tracks relationships, and
@@ -178,69 +198,32 @@ memory = MemPalace(&quot;./.mempalace&quot;, wing=&quot;payments-service&quot;)
 
 memory.remember(
     &quot;Authentication uses short-lived JWT access tokens.&quot;,
-    room=&quot;decisions&quot;,
-    metadata={&quot;owner&quot;: &quot;platform&quot;},
-    source=&quot;architecture-review&quot;,
-    tags=[&quot;auth&quot;, &quot;security&quot;],
-)
+    room=</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/a2328275243/mempalace-evolve/releases"><b>MemPalace Evolve v0.5.0 · 中文语义检索、BM25 与深度重排</b> <span class="rp-rel-tag">v0.5.0</span> <span class="rp-item-extra">2026-12-28</span></a><pre class="rp-pre">Windows 中文桌面版
 
-memory.add_fact(&quot;payments-service&quot;, &quot;uses&quot;, &quot;JWT&quot;)
+下载 Windows x64 安装程序　·　下载免安装 ZIP　·　SHA256 校验清单
 
-for result in memory.recall(&quot;How does authentication work?&quot;, room=&quot;decisions&quot;):
-    print(result[&quot;content&quot;])
+Windows 10 / 11 x64。安装后打开桌面快捷方式，或完整解压 ZIP 后双击 MemPalace.exe。两个版本都内置 Python、中文 BGE、原 MiniLM 与多语交叉编码器，可离线搜索。
 
+!中文问题和排序依据，使用虚构样本
 
-For a complete runnable script, run python examples/sdk_basic.py.
+ 怎么选搜索方式
 
- MCP Client Setup
+- 智能混合 为默认模式，按语义和 BM25 各取最多 80 个候选，按名次融合，并结合短语、词面覆盖、型号数字、时效和记忆状态重排。
+- 深度重排 用本机交叉编码器对前 12 个候选逐一复核，适合相似答案较多的查询，耗时更长。
+- 语义 适合同义表达。BM25 适合型号、数字、版本及错误码。精确 用于查找原文。
+- 结果详情显示各路排名、匹配依据和分数。分数用于同一次搜索内的比较，不代表答案正确率。
+- 修复不同型号、不同数值的近似记忆可能被误合并的问题。只更新访问时间时不再重新生成正文向量。
 
-Add this configuration to an MCP-capable client, then restart that client.
+ 实际 SDK 检索评测
 
-json
-{
-  &quot;mcpServers&quot;: {
-    &quot;mempalace&quot;: {
-      &quot;command&quot;: &quot;mempalace-mcp&quot;,
-      &quot;env&quot;: {
-        &quot;MEMPALACE_PATH&quot;: &quot;.mempalace&quot;,
-        &quot;MEMPALACE_WING&quot;: &quot;payments-service&quot;
-      }
-    }
-  }
-}
+每个单元格依次为首条和前五条命中率。两个任务分别计分。
+
+| 任务 | v0.4.0 | v0.5.0 智能混合 | v0.5.0 深度重排 |
+|---|---:|---:|---:|
+| 原创模拟记忆，1,056 条候选，132 个问题 | 15.91% / 31.</pre></section>
 
 
-A successful connection exposes tools including remember, recall,
-batch_remember, batch_recall, add_fact, query_entity, forget, and
-evolve. Store one test fact, ask the client to recall it, and confirm that
-the result is returned from the configured wing.
-
- REST API
-
-Start an authenticated service for one memor</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/a2328275243/mempalace-evolve/releases"><b>MemPalace Evolve v0.2.0 · Windows 离线安装版与免安装版</b> <span class="rp-rel-tag">v0.2.0</span> <span class="rp-item-extra">2026-12-26</span></a><pre class="rp-pre">Windows 用户从这里开始
-
-下载安装程序（Windows x64）　·　下载免安装 ZIP
-
-适用于 Windows 10 / 11 x64。两个版本都内置 Python 3.13 和 MiniLM 语义模型，无需自己配置 Python。基础存储、检索和知识图谱可以离线使用。
-
-1. 安装后打开 MemPalace Evolve，或完整解压 ZIP 后双击 MemPalace.exe。
-2. 在交互窗口中输入 订单数据保存在 PostgreSQL 并按回车。
-3. 输入 /search PostgreSQL 找回刚才的记录。输入 /help 查看命令，输入 /quit 退出。
-
-首次搜索会加载本机模型。两个版本默认共用 %LOCALAPPDATA%\MemPalace Evolve\Data，卸载保留数据。备份前请先关闭程序。已有其他版本数据的用户请先备份原目录，再通过 MEMPALACE_PATH 指定该目录。
-
-在程序目录打开 PowerShell，即可运行以下命令。
-
-powershell
-.\MemPalace.exe doctor
-.\MemPalace.exe demo
-.\MemPalace.exe mcp-config
-
-
-mcp-config 只打印配置。请把生成的条目合并到受信任的 AI 客户端中，移动目录后重新生成。Windows 程序未使用代码签名证书</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-27T18:40:19Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-28T23:36:20Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/a2328275243__mempalace-evolve.json">JSON</a></p></div>
 </main>
 

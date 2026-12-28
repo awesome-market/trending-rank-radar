@@ -122,12 +122,6 @@ var _hmt = _hmt || [];
 <section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num">299</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">29</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">8</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">19</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">MaAS: Multi-agent Architecture Search via Agentic Supernet
 
- 📰 News
-
-- 🎉 Updates (2025-05-03) MaAS is accepted as ICML&#x27;25 Oral (Top ~1% among 12,107 submissions)!
-- 🚩 Updates (2025-02-06) Initial upload to arXiv (see PDF).
-
-
  🤔 What is Agentic Supernet?
 
 We for the first time shift the paradigm of automated multi-agent system design from seeking a (possibly non-existent) single optimal system to optimizing a probabilistic, continuous distribution of agentic architectures, termed the agentic supernet. 
@@ -187,27 +181,16 @@ bash
 python -m examples.maas.optimize --dataset GSM8K --round 1 --sample 4 --exec_model_name &quot;gpt-4o-mini&quot; --enable_extra_operators
 
 
- 📚 Citation
+ ❓ Reproducibility FAQ
 
-If you find this repo useful, please consider citing our paper as follows:
+To further support the reproducibility of this project, we revisited and moderately refactored the codebase, re-ran most of the experiments, and organized one-click scripts for training and evaluation. Notably, for faster experimentation, we replaced the model backbone with Qwen3.5-4B (no-thinking). Therefore, the results below should not be viewed as a direct reproduction of the original paper&#x27;s exact numbers, but rather as a helpful and verifiable reference.
 
-bibtex
-@article{zhang2025agentic-supernet,
-  title={Multi-agent Architecture Search via Agentic Supernet},
-  author={Zhang, Guibin and Niu, Luyang and Fang, Junfeng and Wang, Kun and Bai, Lei and Wang, Xiang},
-  journal={arXiv preprint arXiv:2502.04180},
-  year={2025}
-}
+Q: How to prepare the benchmark datasets?
+
+Datasets are not bundled in this repository. Run our one-click preparation script, which downloads openai/gsm8k, DigitalLearningGmbH/MATH-lighteval, ChilleD/MultiArith, openai/openai_humaneval, and google-research-datasets/mbpp int</pre></section>
 
 
- 🙏 Acknowledgement
-
-Special thanks to the following repositories for their invaluable code and prompt.
-
-Our prompt is partially adapted from ADAS, AgentSquare, and AFLOW. Our code and operators are partially adapted from AFLOW.</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/bingreeky/MaAS/issues/12"><span class="rp-item-num">#12</span><span class="rp-item-title">GAIA Benchmark</span><span class="rp-item-extra">13 comments · 2025-09-30</span></a></div></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-27T18:40:19Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-28T23:36:20Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/bingreeky__MaAS.json">JSON</a></p></div>
 </main>
 

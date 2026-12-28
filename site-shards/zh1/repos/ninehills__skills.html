@@ -133,9 +133,11 @@ Agent 插件与技能仓库。仓库内全部技能默认标记为仅显式调�
 
 | 名称 | 说明 | 来源 |
 | --- | --- | --- |
+| gemini-dock | 通过 gemini-dock CLI 或 MCP 驱动 macOS Gemini.app 执行后台单任务、多轮追问及基于 Git Worktree 的 Swarm DAG 并发任务编排 | 自建 |
 | latex-thesis-writing | 中文学位论文 LaTeX 工程搭建、高校模板适配、TikZ/PGFPlots 矢量图表、去 AI 痕迹润色与盲审定稿复盘 | zuoliangyu/LaTeX-Thesis-Writing、jinhui-skills |
 | patent-draft-agent | 中国专利技术交底书四阶段渐进式撰写、现有技术对比检索、Mermaid 附图生成与反 AI Slop 静态质检 | 自建重构 |
 | pstack | 通用多环境工程与验证套件（含启动前置 env 加载与 zeron / codex / claude-code / antigravity / herdr-app 中文环境适配、22 个 Playbook、35 个专项工作流与 24 条工程原则） | cursor/plugins pstack/skills |
+| publish-x-article | 通过内置浏览器将 Open Artifacts、Markdown 或网页排版为 X Article 草稿，支持修订图片字幕、ALT、引用、表格、代码块及显式确认发布 | 自建 |
 | requirement-polish | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（英文版） | colaskill.com/zh/requirement-polish |
 | requirement-polish-zh | 将模糊想法或草稿提示词梳理为结构化任务说明与交付前核对表（中文版） | colaskill.com/zh/requirement-polish |
 | super-reasoning-engine | 大语言模型推理 Roofline / Speed-of-Light 物理性能上界估算与受控单假设优化闭环 | HappyFox001/Super-Reasoning-Engine |
@@ -158,9 +160,11 @@ https://raw.githubusercontent.com/ninehills/skills/main/.claude-plugin/marketpla
 单步安装（Claude Code 2.1.275 及以上版本交互会话内执行）：
 
 text
-/plugin install pstack --marketplace ninehills/skills
+/plugin install gemini-dock --marketplace ninehills/skills
 /plugin install latex-thesis-writing --marketplace ninehills/skills
 /plugin install patent-draft-agent --marketplace ninehills/skills
+/plugin install pstack --marketplace ninehills/skills
+/plugin install publish-x-article --marketplace ninehills/skills
 /plugin install requirement-polish --marketplace ninehills/skills
 /plugin install requirement-polish-zh --marketplace ninehills/skills
 /plugin install super-reasoning-engine --marketplace ninehills/skills
@@ -178,23 +182,10 @@ claude plugin install pstack@ninehills-skills
 
 bash
 codex plugin marketplace add ninehills/skills
-codex plugin add pstack@ninehills-skills
+codex </pre></section>
 
 
- 4. Google Antigravity (agy)
-
-按单插件子路径安装（将末尾 pstack 替换为目标插件名）：
-
-bash
-agy plugin install https://github.com/ninehills/skills/tree/main/.plugins/pstack
-
-
- 5. Cursor
-
-在 Cursor 交互会话中执行 /add-plugin 并输入 ninehills/skills（或配置市场地址 https://raw.githubusercontent.com/ninehills/skills/HEAD/.cursor-plugin/marketplace.json），按需选择单</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-27T18:40:19Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-28T23:36:20Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/ninehills__skills.json">JSON</a></p></div>
 </main>
 
