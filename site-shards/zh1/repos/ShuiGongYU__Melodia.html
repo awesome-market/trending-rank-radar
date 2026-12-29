@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Spotify ui的第三方音乐客户端，支持网易云、酷狗、QQ 音乐账号，逐字歌词，适用于 Android / Windows / Linux / macOS</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>732</b></span><span class="rp-stat" title="forks">⑂ <b>42</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>262</b></span><span class="rp-stat" title="issues">● <b>248</b></span><span class="rp-stat" title="releases">▤ <b>61</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>737</b></span><span class="rp-stat" title="forks">⑂ <b>43</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>285</b></span><span class="rp-stat" title="issues">● <b>254</b></span><span class="rp-stat" title="releases">▤ <b>62</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/android">android</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/jetpack-compose">jetpack-compose</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/music-player">music-player</a><a class="rp-topic" href="https://github.com/topics/netease">netease</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/netease-cloud-music">netease-cloud-music</a><a class="rp-topic" href="https://github.com/topics/netease-music">netease-music</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/open-source">open-source</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/kotlin">kotlin</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Kotlin</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-08-24</span><a class="rp-meta-bit rp-home" href="https://shuigongyu.github.io/Melodia/" rel="noopener">shuigongyu.github.io/Melodia/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/ShuiGongYU/Melodia">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v2.7.2</span><a class="rp-dl-a" href="https://github.com/ShuiGongYU/Melodia/releases/tag/v2.7.2">v2.7.2 ↓</a><span class="rp-dl-ver">2.7.2</span><span class="rp-dl-date">2026-12-26</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num">732</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">262</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">248</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">61</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v2.8.0</span><a class="rp-dl-a" href="https://github.com/ShuiGongYU/Melodia/releases/tag/v2.8.0">v2.8.0 ↓</a><span class="rp-dl-ver">2.8.0</span><span class="rp-dl-date">2026-12-29</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">737</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">43</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">285</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">254</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">62</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Melodia
 
 参考 Spotify 界面打造的开源第三方音乐客户端
@@ -196,7 +196,7 @@ var _hmt = _hmt || [];
 
 | 系统 | 要求 | 选择文件 |
 |---|---|---|
-| Android | 8.0 及以上 | release.apk |
+| Android | 8.0 及以上 | release.apk，仅支持 32 位的旧设备选 armeabi-v7a-release.apk |
 | Windows | 10 及以上，x64 | setup.exe 安装包，或免安装 zip |
 | Linux | x64 / arm64 | AppImage（通用），或 deb（Debian 12 / Ubuntu 24.04 及以上） |
 | macOS | 12 及以上 | Apple Silicon 选 macos-arm64.dmg，Intel 选 macos-x64.dmg |
@@ -254,47 +254,44 @@ shared/src/
 │   │   ├── source/ · offline/ · cache/    音源路由与外部音源、离线可播判断、元数据缓存与离线回退
 │   │   ├── plugin/               插件扩展点注册与宿主接口
 │   │   └── listentogether/ · deeplink/ · share/ · …    一起听、链接解析、分享卡片等跨端通用能力
-│   ├── feature/                  各业务域的 data / domain、跨平台 ViewModel（ui）与展示逻辑（presentation）
-│   └── di/       </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/440"><span class="rp-item-num">#440</span><span class="rp-item-title">[Bug]歌单内切换歌曲时频繁闪退</span><span class="rp-item-extra">5 comments · 2026-12-24</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/371"><span class="rp-item-num">#371</span><span class="rp-item-title">[Bug] 播放时缓存疑似有问题，播放时一卡一卡的</span><span class="rp-item-extra">4 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/231"><span class="rp-item-num">#231</span><span class="rp-item-title">[Bug] 锁屏显示功能无法使用</span><span class="rp-item-extra">3 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/403"><span class="rp-item-num">#403</span><span class="rp-item-title">[Bug]</span><span class="rp-item-extra">1 comments · 2026-12-22</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/505"><span class="rp-item-num">#505</span><span class="rp-item-title">[Feature] 歌曲名右侧的三个点，点开增加“评论”选项</span><span class="rp-item-extra">0 comments · 2026-12-28</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/504"><span class="rp-item-num">#504</span><span class="rp-item-title">[Feature] 优化Android播放页显示效果</span><span class="rp-item-extra">0 comments · 2026-12-28</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/503"><span class="rp-item-num">#503</span><span class="rp-item-title">优化古典乐专辑的显示效果（作品集分组 / 乐章名）</span><span class="rp-item-extra">0 comments · 2026-12-28</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/485"><span class="rp-item-num">#485</span><span class="rp-item-title">希望有更多音效选择</span><span class="rp-item-extra">0 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/ShuiGongYU/Melodia/releases"><b>v2.7.2</b> <span class="rp-rel-tag">v2.7.2</span> <span class="rp-item-extra">2026-12-26</span></a><pre class="rp-pre">💻 桌面端
+│   ├── feature/                  各业务域的 data / domain、跨平台 ViewModel（ui）</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/440"><span class="rp-item-num">#440</span><span class="rp-item-title">[Bug]歌单内切换歌曲时频繁闪退</span><span class="rp-item-extra">5 comments · 2026-12-24</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/371"><span class="rp-item-num">#371</span><span class="rp-item-title">[Bug] 播放时缓存疑似有问题，播放时一卡一卡的</span><span class="rp-item-extra">4 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/231"><span class="rp-item-num">#231</span><span class="rp-item-title">[Bug] 锁屏显示功能无法使用</span><span class="rp-item-extra">3 comments · 2026-12-02</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/403"><span class="rp-item-num">#403</span><span class="rp-item-title">[Bug]</span><span class="rp-item-extra">1 comments · 2026-12-22</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/542"><span class="rp-item-num">#542</span><span class="rp-item-title">[Feature] 支持自定义是否显示播放页底部的编辑卡片</span><span class="rp-item-extra">0 comments · 2026-12-29</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/541"><span class="rp-item-num">#541</span><span class="rp-item-title">[Feature] 平板全屏播放界面的封面长按放大的范围太大了</span><span class="rp-item-extra">0 comments · 2026-12-29</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/540"><span class="rp-item-num">#540</span><span class="rp-item-title">[Feature] 优化release发布下的安装包顺序</span><span class="rp-item-extra">0 comments · 2026-12-29</span></a><a class="rp-item" href="https://github.com/ShuiGongYU/Melodia/issues/523"><span class="rp-item-num">#523</span><span class="rp-item-title">[Feature] 希望恢复此前移除的逐字歌词「字词呼吸光晕」动效</span><span class="rp-item-extra">0 comments · 2026-12-29</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/ShuiGongYU/Melodia/releases"><b>v2.8.0</b> <span class="rp-rel-tag">v2.8.0</span> <span class="rp-item-extra">2026-12-29</span></a><pre class="rp-pre">📱 Android
 
  ✨ 新功能
 
-- 桌面端菜单支持鼠标移出自动收起并优化退出动画 (464)
-- 新增显示/隐藏主窗口快捷键并修复最大化时仍可拖动缩放 (419) (460)
-- 本地歌曲菜单补齐歌单、收藏、详情、分享与删除 (446)
-- 侧栏支持拖动排序歌单，视图模式按侧栏分别保存 (434)
+- 发布包新增 32 位 armeabi-v7a 版本 (484)
+- 手机横屏播放页播客显示节目简介和更多节目 (522)
+- 平板歌单页改为左右分栏 (519)
+- 平板播放页播客显示节目简介和更多节目 (518)
+- 重新设计平板全屏播放页 (517)
+- 手机横屏界面 (510)
 
  🐛 修复
 
-- 修复托盘右键菜单弹在屏幕正中 (445)
+- 修复切歌后播放页背景偶尔一直是灰色
+- 修复深色主题切换时窗口与系统栏配色不一致 (465)
+- 修复暂停时拖动进度，悬浮歌词逐字高亮不更新 (494)
+- 修复全屏歌词页喜欢、定时关闭、不喜欢按钮无效 (490)
+- 修复断网切歌后从通知栏或耳机暂停，网络恢复后仍自动播放 (482)
+- 修复断网等待续播时按暂停，网络恢复后仍自动播放 (480)
+- 切歌或退出后丢弃已排队的旧网络续播回调 (474)
+
+ 💻 桌面端
+
+ 🐛 修复
+
+- 修复 Linux 桌面端偶发启动即崩溃 (498) (501)
+- 回收 mpv 初始化失败和原生关闭后的客户端句柄 (487)
+- 修复扫描期间新加入歌单的本地歌曲被误删 (491)
+- 修复 Linux deb 安装后显示 Java 默认图标 (481)
+- 修复 Linux 打开目录后音量调节失效 (452) (477)
 
  ⚡ 性能
 
-- 降低桌面端内存占用并加快启动 (439)
-
- 🔄 双端通用
-
- ✨ 新功能
-
-- 网易云首页最近播放支持显示专辑 (462)
-- 重排导听章节，突出聆听线索 (461)
-- 优化每日曲线图标签与滑动交互，新增按 Tab 匹配的骨架屏 (451)
-- 设置搜索支持口语化说法和近似匹配 (436)
-- 下载徽标移到封面角上，VIP 标签改为金色 (435)
-
- 🐛 修复
-
-- 修复网易云歌单刷新后可能一直显示加载中 (467)
-- 修复电台三位数期号显示不全 (466)
-- 修复 QQ 与酷狗歌单只显示第一页 (463)
-- 修复海外歌手专辑加载失败，音频改走 HTTPS (452, 455) (457)
-- 修复电台有无效节目时翻页提前停止或重复 (459)
-- 修复 QQ 与酷狗专辑超过 1000 首时显示不全 (418) (456)
-- 缓解 USB 独占偶发断音并补充诊断日志 (448) (450)
-- </pre></section>
+- 降低浏览封面时的内存占用 (499)
+- 空闲时阻塞等待 </pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-29T09:21:54Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-29T21:00:46Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/ShuiGongYU__Melodia.json">JSON</a></p></div>
 </main>
 

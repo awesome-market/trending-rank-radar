@@ -119,53 +119,64 @@ var _hmt = _hmt || [];
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/balu100/dolby-vision-for-windows">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+3</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">302</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">302</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">17</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">32</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">DVFW | Dolby Vision for Windows
 
 
 
-Does your TV play Dolby Vision in its own apps but not from your Windows PC? DVFW shows what your display tells Windows over HDMI and lets you preview a change without touching your display settings.
+DVFW is a project to help enable and troubleshoot Dolby Vision on Windows PCs. It lets you inspect the Dolby Vision capabilities your display reports over HDMI and prepare an EDID change when supported.
 
- [!TIP]
- Dolby Vision playback worked over HDMI on an LG C1 at 4K 60 Hz.
- The TV showed its own Dolby Vision popup, the video played with natural-looking colors, and audio worked. The maintainer tested a Profile 5 clip on Windows 11 with an RTX 4070 Ti and an unofficial Kodi build. See the exact setup and earlier black-screen tests.
+Open DVFW Web Tool · Setup guide · Display reports
 
-Open web tool · Step-by-step setup · Display reports · Restore settings
+ Dolby Vision playback confirmed!
+
+On December 27, 2026, I successfully played Dolby Vision video from Windows over HDMI to my LG C1 at 4K 60 Hz. The TV displayed its own Dolby Vision popup, the picture played with natural-looking colors, audio worked, and Glasshouse reported Dolby Vision.
+
+The test used Windows 11, an NVIDIA RTX 4070 Ti, a Profile 5 clip and Kodi 22 DV Test Build 4. See the exact test setup and logs or reproduce the Kodi test.
+
+This is a confirmed playback result on one setup. Enabling Dolby Vision across Windows, including the system-wide setting, is still being investigated (issue 17). DVFW is not a video player, and changing the EDID alone does not guarantee Dolby Vision output.
+
+ Setup guide
+
+If your display supports Dolby Vision but Windows or a player does not recognize it as expected, you can use DVFW to check the display&#x27;s EDID (the data it sends to Windows to describe what it supports). Try your existing setup before changing anything. If playback already works, or if you only want to inspect the data, there is no need to apply an override.
+
+ What you need
+
+Already have HEX from your own display? You can start at step 3 to inspect it without installing anything.
+
+- Custom Resolution Utility (CRU) to export and apply the EDID.
+- AW EDID Editor to edit the EDID file.
+- DVFW web tool to inspect and calculate the Dolby Vision payload. No installation or Python required.
+- Depending on your Windows player, you may also need Dolby Vision Extensions and HEVC Video Extensions. Installing these alone does not enable Dolby Vision over HDMI.
 
  [!WARNING]
- Applying an EDID override can cause a black screen or remove refresh rates. Back up your own display data and read Recovery first. Do not copy another display&#x27;s settings. DVFW cannot add hardware support or certify a display.
+ An EDID override can cause a black screen or remove display modes. Back up your settings, keep a way to recover the desktop and read Recovery and CRU compatibility notes before applying changes.
 
- Get started
+ 1. Export your EDID
 
-1. Try a sample. In the web tool, select Load v2 payload sample. No downloads or hardware changes are needed.
-2. Check your display. Follow the setup guide to export its capability data (EDID) and find the Dolby Vision block (VSVDB). Paste that block into the tool. A complete 128-byte CTA extension also lets the tool check its checksum.
-3. Compare before applying. Stop if the tool marks the block as read-only or the output matches the input. A TV can advertise Dolby Vision without advertising the specific V2 LLDV-HDMI mode. If you apply a change, follow the guide and verify playback on the TV.
+1. Download CRU, extract the ZIP and open CRU.exe.
+2. Select your active display and export a binary file named original.bin.
+3. Keep this backup unchanged. It contains your current display settings (including any existing override).
 
-For the version tested in this repository, download the project ZIP, extract it and open web/index.html in your browser. The hosted version may differ. The local tool works offline; Python is optional.
+ 2. Find the Dolby Vision block
 
-!Browser showing the V2 CTA sample, its input and the proposed output
+1. Open a copy of original.bin in AW EDID Editor&#x27;s Advanced Mode.
+2. Under CEA Extension, find Vendor-Specific Video with IEEE OUI 53318 (0x00D046).
+3. Copy its Payload (HEX String). If the Dolby block is missing, stop; don&#x27;t copy another display&#x27;s data.
 
- What worked on the LG C1?
+ 3. Calculate the new payload
 
-With Kodi DV Test Build 3, the TV switched modes but the picture stayed black. Playback worked with dane-9&#x27;s Kodi 22 DV Test Build 4 after two changes on this setup:
+1. Open the DVFW web tool, paste your HEX into VSVDB Input and click Decode.
+2. Inspect the complete 128-byte CTA extension containing the Dolby block when available (how to extract it).
+3. For an eligible V2 payload, click Advertise LLDV-HDMI (V2) and then Copy Output Payload.
 
-- Missing Kodi option: Changing 76 to 77 in the C1&#x27;s V2 payload made the Dolby Vision output option appear.
-- Black picture with sound: The maintainer reported that removing the 4096x2160 modes in CRU resolved the black screen. The 3840x2160 modes were retained.
+This was the change on my LG C1:
 
-These are observations from one PC and TV, not required steps for every display. Paste a 128-byte CTA extension to check for advertised 4096x2160 modes. The warning is informational only: DVFW never removes resolutions. Read the test notes before changing any timings.
-
-| Windows display settings | Video player |
-|---|---|
-| !Windows recognizing Dolby Vision | !Dolby Vision indicator inside the player |
-
-These screenshots show Windows and player recognition, not the TV popup. Neither alone proves correct HDMI output. See other display reports, Windows mode discussion and V1 reports.
-
- What changes?
-
-In this LG C1 example, only the lowest bit of the third byte changes. The display now advertises an additional low-latency HDMI mode (LLDV-HDMI). The target pea</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/17"><span class="rp-item-num">#17</span><span class="rp-item-title">Use Dolby Vision Mode Toggle</span><span class="rp-item-extra">30 comments · 2025-03-31</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/24"><span class="rp-item-num">#24</span><span class="rp-item-title">System-wide Dolby Vision on Windows 11 Desktop with LG C3 OLED TV</span><span class="rp-item-extra">5 comments · 2025-06-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/41"><span class="rp-item-num">#41</span><span class="rp-item-title">LG C8 No Certification</span><span class="rp-item-extra">3 comments · 2025-12-28</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/38"><span class="rp-item-num">#38</span><span class="rp-item-title">TV not accepting DV</span><span class="rp-item-extra">2 comments · 2025-12-16</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/48"><span class="rp-item-num">#48</span><span class="rp-item-title">Theres a new DV App, can someone please test?</span><span class="rp-item-extra">1 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/40"><span class="rp-item-num">#40</span><span class="rp-item-title">Alienware 32 4K QD-OLED Gaming Monitor - AW3225QF</span><span class="rp-item-extra">1 comments · 2025-12-24</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/28"><span class="rp-item-num">#28</span><span class="rp-item-title">Not an issue - Difference between the LG G4 Dolby Vision PC mode?</span><span class="rp-item-extra">1 comments · 2025-07-02</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/49"><span class="rp-item-num">#49</span><span class="rp-item-title">why my screen frame jump down to 120 frames from 160 frames</span><span class="rp-item-extra">0 comments · 2026-11-12</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/44"><span class="rp-item-num">#44</span><span class="rp-item-title">HTPC No DV</span><span class="rp-item-extra">0 comments · 2026-02-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/42"><span class="rp-item-num">#42</span><span class="rp-item-title">Hisense 55E5H successfully enabled Dolby Vision through Troubleshooting.</span><span class="rp-item-extra">0 comments · 2026-01-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/29"><span class="rp-item-num">#29</span><span class="rp-item-title">Is there a similar method for Windows to output HLG signal?</span><span class="rp-item-extra">0 comments · 2025-07-16</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/27"><span class="rp-item-num">#27</span><span class="rp-item-title">DV-For-Windows Guide still necessary?</span><span class="rp-item-extra">0 comments · 2025-06-27</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/22"><span class="rp-item-num">#22</span><span class="rp-item-title">Anyone successfully made DV successful on LG CX OLED TV?</span><span class="rp-item-extra">0 comments · 2025-06-01</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/21"><span class="rp-item-num">#21</span><span class="rp-item-title">win 11 &gt; 4k dv file &gt; hdmi 2.1 &gt; nexigo aurora pro mk2</span><span class="rp-item-extra">0 comments · 2025-05-25</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/15"><span class="rp-item-num">#15</span><span class="rp-item-title">Does HDR10 content still render?</span><span class="rp-item-extra">1 comments · 2025-02-01</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Why is this needed?</span><span class="rp-item-extra">0 comments · 2025-01-16</span></a></div></section>
+diff
+- 48 03 76 82 5E 6D</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/17"><span class="rp-item-num">#17</span><span class="rp-item-title">Use Dolby Vision Mode Toggle</span><span class="rp-item-extra">30 comments · 2025-03-31</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/24"><span class="rp-item-num">#24</span><span class="rp-item-title">System-wide Dolby Vision on Windows 11 Desktop with LG C3 OLED TV</span><span class="rp-item-extra">5 comments · 2025-06-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/41"><span class="rp-item-num">#41</span><span class="rp-item-title">LG C8 No Certification</span><span class="rp-item-extra">3 comments · 2025-12-28</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/38"><span class="rp-item-num">#38</span><span class="rp-item-title">TV not accepting DV</span><span class="rp-item-extra">2 comments · 2025-12-16</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/48"><span class="rp-item-num">#48</span><span class="rp-item-title">Theres a new DV App, can someone please test?</span><span class="rp-item-extra">1 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/40"><span class="rp-item-num">#40</span><span class="rp-item-title">Alienware 32 4K QD-OLED Gaming Monitor - AW3225QF</span><span class="rp-item-extra">1 comments · 2025-12-24</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/28"><span class="rp-item-num">#28</span><span class="rp-item-title">Not an issue - Difference between the LG G4 Dolby Vision PC mode?</span><span class="rp-item-extra">1 comments · 2025-07-02</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/issues/49"><span class="rp-item-num">#49</span><span class="rp-item-title">why my screen frame jump down to 120 frames from 160 frames</span><span class="rp-item-extra">0 comments · 2026-11-12</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/44"><span class="rp-item-num">#44</span><span class="rp-item-title">HTPC No DV</span><span class="rp-item-extra">0 comments · 2026-02-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/42"><span class="rp-item-num">#42</span><span class="rp-item-title">Hisense 55E5H successfully enabled Dolby Vision through Troubleshooting.</span><span class="rp-item-extra">0 comments · 2026-01-03</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/29"><span class="rp-item-num">#29</span><span class="rp-item-title">Is there a similar method for Windows to output HLG signal?</span><span class="rp-item-extra">0 comments · 2025-07-16</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/27"><span class="rp-item-num">#27</span><span class="rp-item-title">DV-For-Windows Guide still necessary?</span><span class="rp-item-extra">0 comments · 2025-06-27</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/22"><span class="rp-item-num">#22</span><span class="rp-item-title">Anyone successfully made DV successful on LG CX OLED TV?</span><span class="rp-item-extra">0 comments · 2025-06-01</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/21"><span class="rp-item-num">#21</span><span class="rp-item-title">win 11 &gt; 4k dv file &gt; hdmi 2.1 &gt; nexigo aurora pro mk2</span><span class="rp-item-extra">0 comments · 2025-05-25</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/15"><span class="rp-item-num">#15</span><span class="rp-item-title">Does HDR10 content still render?</span><span class="rp-item-extra">1 comments · 2025-02-01</span></a><a class="rp-item" href="https://github.com/balu100/dolby-vision-for-windows/discussions/13"><span class="rp-item-num">#13</span><span class="rp-item-title">Why is this needed?</span><span class="rp-item-extra">0 comments · 2025-01-16</span></a></div></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-28T23:36:20Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-29T21:00:46Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/balu100__dolby-vision-for-windows.json">JSON</a></p></div>
 </main>
 
