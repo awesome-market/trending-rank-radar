@@ -19,8 +19,7 @@ trending-rank-radar/
 │   ├── watchlist.json
 │   └── repos/*.json
 ├── .github/workflows/
-│   ├── daily-update.yml
-│   └── stats-refresh.yml
+│   └── daily-update.yml
 └── README.md
 ```
 
@@ -76,15 +75,6 @@ jobs:
 - "Commit data updates" 的 `git pull --rebase` 带自愈：生成文件冲突时取远端版本重跑 `rank.py`；干净 rebase 但 `data/` 有上游新快照时同样重建 `site/`。
 - **只有 `data/` 提交回 main**（仓库即数据档案）；`site/` 产物由 rank.py 现场重建，不入版本控制——否则 ~5900 个页面每日全量重写会让 .git 无限膨胀。
 - 幂等性：同一 CST 日第二次运行生成新时间戳文件，`rank.py` 按"当天最后一次"归日。
-
-### `stats-refresh.yml`（手动触发 zhuikan-stats 报表刷新）
-
-`workflow_dispatch` 单 job：用仓库 secret `DATA_UPLOAD_TOKEN` 调
-`POST https://api-site.zhuikan.com/stats-refresh`（Bearer 鉴权，频控 1/min）。
-api-site 写 `.stats_requested` 旗标，下一分钟 VPS 的 `deploy_check.sh` cron
-执行 `zhuikan.net/server/report_stats.py` 并 push 私有仓 `terry2010/zhuikan-stats`。
-由管理后台顶栏「📊 刷新统计」按钮（`POST /api/admin/stats/refresh`）或 Actions
-页面手动拉起；429 视为"刚排队"只警告不失败。
 
 ### 部署：Cloudflare Pages 主 + api-site 数据面 + gh-pages 冷备
 
