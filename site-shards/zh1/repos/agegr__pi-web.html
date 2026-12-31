@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">Web UI for the pi coding agent</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,887</b></span><span class="rp-stat" title="forks">⑂ <b>1,492</b></span><span class="rp-stat" title="watchers">👁 <b>23</b></span><span class="rp-stat" title="prs">⑃ <b>1,588</b></span><span class="rp-stat" title="issues">● <b>937</b></span><span class="rp-stat" title="releases">▤ <b>60</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>9,939</b></span><span class="rp-stat" title="forks">⑂ <b>1,496</b></span><span class="rp-stat" title="watchers">👁 <b>23</b></span><span class="rp-stat" title="prs">⑃ <b>1,638</b></span><span class="rp-stat" title="issues">● <b>950</b></span><span class="rp-stat" title="releases">▤ <b>61</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-03-22</span><a class="rp-meta-bit rp-home" href="https://agegr.github.io/pi-web/" rel="noopener">agegr.github.io/pi-web/</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/agegr/pi-web">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.26.1</span><a class="rp-dl-a" href="https://github.com/agegr/pi-web/releases/tag/v0.26.1">v0.26.1 ↓</a><span class="rp-dl-ver">0.26.1</span><span class="rp-dl-date">2026-12-27</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+41</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">9,887</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,492</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1,588</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">937</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">60</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">v0.27.0</span><a class="rp-dl-a" href="https://github.com/agegr/pi-web/releases/tag/v0.27.0">v0.27.0 ↓</a><span class="rp-dl-ver">0.27.0</span><span class="rp-dl-date">2026-12-31</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+52</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">9,939</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,496</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">1,638</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">950</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">61</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Pi Web
 
 中文文档 | 繁體中文 | 日本語 | Русский
@@ -144,13 +144,10 @@ Local browser UI for the pi coding agent. Pi Web uses the same local configurati
 
  Desktop App
 
-| | Download | Requires |
-| --- | --- | --- |
-| Mac | Apple silicon · Intel | macOS 13.5 or later |
-| Windows | x64 · Arm64 | Windows 10 or 11 |
-
-- Mac: open the zip, drag Pi Web into Applications and open it. The first time, click Open Anyway in System Settings → Privacy &amp; Security. See Pi Web for Mac.
-- Windows: extract the zip to a folder you keep (not Program Files) and run Pi Web.exe. If SmartScreen says &quot;Windows protected your PC&quot;, click More info, then Run anyway, once. See Pi Web for Windows.
+| | Download | Requires | Notes |
+| --- | --- | --- | --- |
+| Mac | Apple silicon · Intel | macOS 13.5 or later | Drag it into Applications. If macOS blocks the first launch, click Open Anyway in System Settings → Privacy &amp; Security, or run xattr -dr com.apple.quarantine &quot;/Applications/Pi Web.app&quot; in Terminal. Details |
+| Windows | x64 · Arm64 | Windows 10 or 11 | Extract it to a folder you keep, not Program Files. If SmartScreen warns, click More info → Run anyway. Details |
 
  From npm
 
@@ -190,30 +187,35 @@ Options of the pi-web command. A command-line option overrides its environment v
 | --help, -h | Print startup options and exit | — |
 | --port , -p , or PORT | Server port | 30141 |
 | --hostname , -H , or PI_WEB_HOSTNAME | Bind hostname | 127.0.0.1 |
-| --no-</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/agegr/pi-web/issues/2559"><span class="rp-item-num">#2559</span><span class="rp-item-title">是否考虑开放自定义主题接口？</span><span class="rp-item-extra">0 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/issues/272"><span class="rp-item-num">#272</span><span class="rp-item-title">Community / 社区</span><span class="rp-item-extra">0 comments · 2026-07-26</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2562"><span class="rp-item-num">#2562</span><span class="rp-item-title">功能推荐</span><span class="rp-item-extra">0 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2154"><span class="rp-item-num">#2154</span><span class="rp-item-title">Linux Desktop App</span><span class="rp-item-extra">2 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2150"><span class="rp-item-num">#2150</span><span class="rp-item-title">Feature request: select what extensions are enabled with sub-agents.</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2130"><span class="rp-item-num">#2130</span><span class="rp-item-title">Pi Resume Check shows where the rest of a conversation went after resume</span><span class="rp-item-extra">1 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2102"><span class="rp-item-num">#2102</span><span class="rp-item-title">大佬是否考虑在对话框加一个提示词增强按钮？</span><span class="rp-item-extra">1 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2056"><span class="rp-item-num">#2056</span><span class="rp-item-title">Feature request: openrouter Management keys support</span><span class="rp-item-extra">2 comments · 2026-12-10</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/1987"><span class="rp-item-num">#1987</span><span class="rp-item-title">Will there be more customization in the future? / Is there?</span><span class="rp-item-extra">2 comments · 2026-12-05</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/1830"><span class="rp-item-num">#1830</span><span class="rp-item-title">Does any plan to support to original shell or better display for pi TUI plugin?</span><span class="rp-item-extra">1 comments · 2026-11-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/agegr/pi-web/releases"><b>v0.26.1</b> <span class="rp-rel-tag">v0.26.1</span> <span class="rp-item-extra">2026-12-27</span></a><pre class="rp-pre">中文
+| --no-open or PI_WEB_NO_OPEN=1 </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/agegr/pi-web/issues/2627"><span class="rp-item-num">#2627</span><span class="rp-item-title">Send PDF attachments directly to multimodal models that support native PDF input</span><span class="rp-item-extra">0 comments · 2026-12-31</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/issues/272"><span class="rp-item-num">#272</span><span class="rp-item-title">Community / 社区</span><span class="rp-item-extra">0 comments · 2026-07-26</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2562"><span class="rp-item-num">#2562</span><span class="rp-item-title">功能推荐</span><span class="rp-item-extra">0 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2154"><span class="rp-item-num">#2154</span><span class="rp-item-title">Linux Desktop App</span><span class="rp-item-extra">2 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2150"><span class="rp-item-num">#2150</span><span class="rp-item-title">Feature request: select what extensions are enabled with sub-agents.</span><span class="rp-item-extra">1 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2130"><span class="rp-item-num">#2130</span><span class="rp-item-title">Pi Resume Check shows where the rest of a conversation went after resume</span><span class="rp-item-extra">1 comments · 2026-12-17</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2102"><span class="rp-item-num">#2102</span><span class="rp-item-title">大佬是否考虑在对话框加一个提示词增强按钮？</span><span class="rp-item-extra">1 comments · 2026-12-15</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/2056"><span class="rp-item-num">#2056</span><span class="rp-item-title">Feature request: openrouter Management keys support</span><span class="rp-item-extra">2 comments · 2026-12-10</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/1987"><span class="rp-item-num">#1987</span><span class="rp-item-title">Will there be more customization in the future? / Is there?</span><span class="rp-item-extra">2 comments · 2026-12-05</span></a><a class="rp-item" href="https://github.com/agegr/pi-web/discussions/1830"><span class="rp-item-num">#1830</span><span class="rp-item-title">Does any plan to support to original shell or better display for pi TUI plugin?</span><span class="rp-item-extra">1 comments · 2026-11-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/agegr/pi-web/releases"><b>v0.27.0</b> <span class="rp-rel-tag">v0.27.0</span> <span class="rp-item-extra">2026-12-31</span></a><pre class="rp-pre">中文
 
 bash
 npm install -g @agegr/pi-web@latest
 
 
-桌面版下载 · Mac Apple 芯片 · Mac Intel · Windows x64 · Windows Arm64 · 安卓应用
+桌面版下载 · Mac Apple 芯片 · Mac Intel · Windows x64 · Windows Arm64 · 安卓应用 0.10.0
 
-从 0.24.1 或更早版本升级后无法启动的用户，请升级到这个版本。 0.25.0 和 0.26.0 在无法写入安装目录时会拒绝启动，例如设置了 user: 的 Docker 容器（NAS 上很常见）、只读容器，以及用 root 全局安装、再由其他用户运行的情况。现在启动时不再写入安装目录，密码验证和请求来源检查仍然有效。(2381)
+ [!IMPORTANT]
+ 使用手机远程访问的用户，请同时更新电脑和手机两边：电脑上的桌面版更新到 0.27.0，手机上的安卓应用更新到 0.10.0。
 
- 新增
+ - 安卓应用直接覆盖安装即可，已添加的电脑会保留。
+ - 0.8.2 之前的安卓应用无法识别新版的二维码。
+ - 更新后如果手机连不上，请在电脑的 Pi Web 菜单中选择连接手机…，重新扫描二维码。
 
-- Markdown 预览目录：点击工具栏按钮，选择标题即可跳转，文档至少有 3 个标题时显示。(2382)
-- 手机右滑打开会话列表：竖屏时，在聊天正文中向右滑动即可。这个手势还没有在真机上测试过，误触时欢迎反馈。(2376，感谢 Crystar-1)
-- 终端跟随应用主题，并成为默认设置。如果你使用浅色主题，又没有切换过终端颜色，终端会变成浅色，点击终端顶部的主题按钮可以换回深色。(2375，感谢 eidnoat)
+ 没有使用这个功能的用户不受影响。
 
- 修复
+ 手机远程访问（测试版）
 
-- 在文件列表中用输入法重命名或新建文件夹时，选字用的回车和 Esc 不再提前提交或取消。(2378，感谢 mmy-001)
+以下功能需要桌面版 0.27.0 和安卓应用 0.10.0。
 
-上个版本新增的安卓应用和手机远程访问，请看 v0.</pre></section>
+- 连接速度大幅提升：在模拟的远距离网络（延迟 110 ms）中，加载 1 MB 内容从 7.6 秒降到 0.6 秒，快了 10 倍以上。
+- 会话提醒：打开后台保持连接并提醒，任何会话完成或需要你回答时，手机都会收到通知。
+- 无法直连时自动中转：手机和电脑不能直接连接时，流量会经过默认节点，节点看不到内容，但速度较慢。(284028a3)
+- 电脑列表会显示当前是直连还是中转，以及延迟。
+- 设置自动同步：以后电脑更换节点，手机会自动获取，一般不用</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-30T20:30:50Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-31T20:45:48Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/agegr__pi-web.json">JSON</a></p></div>
 </main>
 

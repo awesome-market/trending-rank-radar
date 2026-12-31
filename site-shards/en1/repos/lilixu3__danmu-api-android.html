@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">基于 huangxd-/danmu_api 的安卓 App：内置 Node.js，本机一键启用弹幕 API 服务</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>310</b></span><span class="rp-stat" title="forks">⑂ <b>22</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>2</b></span><span class="rp-stat" title="issues">● <b>62</b></span><span class="rp-stat" title="releases">▤ <b>107</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>310</b></span><span class="rp-stat" title="forks">⑂ <b>22</b></span><span class="rp-stat" title="watchers">👁 <b>1</b></span><span class="rp-stat" title="prs">⑃ <b>2</b></span><span class="rp-stat" title="issues">● <b>62</b></span><span class="rp-stat" title="releases">▤ <b>108</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">Kotlin</span><span class="rp-meta-bit">Created 2025-12-27</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/lilixu3/danmu-api-android">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.5.126</span><a class="rp-dl-a" href="https://github.com/lilixu3/danmu-api-android/releases/tag/v1.0.5.126">v1.0.5.126 ↓</a><span class="rp-dl-ver">1.0.5.126</span><span class="rp-dl-date">2026-12-23</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+5</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">310</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">62</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">107</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">v1.0.5.127</span><a class="rp-dl-a" href="https://github.com/lilixu3/danmu-api-android/releases/tag/v1.0.5.127">v1.0.5.127 ↓</a><span class="rp-dl-ver">1.0.5.127</span><span class="rp-dl-date">2026-12-31</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+2</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">310</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">22</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">62</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">108</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">用安卓手机或平板，给支持 自定义弹幕 API 的播放器提供弹幕。
 
 
@@ -161,6 +161,16 @@ var _hmt = _hmt || [];
  保留地址里的路径和令牌（Token）。发截图或日志前，请遮住令牌。
 
  后台设置
+
+ 使用 Shizuku 独立运行服务
+
+已安装 Shizuku 的用户可以先启动 Shizuku，再到弹幕API 首页或 设置 → 运行模式 选择 Shizuku。首次切换时按提示授权，回到首页启动服务。未获得授权时会保留当前模式。
+
+服务启动后，从最近任务里划掉弹幕API，播放器仍可连接。要停止服务，请在首页点 停止服务。重启手机后，请先确认 Shizuku 已运行，再启动弹幕服务。
+
+Shizuku 模式会以较高权限运行核心，请只使用可信来源的核心。这个模式使用独立的数据目录，切换后请核对配置和播放地址。
+
+ 普通模式
 
 锁屏就断连？ 普通模式先查这三项。
 
@@ -286,45 +296,24 @@ vivo 后台联网说明 · 用户实测与解决过程
 
 先检查是否开启了超级省电，或其他手机管家是否把「弹幕API」加入了休眠名单。再按后台设置核对电池和联网限制。
 
-内存不足、过热、极端省电或手动强行停止都可能中断服务。如果经常异常退出，可在 设置 → 运行模式 → 无障碍保活 中按需启用系统无障碍服务，辅助重新启动。电池和联网权限仍要单独设置。
+内存不足、过热、极端省电或手动强行停止都可能中</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lilixu3/danmu-api-android/issues/65"><span class="rp-item-num">#65</span><span class="rp-item-title">保活</span><span class="rp-item-extra">1 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/lilixu3/danmu-api-android/issues/64"><span class="rp-item-num">#64</span><span class="rp-item-title">关于增强动漫名年份搜索和搜索结果纯净</span><span class="rp-item-extra">1 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/lilixu3/danmu-api-android/releases"><b>v1.0.5.127</b> <span class="rp-rel-tag">v1.0.5.127</span> <span class="rp-item-extra">2026-12-31</span></a><pre class="rp-pre">新增 Shizuku 模式
+
+- 在首页或「设置 → 运行模式」选择 Shizuku，按提示授权后即可切换。未获授权时会保留当前模式。
+- 弹幕服务可通过 Shizuku 独立运行，从最近任务中划掉弹幕API 后仍可继续使用。此模式使用独立的数据目录，设置页可查看授权状态。
+- 要停止服务，请在首页点「停止服务」。重启设备后，请先确认 Shizuku 已运行，再启动弹幕服务。
+
+ 后台运行与稳定性
+
+- 普通模式和 Shizuku 模式会在本机检查服务是否响应，空闲或熄屏时降低检查频率。连续异常时尝试恢复服务。
+- 改善网络切换后增强直连的连接恢复，减少空闲时的重复处理。
+- 内嵌 Node.js 运行时升级至 27.0.0-alpha.0.6.0（App lite 27.0.0-6）。
+
+ 更新提示
+
+请下载与设备架构匹配的 APK 覆盖安装。使用独立服务的用户建议先在首页停止服务，更新后再启动，并核对播放地址。Shizuku 和 Root 模式会以较高权限运行核心，请只使用可信来源的核心。</pre></section>
 
 
-
-
-重启手机后，怎样让服务自动启动？
-
-普通模式下要检查两处开关。
-
-1. 弹幕API → 设置 → 运行模式 → 打开 开机自启。
-2. 手机系统设置 → 搜 自启动，如果有这个开关，允许「弹幕API」自启动。
-
-首次安装或系统更新后，部分机型需要先手动打开一次 App，按提示重新授权。
-
-
-
-
-核心更新失败或提示缺少依赖？
-
-- 下载失败　打开 设置 → 下载与更新，换一条 GitH</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/lilixu3/danmu-api-android/issues/65"><span class="rp-item-num">#65</span><span class="rp-item-title">保活</span><span class="rp-item-extra">1 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/lilixu3/danmu-api-android/issues/64"><span class="rp-item-num">#64</span><span class="rp-item-title">关于增强动漫名年份搜索和搜索结果纯净</span><span class="rp-item-extra">1 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/lilixu3/danmu-api-android/releases"><b>v1.0.5.126</b> <span class="rp-rel-tag">v1.0.5.126</span> <span class="rp-item-extra">2026-12-23</span></a><pre class="rp-pre">本次更新
-
-- 修复更新核心后巴哈姆特、弹弹play 等来源显示增强直连已连通，但搜索结果为空或加载分集超时的问题（63）。已安装此版本的用户请重新下载并覆盖安装。
-- 内置 dan-any 依赖更新至 3.6.6，undici 更新至 7.30.5。
-- 支持核心依赖自动补齐，缺失依赖可从 npm 安装并校验。候选核心的依赖经独立进程试载通过后再应用。
-- 修复依赖更新已成功但界面仍持续显示试载中的问题。
-- 兼容更多弹幕 JSON 数据结构，改善部分格式的解析、预览和下载。
-- 完善透明代理下的 Fake-IP 地址校验，支持核心的 SSRF_FAKE_IP_RANGES 配置。
-- 默认使用 Lite 解析模式，减少连续加载时的内存占用，手动配置仍优先。
-
- 延续修复
-
-- 修复更新核心后部分弹幕源搜索结果为空、分集列表加载失败或弹幕无法下载的问题。
-- 修复部分代理网络下，人人视频、TMDB 等服务因域名解析异常而无法访问的问题。
-- 修复核心更新过程中的 undici 依赖缺失和中断恢复问题。
-
-覆盖安装后，请在首页重新启动服务。若核心更新中断，请重新检查并更新核心。</pre></section>
-
-
-<p class="rp-meta">Snapshot: 2026-12-30T20:30:50Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2026-12-31T20:45:48Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/lilixu3__danmu-api-android.json">JSON</a></p></div>
 </main>
 
