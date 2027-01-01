@@ -109,20 +109,22 @@ var _hmt = _hmt || [];
         <a class="rp-owner" href="https://github.com/earthonion">earthonion</a>
         <span class="rp-sep">/</span><span class="rp-name">garlic-savemgr</span>
       </h1>
-      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#75</b></a></div>
+      <div class="rp-head-chips"><a class="rp-board-chip" href="https://zhuikan.com/?board=daily_rate">daily_rate <b>#79</b></a><a class="rp-board-chip" href="https://zhuikan.com/?board=weekly_rate">weekly_rate <b>#71</b></a></div>
     </div>
     <p class="rp-desc">A Local Save Manager for your PS5</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>434</b></span><span class="rp-stat" title="forks">⑂ <b>42</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>13</b></span><span class="rp-stat" title="issues">● <b>55</b></span><span class="rp-stat" title="releases">▤ <b>48</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>443</b></span><span class="rp-stat" title="forks">⑂ <b>42</b></span><span class="rp-stat" title="watchers">👁 <b>5</b></span><span class="rp-stat" title="prs">⑃ <b>15</b></span><span class="rp-stat" title="issues">● <b>57</b></span><span class="rp-stat" title="releases">▤ <b>54</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">C</span><span class="rp-meta-bit">GPL-3.0</span><span class="rp-meta-bit">Created 2026-03-01</span></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/earthonion/garlic-savemgr">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Garlic SaveMgr v2.0.16</span><a class="rp-dl-a" href="https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.16">Garlic-2.0.16 ↓</a><span class="rp-dl-ver">2.0.16</span><span class="rp-dl-date">2026-12-30</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+7</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+83</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">434</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">13</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">55</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">48</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">Download: </span><span class="rp-dl-t">Garlic SaveMgr 2.0.21</span><a class="rp-dl-a" href="https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.21">Garlic-2.0.21 ↓</a><span class="rp-dl-ver">2.0.21</span><span class="rp-dl-date">2027-01-01</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+9</div><div class="rp-metric-label">Daily</div></div><div class="rp-metric"><div class="rp-metric-num up">+88</div><div class="rp-metric-label">Weekly</div></div><div class="rp-metric"><div class="rp-metric-num">443</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">42</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">5</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">15</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">57</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">54</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Garlic SaveMgr for PS5
 
 PS5 save decrypt/encrypt/browse with embedded web UI.
+
+See API.md for the local REST API and PLUGINS.md for the JavaScript plugin API.
 
  Usage
 
@@ -135,67 +137,57 @@ The interface follows your browser&#x27;s language preferences. Choose a languag
  Android app
 
 GarlicSaveMgr for Android connects to a running SaveMgr
-instance on your PS5. Use the Android release
-to install the app on Android 10 or newer.
+instance on your PS5. Download the Android APK and PS5 ELF from the
+same release.
+The app requires Android 10 or newer.
 
- Local UI tests
+ Save editor plugins
 
-The Playwright suite mocks the native API and checks ZIP encryption, SFO geometry recovery, and import success/error reporting. Run it locally with Node.js 18 or newer:
+Open Plugins in the SaveMgr web interface. The built-in GTA VI editor changes pocket cash for Lucia and Jason when their wallet rows exist. If both wallets are empty, it can edit the safehouse stash when that storage box is present. It uses the JSAV layout and cash rules from Save Garage by NotHGM and contributors. See its NOTICE and GPLv3 license.
 
-sh
-npm install
-npx playwright install chromium
-npm run test:ui
+Select an editor to see the compatible slots for the current console profile. For GTA VI, Autosave · memory.dat opens in the same editor as a manual story slot. The editor checks the 2,080,000-byte autosave limit after trimming excess padding. Select a slot to mount it and load the editor. Review the value changes before applying them. SaveMgr downloads a backup, checks the original bytes before replacing the file, and unmounts the save to finalize the change.
 
+ Creating a community editor
 
-Native PFS creation and save installation still require validation on a PS5.
-
- GTA6 decrypted imports
-
-For GTA6 (PPSA01547, PPSA29660, and PPSA38500), decrypted exports include editable files and a separate chives.dat for each save. Keep this file beside the decrypted contents. Encrypt and Import restore the protected files and remove the sidecar before finalizing the image. Mounting a system save also cleans up sidecars left by earlier imports. Download Decrypted ZIP uses a temporary copy, so exporting does not replace the mounted files with plaintext.
-
- Online Saves
-
-Choose Online Saves → GarlicSaves Save DB and connect the selected PS5 profile. Approve the Save DB code on GarlicSaves. This read-only connection works with a free account and is separate from My Backups. Search by game, title ID or description and filter by platform. Use Import to preview the slots, then select the ones to install. The console checks the title and slot before installation and prompts before overwriting an existing save. Back up your own saves first.
-
-Community ZIPs must contain decrypted save folders with valid sce_sys/param.sfo metadata for each slot. The 512 MiB browser limit applies to the ZIP and the extracted contents. Apollo · PS4 remains available in the same tab.
-
- Cloud Backups
-
-Open the Settings tab in the web UI to edit /data/garlic/cloud.json.
-You can also create the file manually:
+Use Install JavaScript plugin to load a file like this example for a fictional game. Version 1 definitions describe unsigned integer fields and contain no executable code. The browser stores definitions locally.
 
 json
 {
-  &quot;enabled&quot;: true,
-  &quot;provider&quot;: &quot;ftp&quot;,
-  &quot;watch_titles&quot;: [&quot;PPSA01234&quot;, &quot;CUSA12345&quot;],
-  &quot;ftp&quot;: {
-    &quot;host&quot;: &quot;ftp.example.com&quot;,
-    &quot;port&quot;: 21,
-    &quot;user&quot;: &quot;username&quot;,
-    &quot;pass&quot;: &quot;password&quot;,
-    &quot;remote_path&quot;: &quot;/ps5-saves/&quot;,
-    &quot;use_tls&quot;: false
-  },
-  &quot;auto_backup&quot;: {
-    &quot;enabled&quot;: true,
-    &quot;poll_seconds&quot;: 5,
-    &quot;settle_seconds&quot;: 15,
-    &quot;decrypted&quot;: false,
-    &quot;both&quot;: false,
-    &quot;queue_</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/21"><span class="rp-item-num">#21</span><span class="rp-item-title">Problem with newest saves, corrupted.</span><span class="rp-item-extra">12 comments · 2026-10-22</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/1"><span class="rp-item-num">#1</span><span class="rp-item-title">Convert PS4 License Saves to cracked ps4/ps5...</span><span class="rp-item-extra">5 comments · 2026-03-04</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/52"><span class="rp-item-num">#52</span><span class="rp-item-title">Error mounting PS5 Minecraft Bedrock saves: &quot;Unexpected token &#x27;,&#x27;, ... is not valid JSON&quot;</span><span class="rp-item-extra">3 comments · 2026-12-19</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/66"><span class="rp-item-num">#66</span><span class="rp-item-title">Importing old saves failing</span><span class="rp-item-extra">2 comments · 2026-12-30</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/12"><span class="rp-item-num">#12</span><span class="rp-item-title">Param.sfo corrupted</span><span class="rp-item-extra">2 comments · 2026-04-26</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/62"><span class="rp-item-num">#62</span><span class="rp-item-title">Automatic backups decrypted to Google Drive not working.</span><span class="rp-item-extra">1 comments · 2026-12-27</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/54"><span class="rp-item-num">#54</span><span class="rp-item-title">Decrypted import fails on FW 9.00 for CoW saves (0xffffffe7), with a working fallback</span><span class="rp-item-extra">1 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/53"><span class="rp-item-num">#53</span><span class="rp-item-title">mount error</span><span class="rp-item-extra">1 comments · 2026-12-21</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/earthonion/garlic-savemgr/releases"><b>Garlic SaveMgr v2.0.16</b> <span class="rp-rel-tag">v2.0.16</span> <span class="rp-item-extra">2026-12-30</span></a><pre class="rp-pre">Re-region metadata repair
-
-- Local PS5 saves with two different valid PPSA title IDs now show both IDs and offer a corrected chives.json download.
-- After confirmation, import and encryption use the corrected copy while the original archive and sidecar remain unchanged.
-- Geometry, encrypted_name and other sidecar fields are preserved. Multi-slot archives keep independent metadata for each slot.
-- Cancellation stops the operation, matching IDs skip the prompt, and strict Save DB/cloud metadata validation remains in place.
-- Added translations for the new prompt and download button.
-
- Verificat</pre></section>
+  &quot;version&quot;: 1,
+  &quot;name&quot;: &quot;Example coins&quot;,
+  &quot;titleId&quot;: &quot;PPSA12345&quot;,
+  &quot;file&quot;: &quot;data.bin&quot;,
+  &quot;magic&quot;: &quot;41424344&quot;,
+  &quot;fields&quot;: [
+    {&quot;label&quot;: &quot;Coins&quot;, &quot;type&quot;: &quot;u16le&quot;, &quot;offset&quot;: 4, &quot;min&quot;: 0, &quot;max&quot;: 999}
+  ]
+}
 
 
-<p class="rp-meta">Snapshot: 2027-01-01T09:36:13Z · Data license Apache-2.0 ·
+The example matches a file beginning with ASCII ABCD. The title ID must match the library entry and the exact filename must exist at the root of the mounted save. Offsets are zero-based bytes. Choose u8, u16le, u16be, u32le or u32be. The suffix specifies little or big endian. Fields must fit the file, avoid the 2–32 byte signature, and never overlap. Bounds default to the type&#x27;s full range.
+
+A version 1 plugin can describe up to 64 fields. Definitions are limited to 32 KiB and saves to 16 MiB. Use version 1 for a simple format with fixed offsets and no checksum or dependent fields.
+
+ JavaScript plugins
+
+JavaScript plugins are standalo</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/68"><span class="rp-item-num">#68</span><span class="rp-item-title">Once Upon a Katamari (PPSA21906) save not showing up in web UI</span><span class="rp-item-extra">2 comments · 2026-12-31</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/72"><span class="rp-item-num">#72</span><span class="rp-item-title">Encrypted saves silently skipped on import when wrong user account is selected</span><span class="rp-item-extra">1 comments · 2027-01-01</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/54"><span class="rp-item-num">#54</span><span class="rp-item-title">Decrypted import fails on FW 9.00 for CoW saves (0xffffffe7), with a working fallback</span><span class="rp-item-extra">1 comments · 2026-12-23</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/34"><span class="rp-item-num">#34</span><span class="rp-item-title">Import save issue depending of the firmware.</span><span class="rp-item-extra">1 comments · 2026-11-27</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/28"><span class="rp-item-num">#28</span><span class="rp-item-title">Kernel Panic Crashes</span><span class="rp-item-extra">1 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/earthonion/garlic-savemgr/issues/71"><span class="rp-item-num">#71</span><span class="rp-item-title">Web UI: Import tab is blank on mobile browsers</span><span class="rp-item-extra">0 comments · 2027-01-01</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/earthonion/garlic-savemgr/releases"><b>Garlic SaveMgr 2.0.21</b> <span class="rp-rel-tag">v2.0.21</span> <span class="rp-item-extra">2027-01-01</span></a><pre class="rp-pre">Garlic SaveMgr 2.0.21
+
+ Automatic JSAV packing for mounted GTA saves
+
+Dropping SARC or memory.dat into a mounted GTA save now automatically:
+
+1. Recovers the original protected metadata when no chives.dat sidecar exists.
+2. Writes the dropped JSAV file.
+3. Packs it back into encrypted ASAV format.
+4. Removes the temporary metadata sidecar.
+5. Restores the original if upload or packing fails, including backup-creation failures.
+
+This prevents plaintext JSAV files from being left in mounted encrypted saves and makes Browse drag-and-drop edits work directly.
+
+Also includes the garlic-savemgr.elf </pre></section>
+
+
+<p class="rp-meta">Snapshot: 2027-01-01T21:07:04Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/earthonion__garlic-savemgr.json">JSON</a></p></div>
 </main>
 

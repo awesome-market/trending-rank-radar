@@ -112,130 +112,198 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc">An open-source console designed for self-hosting, as an alternative to RustDesk Server Pro.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>58</b></span><span class="rp-stat" title="watchers">👁 <b>4</b></span><span class="rp-stat" title="prs">⑃ <b>529</b></span><span class="rp-stat" title="issues">● <b>69</b></span><span class="rp-stat" title="releases">▤ <b>23</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>300</b></span><span class="rp-stat" title="forks">⑂ <b>58</b></span><span class="rp-stat" title="watchers">👁 <b>4</b></span><span class="rp-stat" title="prs">⑃ <b>542</b></span><span class="rp-stat" title="issues">● <b>69</b></span><span class="rp-stat" title="releases">▤ <b>23</b></span></div>
     <div class="rp-topics"></div>
     <div class="rp-meta"><span class="rp-meta-bit">TypeScript</span><span class="rp-meta-bit">AGPL-3.0</span><span class="rp-meta-bit">Created 2026-04-10</span><a class="rp-meta-bit rp-home" href="https://docs.databk.top" rel="noopener">docs.databk.top</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/databk/rustdesk-console">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">1.15.0</span><a class="rp-dl-a" href="https://github.com/databk/rustdesk-console/releases/tag/1.15.0">1.15.0 ↓</a><span class="rp-dl-ver">1.15.0</span><span class="rp-dl-date">2026-12-20</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">58</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">529</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">69</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">releases</div></div></div>
-<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">RustDesk Console 中文手册
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">1.15.0</span><a class="rp-dl-a" href="https://github.com/databk/rustdesk-console/releases/tag/1.15.0">1.15.0 ↓</a><span class="rp-dl-ver">1.15.0</span><span class="rp-dl-date">2026-12-20</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">300</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">58</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">4</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">542</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">69</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">23</div><div class="rp-metric-label">releases</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">面向 RustDesk 生态的自托管管理平台
+
+兼容标准 RustDesk 客户端协议，集中管理设备、用户、RBAC 权限、支持 WebRTC P2P 的网页远控、hbbs/hbbr 服务器与自定义客户端构建。
+
+
+
+
+
+
+
+
+English · 简体中文
+
+完整运维手册 · Web 前端仓库 · 发布页 · Discord
+
+
+
+
+  
+  
   
 
-
-
-面向 RustDesk 生态的企业级管理平台
-
-
-
-
-
-
-English · 简体中文 · Discord · 前端项目
 
 
 
 ---
 
- 本手册根据仓库中的英文文档整理，目的是让中文用户能够独立完成部署、初始化和日常运维。
- 如中文手册与英文文档存在差异，请以英文文档和实际代码为准，并欢迎提交 Issue 或 PR 指正。
+ [!TIP]
+ 需要完整的环境变量说明、Nginx HTTPS 反向代理配置、备份恢复步骤与常见问题排查？请直接查阅 完整运维手册（docs/guide.zh-CN.md）。
 
- 📖 目录
 
-- 这是什么
-- 功能概览
-- 部署方式怎么选
-- 一键安装（Linux / macOS）
-- 方式一：Docker Compose（推荐）
-- 方式二：Docker CLI
-- 方式三：预编译二进制
-- 方式四：从源码构建
-- 配置项说明
-- 首次登录与初始化
-- 界面菜单对照
-- 日常使用
-- 集成 hbbs / hbbr 服务器管理
-- 网页远控（Web 客户端）
-- 系统更新
-- 数据备份与恢复
-- 反向代理与 HTTPS
-- 常见问题
-- 目录与文件
-- 相关文档
-- 贡献与许可
 
- 这是什么
+ ✨ 主要功能
 
-RustDesk Console 是一个可自建的 RustDesk 管理控制台，用于替代 RustDesk Server Pro 的集中管理能力。前端内置简体中文界面，可在右上角的语言菜单中切换。它由两部分组成：
 
-- 后端（本仓库）：NestJS + TypeORM，提供 API、鉴权、设备与用户管理、审计、更新等能力。
-- 前端（rustdesk-console-web）：浏览器管理界面，默认通过 21114 端口访问。
 
-Console 不替代 hbbs/hbbr。它管理的是&quot;谁可以使用、能管理哪些设备、操作留下什么记录&quot;；实际的远程连接仍由 RustDesk 的 ID 服务器（hbbs）和中继服务器（hbbr）完成，客户端协议保持兼容。
 
- 功能概览
 
-| 模块 | 能力 |
-| --- | --- |
-| 🔐 认证与安全 | JWT、TOTP 两步验证、OIDC 单点登录、Passkey、邮箱验证、登录限流 |
-| 📱 设备管理 | 设备分组、在线状态、策略下发、批量操作、强制断开 |
-| 📋 地址簿 | 个人地址簿与共享地址簿、标签整理、设备条目管理、访问规则 |
-| 🎯 策略配置 | 按设备 / 用户 / 用户组分配策略，按优先级解析，心跳下发 |
-| 📊 仪表盘 | 总览统计、趋势分析、实时监控、多指标展示 |
-| 🔍 审计与合规 | 连接、文件传输、安全告警、控制台操作日志 |
-| 🖥️ 服务器管理 | 在 Console 内管理 hbbs/hbbr 节点、中继与密钥 |
-| 🌐 Web 客户端 | 在浏览器中发起受控的远程桌面与文件传输 |
+ 🔐 认证与安全
+首次启动可在网页完成管理员初始化；支持 OIDC 单点登录、LDAP / Active Directory 企业目录同步、多种两步验证（Passkey、TOTP 动态口令、邮箱验证码，支持自定义顺序与防锁死保护）、邮件找回密码及登录限流。
 
- 界面截图见下方。
 
- 界面截图
 
-| 仪表盘 | 设备管理 |
-| --- | --- |
-|  |  |
-| 个人地址簿 | 文件传输审计 |
-|  |  |
 
- 部署方式怎么选
+ 🛡️ RBAC 权限与分组隔离
+内置 37 项细粒度权限，区分全局管理与设备组操作范围。支持按用户组、设备组和自定义角色灵活授权，并可随时撤销会话或强制用户下线。
 
-| 方式 | 适合场景 | 是否支持界面内自动更新 |
-| --- | --- | --- |
-| Docker Compose | 生产环境首选，Linux Docker 主机 | ✅ 支持（按需启用 updater profile） |
-| 预编译二进制 + install-linux.sh | 全新 Linux + systemd 主机，不想依赖 Docker | ✅ 支持 |
-| Docker CLI 手动运行 | 临时测试、已有自定义编排 | ❌ 手动更新 |
-| 源码运行 | 开发、二次开发 | ❌ 手动更新 |
-| Windows / macOS 二进制 | 本地试用 | ❌ 手动更新 |
 
- &quot;自动更新&quot;指管理员在 系统更新（System update）中触发受控更新。它只接受官方稳定版、且后端与前端版本互相兼容；启动时不会自动升级。
 
- 一键安装（Linux / macOS）
 
-支持 x86_64（amd64）与 arm64（aarch64）主机，运行后自动进入支持 English / 简体中文实时切换、方向键原位切换与原位编辑、右侧选项说明与实时预览底栏的全屏终端配置面板（在已部署主机重跑时自动进入已有实例管理页：Docker Compose 支持一键更新（不改动已有 .env）、状态日志、重启、续装或清理未完成残留、以及两级安全卸载（默认保留 .env 与数据，彻底删除需输入 DELETE 确认）；Linux systemd 支持查看状态与日志、重启服务及更新/恢复指引；也支持通过 --yes 开启命令行无交互模式，可搭配 --lang 指定语言），同时覆盖 Docker Compose（可选 Docker Hub / GHCR / 阿里云 ACR 镜像源、配套 server 服务端与 updater 界面一键更新）和 Linux systemd 原生安装（自动识别 glibc / musl，校验 update-manifest.json 与压缩包 SHA-256 后调用官方 deployment/install-linux.sh）。
 
- 首次启动前：请限制对 21114 端口的访问（例如仅允许本机或可信局域网），直到完成 /setup 初始化。仅 Docker 模式支持在配置向导中将访问端口设为 127.0.0.1:21114 或通过 --port 127.0.0.1:21114 仅监听本机；Linux systemd 模式无 --port 选项且启动后立即监听 0.0.0.0:21114，请在运行安装命令前先通过宿主机防火墙或安全组限制 21114 端口访问。
+
+ 🌐 浏览器网页远控与 WebRTC P2P
+直接在浏览器内远程控制桌面、传输文件或查看摄像头，支持按功能独立授权；中继模式兼容原版开源服务端，开启网页远控 P2P 模式（搭配 databk/rustdesk-server 与 RustDesk 1.5.0+ 被控端）支持 WebRTC 直连加速、自定义 STUN/TURN、实时画质监控与链路检测。
+
+
+
+
+ 🖥️ 集成 hbbs / hbbr 服务器管理
+无需在各服务器节点安装额外服务，即可在控制台集中查看节点状态与实时日志、在线修改配置、断开活跃中继会话，并同步设备 ID 与 IP 黑名单。
+
+
+
+
+
+
+ 📱 设备管理与克隆隔离
+支持设备分组、筛选排序、批量管理与策略按优先级自动下发；内置 Windows 批量装机克隆冲突隔离，以及已删除设备保护与一键恢复。
+
+
+
+
+ 📦 自定义客户端构建
+对接 databk/rustdesk-generator 通过 GitHub Actions 自动构建 Windows、Linux、macOS、Android 与 iOS 定制客户端，支持品牌定制、预置密码、界面与设置锁定、自定义安装包名称及代码签名。
+
+
+
+
+
+
+ 📋 个人与共享地址簿
+同时提供个人地址簿与团队共享地址簿，支持按用户或用户组授权，配备彩色标签、别名备注、批量导入、回收站与网页一键连接。
+
+
+
+
+ 📊 仪表盘、审计与运维
+内置运行状态总览，完整记录连接、文件传输（支持导出 CSV）、安全告警与后台操作四类审计日志并按天自动清理；支持 SQLite、MySQL 8 与 MariaDB，提供多镜像源拉取与界面一键更新。
+
+
+
+
+
+
+
+ 🖼️ 界面预览
+
+
+  
+  
+  
+  左：设备列表、在线状态、分组与策略管理 &amp;nbsp;·&amp;nbsp; 右：个人与共享地址簿、彩色标签与一键网页远控入口
+
+
+
+  
+  
+  
+  左：文件传输审计日志与 CSV 导出 &amp;nbsp;·&amp;nbsp; 右：RBAC 角色列表与细粒度权限控制
+
+
+
+  
+  
+  
+  左：集成 hbbs / hbbr 服务器管理 &amp;nbsp;·&amp;nbsp; 右：GitHub Actions 自定义客户端构建记录与下载
+
+
+
+  
+  
+  
+  左：网页客户端网关链路状态与实时连通性检测 &amp;nbsp;·&amp;nbsp; 右：浏览器网页远控、顶部控制栏与 P2P 实时质量监测
+
+
+
+
+ 🏗️ 系统架构
+
+RustDesk Console 与标准 RustDesk 客户端协议完全兼容。可以先以基础模式对接已有的 hbbs/hbbr 服务器，也可以按需搭配本项目维护的 databk/rustdesk-server、databk/rustdesk-generator 与界面一键更新服务。
+
+
+  
+    
+    
+    
+  
+
+
+
+
+ 🚀 快速开始
+
+ ⚡ 1. 一键安装（Linux / macOS，推荐）
+
+支持 Linux / macOS（amd64 / arm64），运行后通过中英文交互向导完成 Docker Compose 或 Linux systemd 部署，再次运行可直接管理更新、日志与卸载（install.sh）：
+
+Linux
 
 bash
- Linux（默认安装到 /opt/rustdesk-console）
 curl -fsSL https://raw.githubusercontent.com/databk/rustdesk-console/main/install.sh | sudo sh
 
- macOS + Docker Desktop（无需 sudo，默认安装到 ~/rustdesk-console）
+
+macOS（Docker Desktop）
+
+bash
 curl -fsSL https://raw.githubusercontent.com/databk/rustdesk-console/main/install.sh | sh
 
 
-如需先下载检查再运行，或通过命令行参数无交互部署（完整参数见 sh install.sh --help）：
+ [!TIP]
+ 端口与访问：部署完成后，请确保防火墙 / 安全组已放行 21114 端口（开启配套 server 时另需放行 21115-21119 TCP 与 21116 UDP），随后访问 http://:21114 完成首次管理员初始化。公网长期使用建议前置 HTTPS 反向代理。
+
+
+无交互命令行部署与常用参数（install.sh --help）
+
+如需通过命令行参数无交互部署：
 
 bash
 curl -fsSL https://raw.githubusercontent.com/databk/rustdesk-console/main/install.sh -o install.sh
- 示例：使用阿里云 ACR 镜像源并开启配套服务端与界面一键更新
-sudo sh install.sh --yes --registry acr --profiles server,updater --relay-address relay.example.com:21117
+ 示例：阿里云 ACR 镜像源 + 开启配套服务端与界面一键更新
+sudo sh install.sh --yes --registry acr --profiles server,updater \
+  --relay-address relay.example.com:21117
 
 
- 方式一：Docker Compose（推荐）
-
- 1. 准备文件
-
-在 Linux Docker 主机上新建一个</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/287"><span class="rp-item-num">#287</span><span class="rp-item-title">能否增加OpenWrt原生包的支持</span><span class="rp-item-extra">48 comments · 2026-08-13</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/147"><span class="rp-item-num">#147</span><span class="rp-item-title">Solution for &quot;Failed to secure tcp&quot; timeout</span><span class="rp-item-extra">13 comments · 2026-06-12</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/495"><span class="rp-item-num">#495</span><span class="rp-item-title">web前端菜单几点建议</span><span class="rp-item-extra">7 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/545"><span class="rp-item-num">#545</span><span class="rp-item-title">Willing to contribute?</span><span class="rp-item-extra">4 comments · 2026-11-24</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/494"><span class="rp-item-num">#494</span><span class="rp-item-title">Feature request: configurable log level (`LOG_LEVEL`)</span><span class="rp-item-extra">3 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/355"><span class="rp-item-num">#355</span><span class="rp-item-title">Implement a recording and server upload feature.</span><span class="rp-item-extra">3 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/547"><span class="rp-item-num">#547</span><span class="rp-item-title">Rustdesk custom client action failes</span><span class="rp-item-extra">1 comments · 2026-11-25</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/438"><span class="rp-item-num">#438</span><span class="rp-item-title">make action to the hbbs database possible.</span><span class="rp-item-extra">1 comments · 2026-10-16</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/413"><span class="rp-item-num">#413</span><span class="rp-item-title">怎么获取 自定义客户端 生成的文件？</span><span class="rp-item-extra">1 comments · 2026-10-06</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/290"><span class="rp-item-num">#290</span><span class="rp-item-title">iStoreOS-25.12 使用Dpanel配合Lucky反向代理开启教程</span><span class="rp-item-extra">0 comments · 2026-08-15</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/177"><span class="rp-item-num">#177</span><span class="rp-item-title">custom clients response status404</span><span class="rp-item-extra">2 comments · 2026-06-25</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/159"><span class="rp-item-num">#159</span><span class="rp-item-title">Help to understand how the users rights work.</span><span class="rp-item-extra">2 comments · 2026-06-16</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/145"><span class="rp-item-num">#145</span><span class="rp-item-title">Regarding Delays in Responses and Updates</span><span class="rp-item-extra">0 comments · 2026-06-10</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/140"><span class="rp-item-num">#140</span><span class="rp-item-title">Clarification: intended design for User Groups, Roles, Strategies, LDAP and Address Book ACL</span><span class="rp-item-extra">5 comments · 2026-06-07</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/135"><span class="rp-item-num">#135</span><span class="rp-item-title">Support LDAP</span><span class="rp-item-extra">3 comments · 2026-06-07</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/databk/rustdesk-console/releases"><b>1.15.0</b> <span class="rp-rel-tag">1.15.0</span> <span class="rp-item-extra">2026-12-20</span></a><pre class="rp-pre">Bug Fixes
+| 参数 | 说明 |
+| :--- | :--- |
+| --lang  | 指定界面语言（默认交互选择；非交互默认 en） |
+| --mode  | 指定部署模式（非交互默认 docker） |
+| -y, --yes / --dry-run | 无交互确认 / 仅预览执行计划，不修改宿主机 |
+| --dir  / --port  | 安装目录与监听地址（默认 Linux /opt/rustdesk-console、macOS ~/rustdesk-console、端口 21114） |
+| --registry  | 切换官方镜像源（国内推荐 acr） |
+| --profiles  | 开启可选服务；含 server 时需指定 --relay-address  |
+| --db-type  | 指定数据库（MySQL/MariaDB 密码通过环境变量 DB_PASSWORD 传入） |
+| --install-docker / --no-start | 缺少 Docker 时自动安装（Linux ro</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/287"><span class="rp-item-num">#287</span><span class="rp-item-title">能否增加OpenWrt原生包的支持</span><span class="rp-item-extra">48 comments · 2026-08-13</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/147"><span class="rp-item-num">#147</span><span class="rp-item-title">Solution for &quot;Failed to secure tcp&quot; timeout</span><span class="rp-item-extra">13 comments · 2026-06-12</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/495"><span class="rp-item-num">#495</span><span class="rp-item-title">web前端菜单几点建议</span><span class="rp-item-extra">7 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/545"><span class="rp-item-num">#545</span><span class="rp-item-title">Willing to contribute?</span><span class="rp-item-extra">4 comments · 2026-11-24</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/494"><span class="rp-item-num">#494</span><span class="rp-item-title">Feature request: configurable log level (`LOG_LEVEL`)</span><span class="rp-item-extra">3 comments · 2026-11-09</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/355"><span class="rp-item-num">#355</span><span class="rp-item-title">Implement a recording and server upload feature.</span><span class="rp-item-extra">3 comments · 2026-09-22</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/issues/547"><span class="rp-item-num">#547</span><span class="rp-item-title">Rustdesk custom client action failes</span><span class="rp-item-extra">1 comments · 2026-11-25</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/438"><span class="rp-item-num">#438</span><span class="rp-item-title">make action to the hbbs database possible.</span><span class="rp-item-extra">1 comments · 2026-10-16</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/413"><span class="rp-item-num">#413</span><span class="rp-item-title">怎么获取 自定义客户端 生成的文件？</span><span class="rp-item-extra">1 comments · 2026-10-06</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/290"><span class="rp-item-num">#290</span><span class="rp-item-title">iStoreOS-25.12 使用Dpanel配合Lucky反向代理开启教程</span><span class="rp-item-extra">0 comments · 2026-08-15</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/177"><span class="rp-item-num">#177</span><span class="rp-item-title">custom clients response status404</span><span class="rp-item-extra">2 comments · 2026-06-25</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/159"><span class="rp-item-num">#159</span><span class="rp-item-title">Help to understand how the users rights work.</span><span class="rp-item-extra">2 comments · 2026-06-16</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/145"><span class="rp-item-num">#145</span><span class="rp-item-title">Regarding Delays in Responses and Updates</span><span class="rp-item-extra">0 comments · 2026-06-10</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/140"><span class="rp-item-num">#140</span><span class="rp-item-title">Clarification: intended design for User Groups, Roles, Strategies, LDAP and Address Book ACL</span><span class="rp-item-extra">5 comments · 2026-06-07</span></a><a class="rp-item" href="https://github.com/databk/rustdesk-console/discussions/135"><span class="rp-item-num">#135</span><span class="rp-item-title">Support LDAP</span><span class="rp-item-extra">3 comments · 2026-06-07</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/databk/rustdesk-console/releases"><b>1.15.0</b> <span class="rp-rel-tag">1.15.0</span> <span class="rp-item-extra">2026-12-20</span></a><pre class="rp-pre">Bug Fixes
 
  auth: enforce TFA setup flow and prevent self-lockout (601) (b1ea740), closes 596 596
  ci: update PKG_VERSION in luci-app Makefile for nightly builds (594) (96ecfaa)
@@ -251,7 +319,7 @@ sudo sh install.sh --yes --registry acr --profiles server,updater --relay-addres
  setup: initialize the first administrator from </pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-31T20:45:48Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2027-01-01T21:07:04Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/databk__rustdesk-console.json">JSON</a></p></div>
 </main>
 

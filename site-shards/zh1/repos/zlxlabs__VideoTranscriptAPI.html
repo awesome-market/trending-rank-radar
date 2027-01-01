@@ -239,7 +239,7 @@ bash
 - 审计数据库并入主 SQLite 单库：将 audit.db 的三张审计表（api_audit_logs、task_audit_snapshots、llm_usage）合并入主数据库 cache.db，启动时自动一次性幂等迁入历史审计数据与存量终态快照（原始 audit.db 原样保留为只读备份）；llm_usage 新增 user_id 列；任务终态归档与过期清理改为单库单事务原子完成；同步更新 scripts/task_observability_report.py、scripts/scan_truncated_summaries.py 与备份脚本默认读取主库。升级前置条件：启动 v2.1</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-31T20:45:48Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2027-01-01T21:07:04Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/zlxlabs__VideoTranscriptAPI.json">JSON</a></p></div>
 </main>
 

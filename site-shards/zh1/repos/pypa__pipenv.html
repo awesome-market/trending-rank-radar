@@ -112,14 +112,14 @@ var _hmt = _hmt || [];
       <div class="rp-head-chips"></div>
     </div>
     <p class="rp-desc"> Python Development Workflow for Humans.</p>
-    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>25,012</b></span><span class="rp-stat" title="forks">⑂ <b>1,938</b></span><span class="rp-stat" title="watchers">👁 <b>344</b></span><span class="rp-stat" title="prs">⑃ <b>2,643</b></span><span class="rp-stat" title="issues">● <b>4,450</b></span><span class="rp-stat" title="releases">▤ <b>173</b></span></div>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>25,012</b></span><span class="rp-stat" title="forks">⑂ <b>1,943</b></span><span class="rp-stat" title="watchers">👁 <b>343</b></span><span class="rp-stat" title="prs">⑃ <b>2,673</b></span><span class="rp-stat" title="issues">● <b>4,454</b></span><span class="rp-stat" title="releases">▤ <b>179</b></span></div>
     <div class="rp-topics"><a class="rp-topic" href="https://tag1.zhuikan.com/tags/pip">pip</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/python">python</a><a class="rp-topic" href="https://tag1.zhuikan.com/tags/packaging">packaging</a><a class="rp-topic" href="https://github.com/topics/virtualenv">virtualenv</a><a class="rp-topic" href="https://github.com/topics/pipfile">pipfile</a></div>
     <div class="rp-meta"><span class="rp-meta-bit">Python</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2017-01-20</span><a class="rp-meta-bit rp-home" href="https://pipenv.pypa.io" rel="noopener">pipenv.pypa.io</a></div>
     <div class="rp-foot-row"><div class="rp-same"></div>
       <div class="rp-actions"><a class="rp-btn" href="https://github.com/pypa/pipenv">GitHub ↗</a></div></div>
   </div>
 </div>
-<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Release v2027.0.0</span><a class="rp-dl-a" href="https://github.com/pypa/pipenv/releases/tag/v2027.0.0">Release-2027.0.0 ↓</a><span class="rp-dl-ver">2027.0.0</span><span class="rp-dl-date">2026-12-31</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num down">-2</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-3</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-8</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">25,012</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,938</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">344</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2,643</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">4,450</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">173</div><div class="rp-metric-label">releases</div></div></div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">Release v2027.0.6</span><a class="rp-dl-a" href="https://github.com/pypa/pipenv/releases/tag/v2027.0.6">Release-2027.0.6 ↓</a><span class="rp-dl-ver">2027.0.6</span><span class="rp-dl-date">2027-01-01</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-4</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num down">-8</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">25,012</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">1,943</div><div class="rp-metric-label">forks</div></div><div class="rp-metric"><div class="rp-metric-num">343</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2,673</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">4,454</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">179</div><div class="rp-metric-label">releases</div></div></div>
 <h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">Pipenv: Python Development Workflow for Humans
 ==============================================
 
@@ -128,127 +128,112 @@ var _hmt = _hmt || [];
 
 
 
-------------------------------------------------------------------------
+Pipenv manages your project&#x27;s dependencies and its virtual environment with one tool.
+It creates the virtualenv for you, records what you install in your project file, and pins
+exact versions and hashes in a lock file so the environment can be reproduced elsewhere.
 
-Pipenv is a Python virtualenv management tool that supports a multitude of systems and nicely bridges the gaps between pip, python (using system python, pyenv or asdf) and virtualenv.
-Linux, macOS, and Windows are all first-class citizens in pipenv.
+New projects use the standard pyproject.toml and pylock.toml.
+Existing projects with a Pipfile and Pipfile.lock keep working as they are.
+See project and lock file formats.
 
-Pipenv automatically creates and manages a virtualenv for your projects, as well as adds/removes packages from your Pipfile as you install/uninstall packages. It also generates a project Pipfile.lock, which is used to produce deterministic builds.
+Pipenv is primarily meant for developers and users of applications.
+Linux, macOS, and Windows are all first-class citizens in Pipenv.
 
-Pipenv is primarily meant to provide users and developers of applications with an easy method to arrive at a consistent working project environment.
+Features
+--------
 
-The problems that Pipenv seeks to solve are multi-faceted:
-
-- You no longer need to use pip and virtualenv separately: they work together.
-- Managing a requirements.txt file with package hashes can be problematic.  Pipenv uses Pipfile and Pipfile.lock to separate abstract dependency declarations from the last tested combination.
-- Hashes are documented in the lock file which are verified during install. Security considerations are put first.
-- Strongly encourage the use of the latest versions of dependencies to minimize security risks arising from outdated components.
-- Gives you insight into your dependency graph (e.g. $ pipenv graph).
-- Streamline development workflow by supporting local customizations with .env files.
-
-Table Of Contents
-------------------
-
-- Pipenv
-
-- Installation
-
-- Features
-
-- Basic Concepts
-
-- Other Commands
-
-- Shell Completion
-
-- Usage
-
-    - Usage Examples
-
-    - Commands
-
-    - Locate the Project
-
-    - Locate the virtualenv
-
-    - Locate the Python Interpreter
-
-    - Install Packages
-
-    - Installing from git
-
-    - Install a dev dependency
-
-    - Show a dependency graph
-
-    - Generate a lockfile
-
-    - Install all dev dependencies
-
-    - Uninstall everything
-
-    - Use the shell
-
-- Documentation
+- Deterministic builds: declare only what you want, and lock everything that gets installed.
+- Hash checking: file hashes are recorded in the lock file and verified during install.
+- Automatic virtualenvs: created when needed, and located from any project subdirectory.
+- Python version management: installs the required Python if pyenv or asdf is available.
+- Dependency insight: pipenv graph shows the dependency tree, and pipenv audit checks
+  for known vulnerabilities.
+- Local configuration: loads .env files automatically.
 
 Installation
 ------------
 
-Pipenv can be installed with Python 3.11 and above, including Python 3.15.
+Pipenv requires Python 3.11 or newer.
 
-For most users, we recommend installing Pipenv using pip:
+We recommend installing it with pipx, which keeps Pipenv isolated
+from your system and project packages:
 
-    pip install --user pipenv
-
-Or, if you\&#x27;re using FreeBSD:
-
-    pkg install py39-pipenv
-
-Or, if you\&#x27;re using Gentoo:
-
-    sudo emerge pipenv
-
-Or, if you\&#x27;re using Void Linux:
-
-    sudo xbps-install -S python3-pipenv
-
-Alternatively, some users prefer to use Pipx:
-
-    pipx install pipenv
-
-Or, some users prefer to use Python pip module.
+console
+$ pipx install pipenv
 
 
-    python -m pip install pipenv
+The installation guide covers pip,
+system package managers, Docker, CI, and upgrading.
 
-Refer to the documentation for latest instructions.
+Quick start
+-----------
 
-✨🍰✨
+Install a package. In an empty directory, this also creates the virtualenv,
+pyproject.toml and pylock.toml:
 
-Features
-----------
+console
+$ mkdir my_project &amp;&amp; cd my_project
+$ pipenv install requests
 
--   Enables truly deterministic builds, while easily specifying only
-    what you want.
--   Generates and checks file hashes for locked dependencies.
--   Automatically install required Pythons, if pyenv or asdf is available.
--   Automatically finds your project home, recursively, by looking for a
-    Pipfile.
-- </pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/pypa/pipenv/issues/6911"><span class="rp-item-num">#6911</span><span class="rp-item-title">Tracking: pyproject.toml as the project manifest (replacing Pipfile)</span><span class="rp-item-extra">1 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/issues/7070"><span class="rp-item-num">#7070</span><span class="rp-item-title">PEP 723: run single-file scripts with inline dependencies</span><span class="rp-item-extra">0 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6943"><span class="rp-item-num">#6943</span><span class="rp-item-title">Package installation fails if I create venv with PyPy 3.11 — CPython 3.11 works</span><span class="rp-item-extra">1 comments · 2026-12-21</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6902"><span class="rp-item-num">#6902</span><span class="rp-item-title">Pipenv 2027: If not pipenv, what do you use for new projects?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6901"><span class="rp-item-num">#6901</span><span class="rp-item-title">Pipenv 2027: Retire Pipfile in favor of pyproject.toml + pylock.toml?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6900"><span class="rp-item-num">#6900</span><span class="rp-item-title">Pipenv 2027: Where do you mainly use pipenv?</span><span class="rp-item-extra">1 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6899"><span class="rp-item-num">#6899</span><span class="rp-item-title">Pipenv 2027: pure-python as the default resolver</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6898"><span class="rp-item-num">#6898</span><span class="rp-item-title">Pipenv 2027: Which resolver backend do you use?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6897"><span class="rp-item-num">#6897</span><span class="rp-item-title">Pipenv 2027: Which lock file do you use today?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6896"><span class="rp-item-num">#6896</span><span class="rp-item-title">Pipenv 2027</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/pypa/pipenv/releases"><b>Release v2027.0.0</b> <span class="rp-rel-tag">v2027.0.0</span> <span class="rp-item-extra">2026-12-31</span></a><pre class="rp-pre">🤖 AI-Generated Changelog
+
+Add a development dependency:
+
+console
+$ pipenv install pytest --dev
+
+
+Run a command inside the virtualenv, or open a shell in it:
+
+console
+$ pipenv run python -c &quot;import requests; print(requests.__version__)&quot;
+$ pipenv shell
+
+
+On another machine, install exactly what was locked:
+
+console
+$ pipenv sync --dev
+
+
+Already have a requirements.txt? Import it, and Pipenv will create a Pipfile from it:
+
+console
+$ pipenv install -r requirements.txt
+
+
+Common commands
+---------------
+
+| Command | What it does |
+| --- | --- |
+| pipenv install [package] | Install a package and add it to the project file, or install everything if no package is given. |
+| pipenv uninstall  | Uninstall a package and remove it from the project file. |
+| pipenv lock | Resolve dependencies and write the lock file. |
+| pipenv sync | Install the packages specified in the lock file. |
+| pipenv update | Run lock, then sync. |
+| pipenv run  | Run a command inside the virtualenv. |
+| pipenv shell | Open a shell inside the virtualenv. |
+| pipenv graph | Show the installed dependency graph. |
+| pipenv audit | Check packages for known vulnerabilities, using pip-audit. |
+| pipenv requirements | Generate a requirements.txt from the lock file. |
+| pipenv --venv | Show where the virtualenv is. |
+| pipenv r</pre><h3 class="rp-ph">Top issues</h3><div class="rp-list"><a class="rp-item" href="https://github.com/pypa/pipenv/issues/6911"><span class="rp-item-num">#6911</span><span class="rp-item-title">Tracking: pyproject.toml as the project manifest (replacing Pipfile)</span><span class="rp-item-extra">1 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/issues/7248"><span class="rp-item-num">#7248</span><span class="rp-item-title">PRD: Package name discovery</span><span class="rp-item-extra">0 comments · 2027-01-01</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/issues/7070"><span class="rp-item-num">#7070</span><span class="rp-item-title">PEP 723: run single-file scripts with inline dependencies</span><span class="rp-item-extra">0 comments · 2026-12-27</span></a></div><h3 class="rp-ph">Discussions</h3><div class="rp-list"><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/7223"><span class="rp-item-num">#7223</span><span class="rp-item-title">Migration to pyproject.toml + pylock.toml failed: Existing project dependencies need a manual merge</span><span class="rp-item-extra">1 comments · 2026-12-31</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6943"><span class="rp-item-num">#6943</span><span class="rp-item-title">Package installation fails if I create venv with PyPy 3.11 — CPython 3.11 works</span><span class="rp-item-extra">1 comments · 2026-12-21</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6902"><span class="rp-item-num">#6902</span><span class="rp-item-title">Pipenv 2027: If not pipenv, what do you use for new projects?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6901"><span class="rp-item-num">#6901</span><span class="rp-item-title">Pipenv 2027: Retire Pipfile in favor of pyproject.toml + pylock.toml?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6900"><span class="rp-item-num">#6900</span><span class="rp-item-title">Pipenv 2027: Where do you mainly use pipenv?</span><span class="rp-item-extra">1 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6899"><span class="rp-item-num">#6899</span><span class="rp-item-title">Pipenv 2027: pure-python as the default resolver</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6898"><span class="rp-item-num">#6898</span><span class="rp-item-title">Pipenv 2027: Which resolver backend do you use?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a><a class="rp-item" href="https://github.com/pypa/pipenv/discussions/6897"><span class="rp-item-num">#6897</span><span class="rp-item-title">Pipenv 2027: Which lock file do you use today?</span><span class="rp-item-extra">0 comments · 2026-12-16</span></a></div><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/pypa/pipenv/releases"><b>Release v2027.0.6</b> <span class="rp-rel-tag">v2027.0.6</span> <span class="rp-item-extra">2027-01-01</span></a><pre class="rp-pre">🤖 AI-Generated Changelog
 
  What&#x27;s New
 
- New Commands &amp; Features
+ Bug Fixes
 
-- pipenv new – Scaffold a new project from authoring templates (library with setuptools/hatchling, or application).
-- pipenv version – Manage the project version from the command line.
-- pipenv init --package – Initialise a project with a named package.
-- Attestation identity verification – pipenv attest now verifies locked attestation identities.
-- PEP 751 optional dependencies – pipenv can lock and install project optional-dependencies in pylock.toml.
-- Dependency group inclusion – Packages belonging to included dependency grou</pre></section>
+- Script migration: Callable scripts are now correctly preserved when migrating existing projects.
+- Project scaffolding: New projects are scaffolded in the current directory instead of the parent project directory.
+- Extras resolution: All transitive extras are now retained when generating pure-Python lock files, preventing extras from being silently dropped.
+- Requires-Python formatting: Multiline Requires-Python values entered during pipenv install are now normalized to a single line in pyproject.toml.
+
+---
+
+🔗 Full Changelog: https://github</pre></section>
 
 
-<p class="rp-meta">Snapshot: 2026-12-31T20:45:48Z · Data license Apache-2.0 ·
+<p class="rp-meta">Snapshot: 2027-01-01T21:07:04Z · Data license Apache-2.0 ·
 <a href="https://api-site.zhuikan.com/data/repos/pypa__pipenv.json">JSON</a></p></div>
 </main>
 
